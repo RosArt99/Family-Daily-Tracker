@@ -28,6 +28,17 @@ $crypto-down: #f6465d;
         }
     }
 
+    .o_crypto_hero_actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+
+        .o_fin_hero_btn.o_light {
+            background: rgba(255, 255, 255, 0.75);
+            color: #1e2026;
+        }
+    }
+
     .o_crypto_hero_pnl {
         padding: 1px 8px;
         border-radius: 8px;
@@ -151,15 +162,9 @@ $crypto-down: #f6465d;
 
     .o_crypto_badge {
         flex: none;
-        display: flex;
-        align-items: center;
-        justify-content: center;
         width: 44px;
         height: 44px;
         border-radius: 50%;
-        color: #fff;
-        font-size: 13px;
-        font-weight: 800;
     }
 
     .o_crypto_coin_main {
@@ -274,17 +279,26 @@ $crypto-down: #f6465d;
         gap: 8px;
 
         button {
+            display: flex;
             flex: 1;
-            height: 44px;
-            border: 2px solid var(--coin);
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            height: 48px;
+            border: 2px solid #e3e6ea;
             border-radius: 12px;
             background: #fff;
-            color: var(--coin);
+            color: #1e2026;
             font-weight: 800;
 
+            img {
+                width: 26px;
+                height: 26px;
+            }
+
             &.o_active {
-                background: var(--coin);
-                color: #fff;
+                border-color: var(--coin);
+                background: #fffaf0;
             }
         }
     }

@@ -262,6 +262,11 @@ class FinanceCryptoLot(models.Model):
         return self.get_portfolio()
 
     @api.model
+    def add_from_screenshots(self, images):
+        """Purchases read from screenshots of exchange orders - needs the assistant (family_ai)."""
+        raise UserError(_('Reading screenshots needs the Family Assistant module.'))
+
+    @api.model
     def get_summary(self):
         """Small card for the Finance Overview (no API calls: last known prices)."""
         lots = self.sudo().search([])

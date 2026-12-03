@@ -1,6 +1,6 @@
 /** @odoo-module **/
 
-import { Component, onWillStart, useState } from "@odoo/owl";
+import { Component, onWillStart, useRef, useState } from "@odoo/owl";
 import { ConfirmationDialog } from "@web/core/confirmation_dialog/confirmation_dialog";
 import { Dialog } from "@web/core/dialog/dialog";
 import { registry } from "@web/core/registry";
@@ -79,7 +79,9 @@ export class CryptoLotDialog extends Component {
         });
     }
 
-    get coin() {
+    // Named "selected", not "coin": the coin buttons loop over "c", and a getter called "coin"
+    // would win over the loop variable in the template (every button showed BTC).
+    get selected() {
         return this.props.coins.find((c) => c.id === this.state.assetId);
     }
 
@@ -144,7 +146,9 @@ export class FinanceCrypto extends Component {
     setup() {
         this.orm = useService("orm");
         this.dialog = useService("dialog");
-        this.state = useState({ data: null, period: "all", open: {}, loading: false });
+        this.notification = useService("notification");
+        this.fileRef = useRef("file");
+        this.state = useState({ data: null, period: "all", open: {}, loading: false, reading: 0 });
         this.periods = PERIODS;
         onWillStart(() => this.load());
     }
@@ -215,6 +219,39 @@ export class FinanceCrypto extends Component {
             grid: [0.25, 0.5, 0.75].map((f) => ({ y: (CHART_H * f).toFixed(1), label: usd(max * (1 - f), 0) })),
             xLabels: [label(shown[0]), label(shown[Math.floor(shown.length / 2)]), label(shown[shown.length - 1])],
         };
+    }
+
+    // ---- purchases from screenshots of the exchange order (read by the assistant)
+    pickScreenshots() {
+        this.fileRef.el.value = "";
+        this.fileRef.el.click();
+    }
+
+    readFile(file) {
+        return new Promise((resolve, reject) => {
+            const reader = new FileReader();
+            reader.onload = () => resolve({ type: file.type || "image/jpeg", data: reader.result.split(",")[1] });
+            reader.onerror = reject;
+            reader.readAsDataURL(file);
+        });
+    }
+
+    async onScreenshots(ev) {
+        const files = [...ev.target.files];
+        if (!files.length) {
+            return;
+        }
+        this.state.reading = files.length;
+        try {
+            const images = await Promise.all(files.map((file) => this.readFile(file)));
+            const result = await this.orm.call(MODEL, "add_from_screenshots", [images]);
+            this.state.data = result.portfolio;
+            for (const r of result.results) {
+                this.notification.add(`${r.label}: ${r.message}`, { type: r.ok ? "success" : "warning" });
+            }
+        } finally {
+            this.state.reading = 0;
+        }
     }
 
     // ---- coins and lots

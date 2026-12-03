@@ -19,9 +19,16 @@
                         (<t t-esc="sign(d.pnl)"/><t t-esc="Math.abs(d.pnl_pct).toFixed(2)"/>%)
                     </span>
                 </div>
-                <button t-if="d.can_edit" type="button" class="o_fin_hero_btn" t-on-click="() => this.addLot()">
-                    <i class="fa fa-plus"/> Add purchase
-                </button>
+                <div t-if="d.can_edit" class="o_crypto_hero_actions">
+                    <button type="button" class="o_fin_hero_btn" t-on-click="pickScreenshots" t-att-disabled="state.reading">
+                        <t t-if="state.reading"><i class="fa fa-spinner fa-spin"/> Reading <t t-esc="state.reading"/>…</t>
+                        <t t-else=""><i class="fa fa-camera"/> From screenshot</t>
+                    </button>
+                    <button type="button" class="o_fin_hero_btn o_light" t-on-click="() => this.addLot()">
+                        <i class="fa fa-plus"/> By hand
+                    </button>
+                    <input type="file" accept="image/*" multiple="multiple" class="d-none" t-ref="file" t-on-change="onScreenshots"/>
+                </div>
             </div>
 
             <!-- value over time, one line per coin -->
@@ -70,7 +77,7 @@
                 </div>
                 <div t-foreach="coinsHeld" t-as="coin" t-key="coin.id" class="o_fin_panel o_crypto_coin">
                     <button type="button" class="o_crypto_coin_head" t-on-click="() => this.toggle(coin)">
-                        <span class="o_crypto_badge" t-attf-style="background: #{coin.color}" t-esc="coin.symbol"/>
+                        <img class="o_crypto_badge" t-att-src="'/family_finance/static/src/img/coins/' + coin.symbol.toLowerCase() + '.svg'" t-att-alt="coin.symbol"/>
                         <span class="o_crypto_coin_main">
                             <b t-esc="coin.name"/>
                             <span class="o_fin_muted"><t t-esc="qty(coin.held)"/> <t t-esc="coin.symbol"/> · $<t t-esc="price(coin.price)"/></span>
@@ -125,10 +132,11 @@
                 <div t-if="state.error" class="alert alert-danger py-2" t-esc="state.error"/>
 
                 <div class="o_crypto_coin_pick">
-                    <button t-foreach="props.coins" t-as="coin" t-key="coin.id" type="button"
-                            t-att-class="{ o_active: state.assetId === coin.id }"
-                            t-attf-style="--coin: #{coin.color}" t-on-click="() => state.assetId = coin.id">
-                        <t t-esc="coin.symbol"/>
+                    <button t-foreach="props.coins" t-as="c" t-key="c.id" type="button"
+                            t-att-class="{ o_active: state.assetId === c.id }"
+                            t-attf-style="--coin: #{c.color}" t-on-click="() => this.state.assetId = c.id">
+                        <img t-att-src="'/family_finance/static/src/img/coins/' + c.symbol.toLowerCase() + '.svg'" alt=""/>
+                        <t t-esc="c.symbol"/>
                     </button>
                 </div>
 
@@ -137,7 +145,7 @@
 
                 <div class="o_crypto_row">
                     <div>
-                        <label>Amount (<t t-esc="coin.symbol"/>)</label>
+                        <label>Amount (<t t-esc="selected.symbol"/>)</label>
                         <input type="text" inputmode="decimal" class="form-control" placeholder="0.01306"
                                t-att-value="state.quantity" t-on-input="(ev) => this.onNumber(ev, 'quantity')"/>
                     </div>
@@ -157,8 +165,8 @@
                     <div>
                         <label>Fee paid in</label>
                         <div class="o_crypto_toggle">
-                            <button type="button" t-att-class="{ o_active: state.feeIn === 'coin' }" t-on-click="() => state.feeIn = 'coin'" t-esc="coin.symbol"/>
-                            <button type="button" t-att-class="{ o_active: state.feeIn === 'usd' }" t-on-click="() => state.feeIn = 'usd'">USD</button>
+                            <button type="button" t-att-class="{ o_active: state.feeIn === 'coin' }" t-on-click="() => this.state.feeIn = 'coin'" t-esc="selected.symbol"/>
+                            <button type="button" t-att-class="{ o_active: state.feeIn === 'usd' }" t-on-click="() => this.state.feeIn = 'usd'">USD</button>
                         </div>
                     </div>
                 </div>
@@ -174,7 +182,7 @@
                         <label>Paid with</label>
                         <div class="o_crypto_toggle">
                             <button t-foreach="['USDT', 'USDC', 'USD']" t-as="q" t-key="q" type="button"
-                                    t-att-class="{ o_active: state.quote === q }" t-on-click="() => state.quote = q" t-esc="q"/>
+                                    t-att-class="{ o_active: state.quote === q }" t-on-click="() => this.state.quote = q" t-esc="q"/>
                         </div>
                     </div>
                 </div>
@@ -183,8 +191,8 @@
                     <div>
                         <label>Order type</label>
                         <div class="o_crypto_toggle">
-                            <button type="button" t-att-class="{ o_active: state.orderType === 'market' }" t-on-click="() => state.orderType = 'market'">Market</button>
-                            <button type="button" t-att-class="{ o_active: state.orderType === 'limit' }" t-on-click="() => state.orderType = 'limit'">Limit</button>
+                            <button type="button" t-att-class="{ o_active: state.orderType === 'market' }" t-on-click="() => this.state.orderType = 'market'">Market</button>
+                            <button type="button" t-att-class="{ o_active: state.orderType === 'limit' }" t-on-click="() => this.state.orderType = 'limit'">Limit</button>
                         </div>
                     </div>
                     <div>

@@ -27,11 +27,12 @@ class FamilyAi(models.AbstractModel):
         return bool(os.environ.get('ANTHROPIC_API_KEY'))
 
     @api.model
-    def _ask(self, prompt, system=None, max_tokens=1500, effort='low', schema=None):
+    def _ask(self, prompt, system=None, max_tokens=1500, effort='low', schema=None, images=None):
         """Send one prompt and return Claude's text, or None when it could not answer (no key,
         network error, refusal...). Callers decide what to do without a text, so a cron never
         crashes because the API had a bad minute. With `schema` (a JSON schema) the answer is
-        guaranteed to be JSON of that shape."""
+        guaranteed to be JSON of that shape. `images`: [(media type, base64 data)] shown before
+        the prompt (photos of receipts, screenshots...)."""
         if not self._is_configured():
             _logger.warning('family_ai: ANTHROPIC_API_KEY is not set, skipping the Claude call.')
             return None
@@ -44,7 +45,10 @@ class FamilyAi(models.AbstractModel):
                 max_tokens=max_tokens,
                 system=BASE_SYSTEM + ('\n\n' + system if system else ''),
                 output_config=dict({'effort': effort}, **({'format': {'type': 'json_schema', 'schema': schema}} if schema else {})),
-                messages=[{'role': 'user', 'content': prompt}],
+                messages=[{'role': 'user', 'content': [
+                    {'type': 'image', 'source': {'type': 'base64', 'media_type': media, 'data': data}}
+                    for media, data in (images or [])
+                ] + [{'type': 'text', 'text': prompt}]}],
             )
         except anthropic.AuthenticationError as e:
             _logger.error('family_ai: the API key was rejected: %s', e)

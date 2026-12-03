@@ -97,6 +97,10 @@ their own key.
   screen opens (if older than 5 minutes) and every 6 hours; daily closes are stored for the chart.
   The fee Binance takes in the coin is subtracted from the amount held. Only Settings users (Rostyslav)
   can add, edit or delete purchases; everyone else sees them read-only.
+  **From screenshot**: pick one or more screenshots of filled Binance buy orders and the assistant
+  (Claude Haiku, reading the picture) adds each purchase - coin, amount, average price, fee, total,
+  USDT/USDC, order type and number, time (taken as your local time). An order already recorded (same
+  Order No.) is skipped; sells, unfilled orders and other coins are refused with a note.
 - Savings and Plans were taken off the menus (not used); their models and data are still there.
 - **Limits**: monthly limits per category and for everything together; the overview turns
   amber at 80% and red when you go over.
