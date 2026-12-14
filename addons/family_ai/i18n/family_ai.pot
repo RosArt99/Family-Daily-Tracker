@@ -1,0 +1,636 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* family_ai
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20260908\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 18:59+0000\n"
+"PO-Revision-Date: 2026-12-14 18:59+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_jobs.py:0
+#, python-format
+msgid "%s g of protein to go. For example: %s."
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "%s is not one of your coins"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "Added from a screenshot"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__api_messages
+msgid "Api Messages"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#, python-format
+msgid "Ask about the food at home, the shopping list, meals, weight or money."
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#, python-format
+msgid "Ask anything…"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#, python-format
+msgid "Assistant"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model,name:family_ai.model_family_ai_chat
+msgid "Assistant chat"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model,name:family_ai.model_family_ai_message
+msgid "Assistant message"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.actions.act_window,name:family_ai.action_family_ai_messages
+#: model_terms:ir.ui.view,arch_db:family_ai.view_family_ai_message_tree
+msgid "Assistant messages"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model,name:family_ai.model_family_ai_jobs
+msgid "Assistant scheduled messages"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.actions.server,name:family_ai.ir_cron_family_ai_hourly_ir_actions_server
+msgid "Assistant: scheduled messages (protein, finance)"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__body
+msgid "Body"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_chat.py:0
+#, python-format
+msgid "Cannot reach the assistant. Try again."
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model,name:family_ai.model_family_ai
+msgid "Claude API client"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#, python-format
+msgid "Close"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "Could not send it. Try again."
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/push_card.js:0
+#, python-format
+msgid "Could not turn on notifications: %s"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__create_uid
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__create_date
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model,name:family_ai.model_finance_crypto_lot
+msgid "Crypto purchase"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__display
+msgid "Display"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__display_name
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields.selection,name:family_ai.selection__family_ai_message__kind__finance_forecast
+msgid "Finance forecast"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__user_id
+msgid "For"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "How much did we spend on restaurants this month?"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "How much protein is left for me today?"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_chat.py:0
+#, python-format
+msgid "I cannot answer that."
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_chat.py:0
+#, python-format
+msgid "I could not find an answer, try asking more simply."
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__id
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__id
+msgid "ID"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__is_read
+msgid "Is Read"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__kind
+msgid "Kind"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__last_at
+msgid "Last At"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__write_uid
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__write_date
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: family_ai
+#: model_terms:ir.ui.view,arch_db:family_ai.view_family_ai_message_form
+msgid "Message"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid "Messages"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_jobs.py:0
+#, python-format
+msgid "Mid-month, at this pace:"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_jobs.py:0
+#, python-format
+msgid "Money: forecast for %s"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields.selection,name:family_ai.selection__family_ai_message__kind__finance_month
+msgid "Month report"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_jobs.py:0
+#, python-format
+msgid "Month report: %s"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#, python-format
+msgid "New conversation"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#, python-format
+msgid "No ANTHROPIC_API_KEY on the server: the assistant does not answer yet."
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid "No ANTHROPIC_API_KEY on the server: the assistant stays quiet for now."
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/controllers/push.py:0
+#, python-format
+msgid "Notification test"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid "Notifications"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid ""
+"Notifications are blocked. Allow them in Settings → Notifications → Family\n"
+"                    and open the app again."
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/push_card.js:0
+#, python-format
+msgid "Notifications are on for this phone"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid "Notifications are on for this phone."
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.constraint,message:family_ai.constraint_family_ai_chat_user_uniq
+msgid "One chat per person."
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "Only the portfolio owner can add purchases."
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields.selection,name:family_ai.selection__family_ai_message__kind__other
+msgid "Other"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__period_key
+msgid "Period Key"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields.selection,name:family_ai.selection__family_ai_message__kind__protein
+msgid "Protein"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid "Protein tips and money reports will come to this phone."
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_jobs.py:0
+#, python-format
+msgid "Protein: %s g to go"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__pushed
+msgid "Push sent"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/controllers/push.py:0
+#, python-format
+msgid ""
+"Push works, but the assistant did not answer: check ANTHROPIC_API_KEY and "
+"the Odoo log (family_ai)."
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "Screenshot %s"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/chat.xml:0
+#, python-format
+msgid "Send"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "Shopping List updated"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model,name:family_ai.model_groceries_shopping_list
+msgid "Shopping list (screen API)"
+msgstr ""
+
+#. module: family_ai
+#: model_terms:ir.ui.view,arch_db:family_ai.view_family_ai_message_tree
+msgid "Subject"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields.selection,name:family_ai.selection__family_ai_message__kind__test
+msgid "Test"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid "Test notification"
+msgstr ""
+
+#. module: family_ai
+#: model_terms:ir.ui.view,arch_db:family_ai.view_family_ai_message_tree
+msgid "Text"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_chat.py:0
+#, python-format
+msgid "The assistant is not available right now (error %s). Try later."
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "The assistant is not set up (no ANTHROPIC_API_KEY on the server)."
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_chat.py:0
+#, python-format
+msgid "The assistant is not set up: no ANTHROPIC_API_KEY on the server."
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/push_card.js:0
+#, python-format
+msgid ""
+"The message was made, but no push went out: this phone is not registered on "
+"the server."
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid "This browser does not support push notifications."
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_message__title
+msgid "Title"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid ""
+"To get notifications, open Family from its icon on the home screen\n"
+"                    (Safari → Share → Add to Home Screen). iOS 16.4 or newer is needed."
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid "Turn off"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/xml/push_card.xml:0
+#, python-format
+msgid "Turn on notifications"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_chat.py:0
+#, python-format
+msgid "Type a question."
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__user_id
+msgid "User"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "What high-protein dinner can I make?"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "What sweets do we have?"
+msgstr ""
+
+#. module: family_ai
+#: model_terms:ir.ui.view,arch_db:family_ai.view_family_ai_message_tree
+msgid "When"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "already in the list (order %s)"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "could not read it"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "could not read the amount or the price"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "could not see whether it is a buy or a sell"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_jobs.py:0
+#, python-format
+msgid "excellent"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_jobs.py:0
+#, python-format
+msgid "good"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_jobs.py:0
+#, python-format
+msgid "in the red"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid ""
+"no single purchase of exactly this amount (%s found) - use \"Sell\" on the "
+"purchase"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "not a picture, or too big"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "purchase added"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "sale recorded on the %s purchase: %s$%.2f (%+.1f%%)"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "the order is not filled"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "this is not an order screenshot"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/crypto_screenshots.py:0
+#, python-format
+msgid "this sale is already recorded (order %s)"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_jobs.py:0
+#, python-format
+msgid "tight"
+msgstr ""
