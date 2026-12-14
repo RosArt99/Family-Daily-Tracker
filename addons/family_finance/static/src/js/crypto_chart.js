@@ -92,9 +92,12 @@ export class CryptoChart extends Component {
 
     // ---- gestures. The plot takes all touches itself (touch-action: none), so a pinch never
     // turns into a page scroll; a one-finger swipe that is mostly vertical scrolls the page by hand.
+    // Gesture distances are measured on the screen (client coordinates): the plot itself moves
+    // when the page scrolls, so measuring against it would feed the scroll back into the swipe
+    // and make the page shake. Only the x inside the plot (`x`) is used to pick days.
     local(ev) {
         const box = this.rootRef.el.getBoundingClientRect();
-        return { x: ev.clientX - box.left, y: ev.clientY - box.top };
+        return { x: ev.clientX - box.left, cx: ev.clientX, cy: ev.clientY };
     }
 
     scroller() {
@@ -114,8 +117,8 @@ export class CryptoChart extends Component {
             scrollTop: scroller ? scroller.scrollTop : 0,
         };
         for (const p of pts) {
-            p.x0 = p.x;
-            p.y0 = p.y;
+            p.cx0 = p.cx;
+            p.cy0 = p.cy;
         }
     }
 
@@ -127,7 +130,7 @@ export class CryptoChart extends Component {
 
     pinchDistance() {
         const [a, b] = [...this.pointers.values()];
-        return a && b ? Math.hypot(a.x - b.x, a.y - b.y) : 0;
+        return a && b ? Math.hypot(a.cx - b.cx, a.cy - b.cy) : 0;
     }
 
     onPointerMove(ev) {
@@ -139,8 +142,7 @@ export class CryptoChart extends Component {
             }
             return;
         }
-        pointer.x = pos.x;
-        pointer.y = pos.y;
+        Object.assign(pointer, pos);
         const g = this.gesture;
         const span = g.end - g.start;
 
@@ -158,13 +160,14 @@ export class CryptoChart extends Component {
             return;
         }
 
-        const dx = pos.x - pointer.x0;
-        const dy = pos.y - pointer.y0;
+        const dx = pos.cx - pointer.cx0;
+        const dy = pos.cy - pointer.cy0;
         if (!g.axis) {
             if (Math.hypot(dx, dy) < 6) {
                 return;
             }
-            g.axis = Math.abs(dx) >= Math.abs(dy) ? "x" : "y";
+            // a mouse drags the chart only (the wheel scrolls the page); a finger can do both
+            g.axis = ev.pointerType === "mouse" || Math.abs(dx) >= Math.abs(dy) ? "x" : "y";
             g.moved = true;
             this.state.hover = null;
         }
