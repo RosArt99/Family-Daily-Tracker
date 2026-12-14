@@ -7,7 +7,7 @@ from odoo.exceptions import UserError
 # What a calendar square says about a day: the kind of training, from the muscle group of the
 # exercises done (or the type picked on an old workout). Chest/shoulders/arms are all "Upper".
 TAG_BY_GROUP = {
-    'legs': 'Legs', 'back': 'Back', 'cardio': 'Cardio', 'core': 'Core',
+    'legs': 'Legs', 'back': 'Back', 'cardio': 'Cardio', 'core': 'Abs', 'abs': 'Abs',
     'chest': 'Upper', 'shoulders': 'Upper', 'arms': 'Upper', 'upper': 'Upper', 'full_body': 'Full body',
 }
 
@@ -63,6 +63,13 @@ class GymStrengthLog(models.Model):
 
     # ------------------------------------------------------------------ Exercises screen API
 
+    def _tag_label(self, tag):
+        """A calendar square's tag in the current language (a method, so _() finds self.env)."""
+        return {
+            'Legs': _('Legs'), 'Back': _('Back'), 'Cardio': _('Cardio'), 'Abs': _('Abs'),
+            'Upper': _('Upper'), 'Full body': _('Full body'),
+        }.get(tag, tag)
+
     @api.model
     def _day_tags(self, logs, workouts):
         tags = []
@@ -75,7 +82,7 @@ class GymStrengthLog(models.Model):
                 tag = TAG_BY_GROUP.get(key)
                 if tag and tag not in tags:
                     tags.append(tag)
-        return tags
+        return [self._tag_label(tag) for tag in tags]
 
     def _entry_dict(self):
         self.ensure_one()
@@ -84,7 +91,7 @@ class GymStrengthLog(models.Model):
             'exercise_id': self.exercise_id.id,
             'name': self.exercise_id.name,
             'metric': self.exercise_id.metric,
-            'muscle': TAG_BY_GROUP.get(self.exercise_id.muscle_group) or '',
+            'muscle': self._tag_label(TAG_BY_GROUP.get(self.exercise_id.muscle_group) or ''),
             'summary': self.summary or '',
             'best': self.chart_value,
             'notes': self.notes or '',

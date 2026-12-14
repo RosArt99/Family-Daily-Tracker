@@ -5,7 +5,7 @@ from odoo import api, fields, models
 from .gym_exercise import MUSCLE_GROUPS
 
 WORKOUT_TYPES = [t for t in MUSCLE_GROUPS if t[0] not in ('core',)] + [
-    ('upper', 'Upper'), ('full_body', 'Full Body')]
+    ('upper', 'Upper'), ('full_body', 'Full Body'), ('abs', 'Abs')]
 
 
 class GymWorkout(models.Model):

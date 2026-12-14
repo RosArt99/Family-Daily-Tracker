@@ -27,6 +27,7 @@ const DAY_TYPES = [
     ["back", _t("Back")],
     ["cardio", _t("Cardio")],
     ["full_body", _t("Full body")],
+    ["abs", _t("Abs")],
 ];
 const WEEKDAYS = [_t("Mon"), _t("Tue"), _t("Wed"), _t("Thu"), _t("Fri"), _t("Sat"), _t("Sun")];
 

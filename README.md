@@ -18,6 +18,14 @@ their own key.
 
 ## Modules
 
+### Languages
+The code and the screens are written in **English**; every module ships Russian and Ukrainian
+translations (`addons/*/i18n/ru.po`, `uk.po`). Three flags on the Home page switch your own
+language (saved on your user): 🇬🇧 English, the rainbow flag for Russian, 🇺🇦 Ukrainian. The assistant
+writes its messages in the language of the person they are for. To refresh the translations after
+changing texts: export a module's `.pot` (`odoo --i18n-export=x.pot --modules=<module>`), merge it
+into the `.po` files and fill in the new lines.
+
 ### `family_tracker` — Groceries + shared shell
 - **Barcode scanning** (`/groceries/scan`): scan to add to the shopping list, scan again at
   checkout to mark it bought, scan once more when it's finished. Works from the phone camera in

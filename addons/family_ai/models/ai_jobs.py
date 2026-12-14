@@ -3,9 +3,10 @@ import logging
 from datetime import date, datetime
 
 import pytz
+from babel import dates as babel_dates
 from dateutil.relativedelta import relativedelta
 
-from odoo import api, models
+from odoo import _, api, models
 
 _logger = logging.getLogger(__name__)
 
@@ -89,10 +90,17 @@ class FamilyAiJobs(models.AbstractModel):
             [('partner_id', '=', user.partner_id.id)]))
 
     @api.model
+    def _month_name(self, day):
+        """'November 2026' in the current language."""
+        return babel_dates.format_date(day, 'LLLL yyyy', locale=(self.env.lang or 'en_US'))
+
+    @api.model
     def _cron_hourly(self):
         for user in self._family_users():
             now = self._local_now(user)
-            for job in (self._job_protein, self._job_finance_forecast, self._job_finance_month):
+            # Titles and fallback texts in the person's own language.
+            jobs = self.with_context(lang=user.lang)
+            for job in (jobs._job_protein, jobs._job_finance_forecast, jobs._job_finance_month):
                 try:
                     with self.env.cr.savepoint():
                         job(user, now)
@@ -176,7 +184,7 @@ class FamilyAiJobs(models.AbstractModel):
         facts = self._protein_facts(user, now.date())
         if not facts:
             return
-        title = 'Белок: не хватает %s г' % facts['gap']
+        title = _('Protein: %s g to go', facts['gap'])
 
         def line(o):
             return '- %s: %s г -> %s г белка, %s ккал' % (o['name'], o['grams'], round(o['protein']), o['kcal'])
@@ -199,9 +207,9 @@ class FamilyAiJobs(models.AbstractModel):
             others='\n'.join(line(o) for o in facts['options'] if o not in facts['combo']) or '-',
             rest=(', после него всё ещё не хватит %s г' % facts['still_missing']) if facts['still_missing'] else '',
             **{k: facts[k] for k in ('goal', 'eaten', 'gap', 'kcal_left', 'kcal_goal', 'combo_protein', 'combo_kcal')})
-        text = self.env['family.ai']._ask(prompt, max_tokens=1200)
+        text = self.env['family.ai']._ask(prompt, max_tokens=1200, lang=user.lang)
         if not text:
-            text = 'До нормы белка не хватает %s г. Можно так: %s.' % (
+            text = _('%s g of protein to go. For example: %s.') % (
                 facts['gap'], ', '.join('%s %s г' % (o['name'], o['grams']) for o in facts['combo']) or '-')
         Message._post(user, 'protein', title, text, period_key=key)
 
@@ -262,10 +270,10 @@ class FamilyAiJobs(models.AbstractModel):
             "совет на оставшиеся дни. Без упрёков, спокойно. Используй только эти цифры."
         ).format(month=month, elapsed=elapsed, days=days_in_month, person=self._person_line(user),
                  flags='\n'.join('- ' + f for f in flags))
-        text = self.env['family.ai']._ask(prompt, max_tokens=1200)
+        text = self.env['family.ai']._ask(prompt, max_tokens=1200, lang=user.lang)
         if not text:
-            text = 'Середина месяца, при таком темпе:\n' + '\n'.join('• ' + f for f in flags)
-        Message._post(user, 'finance_forecast', 'Финансы: прогноз на %s' % month, text, period_key=key)
+            text = _('Mid-month, at this pace:') + '\n' + '\n'.join('• ' + f for f in flags)
+        Message._post(user, 'finance_forecast', _('Money: forecast for %s', self._month_name(today)), text, period_key=key)
 
     @api.model
     def _flag(self, flags, label, spent, expected, limit, previous, wording, symbol):
@@ -357,10 +365,13 @@ class FamilyAiJobs(models.AbstractModel):
             "о личных цифрах (и о крипте одной фразой, если она есть), закончи одним коротким советом на новый месяц. "
             "Используй только эти цифры, ничего не пересчитывай."
         ).format(person=self._person_line(user), facts='\n'.join(facts), cats='\n'.join(cat_lines) or '-')
-        text = self.env['family.ai']._ask(prompt, max_tokens=1500)
+        text = self.env['family.ai']._ask(prompt, max_tokens=1500, lang=user.lang)
         if not text:
             text = '\n'.join(facts[1:] + cat_lines)
-        title = 'Итог: %s%s' % (month, (' - %s' % verdict) if verdict else '')
+        title = _('Month report: %s', self._month_name(last))
+        if verdict:
+            title += ' - ' + {'отличный': _('excellent'), 'хороший': _('good'), 'напряжённый': _('tight'),
+                              'в минус': _('in the red')}[verdict]
         Message._post(user, 'finance_month', title, text, period_key=key)
 
     # ------------------------------------------------------------------ manual runs (testing)

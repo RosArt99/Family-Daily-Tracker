@@ -1,6 +1,8 @@
 /** @odoo-module **/
 
 import { Component, onMounted, onWillUnmount, useRef, useState } from "@odoo/owl";
+import { _t } from "@web/core/l10n/translation";
+
 
 const HEIGHT = 230;          // plot area, px
 const PAD_TOP = 26;          // room for the B/S markers above the highest point
@@ -9,7 +11,7 @@ const PERIODS = [
     { key: "1m", label: "1M", days: 31 },
     { key: "3m", label: "3M", days: 92 },
     { key: "6m", label: "6M", days: 183 },
-    { key: "all", label: "All", days: 0 },
+    { key: "all", label: _t("All"), days: 0 },
 ];
 const RIGHT_SPACE = 0.12;    // empty space right of the latest day when a period is chosen
 const RIGHT_SLACK = 0.5;     // dragging can leave up to half the screen empty on the right
@@ -282,7 +284,7 @@ export class CryptoChart extends Component {
                     value: money(s.values[hover]),
                     trades: s.markers
                         .filter((m) => m.i === hover)
-                        .map((m) => `${m.kind === "B" ? "Buy" : "Sell"} ${m.qty} @ $${m.price.toLocaleString("en-US")}`),
+                        .map((m) => `${m.kind === "B" ? _t("Buy") : _t("Sell")} ${m.qty} @ $${m.price.toLocaleString("en-US")}`),
                 })),
             };
         }

@@ -3,6 +3,7 @@
 import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
 import { Component, onWillStart, useState } from "@odoo/owl";
+import { _t } from "@web/core/l10n/translation";
 
 // Odoo serves its service worker (with mail's push handlers appended) here, scoped to /web.
 const SW_URL = "/web/service-worker.js";
@@ -108,10 +109,10 @@ export class FamilyPushCard extends Component {
                 previous_endpoint: previousEndpoint !== subscription.endpoint ? previousEndpoint : null,
             });
             this.state.status = "on";
-            this.notification.add("Уведомления включены на этом телефоне", { type: "success" });
+            this.notification.add(_t("Notifications are on for this phone"), { type: "success" });
         } catch (error) {
             console.error("family_ai: push subscribe failed", error);
-            this.notification.add(`Не получилось включить уведомления: ${error.message || error}`, {
+            this.notification.add(_t("Could not turn on notifications: %s", error.message || error), {
                 type: "danger",
             });
         } finally {
@@ -154,7 +155,7 @@ export class FamilyPushCard extends Component {
             const result = await this.rpc("/family/push/test");
             this.state.lastText = result.text;
             if (!result.pushed) {
-                this.notification.add("Сообщение создано, но push не ушёл: на сервере нет этого телефона.", {
+                this.notification.add(_t("The message was made, but no push went out: this phone is not registered on the server."), {
                     type: "warning",
                 });
             }

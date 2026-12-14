@@ -1,4 +1,4 @@
-from odoo import api, fields, models
+from odoo import _, api, fields, models
 
 # Every spending category the Expenses screens know. Groceries and Housing have their own models
 # (a bill has a food/household split and a store, rent has a month it is for); the rest are plain

@@ -8,7 +8,7 @@
                 <button t-foreach="state.data.people" t-as="person" t-key="person.id" type="button"
                         class="o_gym_diary_person" t-att-class="{'o_active': person.id === owner.id}"
                         t-on-click="() => this.openDiaryOf(person)">
-                    <t t-esc="person.is_me ? 'Me' : person.name"/>
+                    <t t-if="person.is_me">Me</t><t t-else="" t-esc="person.name"/>
                 </button>
             </div>
             <div class="o_gym_diary_banner" t-if="!owner.is_me">

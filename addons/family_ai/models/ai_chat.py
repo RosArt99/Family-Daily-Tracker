@@ -7,7 +7,7 @@ from dateutil.relativedelta import relativedelta
 from odoo import _, api, fields, models
 from odoo.exceptions import UserError
 
-from .ai_client import MODEL
+from .ai_client import MODEL, language_name
 from .ai_jobs import CATEGORY_RU, MONTHS_RU, _money
 
 _logger = logging.getLogger(__name__)
@@ -15,13 +15,12 @@ _logger = logging.getLogger(__name__)
 MAX_TOOL_ROUNDS = 8
 MAX_STORED_MESSAGES = 40       # API messages kept per conversation
 NEW_CHAT_AFTER = timedelta(hours=6)   # a question after a long pause starts a fresh conversation
-WEEKDAYS_RU = ['понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота', 'воскресенье']
 
 CHAT_SYSTEM = """You are the family assistant inside a private home app used by two people (a couple) on their iPhones.
 You can look things up with tools: what is in stock at home (groceries), the shopping list, meals and nutrition, weight, family finances (amounts in the family's base currency) and the crypto portfolio (in US dollars).
 
 How to answer:
-- Always answer in Russian, informal ("ты"); speak of yourself in the masculine ("добавил", "нашёл"). Short and to the point: usually 1-5 sentences or a list. Plain text: no markdown headings, no tables, no bold.
+- Answer in the user's language (given below), informal ("ты"/"ти" in Russian/Ukrainian); speak of yourself in the masculine. Short and to the point: usually 1-5 sentences or a list. Plain text: no markdown headings, no tables, no bold.
 - Lists (products, payments, options...): never run items together with commas. Put each item on its own line starting with "• ". When there are several kinds, give each group a short title line ending with ":" and an empty line between groups, e.g.
 Шоколад и конфеты:
 • Milka Toffee Wholenut
@@ -180,7 +179,7 @@ class FamilyAiChat(models.Model):
     def send(self, text):
         text = (text or '').strip()
         if not text:
-            raise UserError(_('Напиши вопрос.'))
+            raise UserError(_('Type a question.'))
         chat = self._mine()
         if chat.last_at and fields.Datetime.now() - chat.last_at > NEW_CHAT_AFTER:
             chat._reset()
@@ -219,18 +218,19 @@ class FamilyAiChat(models.Model):
         me = self.user_id
         partner = self._partner()
         today = fields.Date.context_today(self.with_user(me))
-        who = 'Ты говоришь с: %s (%s).' % (me.name.split(' ')[0], 'женщина' if Jobs._is_female(me) else 'мужчина')
+        who = 'You talk to: %s (%s).' % (me.name.split(' ')[0], 'woman' if Jobs._is_female(me) else 'man')
         if partner:
-            who += ' Партнёр ("partner" в инструментах): %s (%s).' % (
-                partner.name.split(' ')[0], 'женщина' if Jobs._is_female(partner) else 'мужчина')
-        return CHAT_SYSTEM + '\n%s\nСегодня %s, %s.' % (who, today.isoformat(), WEEKDAYS_RU[today.weekday()])
+            who += ' Partner ("partner" in the tools): %s (%s).' % (
+                partner.name.split(' ')[0], 'woman' if Jobs._is_female(partner) else 'man')
+        return CHAT_SYSTEM + "\n%s\nToday is %s, %s. The user's language: %s." % (
+            who, today.isoformat(), today.strftime('%A'), language_name(me.lang))
 
     def _run(self, messages):
         """Ask, run the tools Claude calls, repeat until it answers. Returns
         (answer text, updated messages, whether the shopping list changed)."""
         Ai = self.env['family.ai']
         if not Ai._is_configured():
-            return 'Помощник не настроен: на сервере нет ключа ANTHROPIC_API_KEY.', messages[:-1], False
+            return _('The assistant is not set up: no ANTHROPIC_API_KEY on the server.'), messages[:-1], False
         import anthropic
 
         client = anthropic.Anthropic(timeout=60.0, max_retries=2)
@@ -252,16 +252,16 @@ class FamilyAiChat(models.Model):
                 )
             except anthropic.APIStatusError as e:
                 _logger.error('family_ai chat: API error %s: %s', e.status_code, e)
-                return 'Помощник сейчас недоступен (ошибка %s). Попробуй позже.' % e.status_code, before, changed
+                return _('The assistant is not available right now (error %s). Try later.', e.status_code), before, changed
             except anthropic.APIConnectionError as e:
                 _logger.warning('family_ai chat: no connection: %s', e)
-                return 'Нет связи с помощником. Попробуй ещё раз.', before, changed
+                return _('Cannot reach the assistant. Try again.'), before, changed
 
             usage = response.usage
             _logger.info('family_ai chat: %s in (+%s cached) / %s out tokens', usage.input_tokens,
                          getattr(usage, 'cache_read_input_tokens', 0) or 0, usage.output_tokens)
             if response.stop_reason == 'refusal':
-                return 'На это я ответить не могу.', before, changed
+                return _('I cannot answer that.'), before, changed
             messages.append({'role': 'assistant', 'content': [_block_to_dict(b) for b in response.content]})
             tool_uses = [b for b in response.content if b.type == 'tool_use']
             if response.stop_reason != 'tool_use' or not tool_uses:
@@ -281,7 +281,7 @@ class FamilyAiChat(models.Model):
                     results.append({'type': 'tool_result', 'tool_use_id': tool.id,
                                     'content': 'Error: %s' % e, 'is_error': True})
             messages.append({'role': 'user', 'content': results})
-        return 'Не получилось найти ответ, попробуй спросить проще.', before, changed
+        return _('I could not find an answer, try asking more simply.'), before, changed
 
     # ------------------------------------------------------------------ tools
 

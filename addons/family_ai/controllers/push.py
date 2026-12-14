@@ -1,6 +1,6 @@
 import logging
 
-from odoo import http
+from odoo import _, http
 from odoo.http import request
 
 _logger = logging.getLogger(__name__)
@@ -50,15 +50,16 @@ class FamilyPushController(http.Controller):
         in one tap. Without an answer from Claude the push still goes out, saying why."""
         user = request.env.user
         name = (user.name or '').split(' ')[0]
-        text = request.env['family.ai']._ask(
-            'Напиши одно короткое (до 20 слов) дружелюбное приветствие для %s: уведомления '
-            'от семейного помощника теперь работают на этом телефоне.' % name,
+        env = request.env
+        text = env['family.ai']._ask(
+            'Write one short (up to 20 words) friendly hello for %s: notifications from the family '
+            'assistant now work on this phone.' % name,
             max_tokens=500,
         )
         if not text:
-            text = ('Push работает, но помощник не ответил: проверь ключ ANTHROPIC_API_KEY '
-                    'и лог Odoo (family_ai).')
-        message = request.env['family.ai.message']._post(user, 'test', 'Проверка уведомлений', text)
+            text = _('Push works, but the assistant did not answer: check ANTHROPIC_API_KEY '
+                         'and the Odoo log (family_ai).')
+        message = env['family.ai.message']._post(user, 'test', _('Notification test'), text)
         return {'ok': True, 'message_id': message.id, 'pushed': message.pushed, 'text': text}
 
     def _device_count(self):

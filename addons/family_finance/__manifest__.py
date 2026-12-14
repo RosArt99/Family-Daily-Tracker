@@ -1,6 +1,6 @@
 {
     'name': 'Family Finance',
-    'version': '17.0.1.7.0',
+    'version': '17.0.1.8.0',
     'category': 'Productivity',
     'summary': 'Grocery bills, income and savings plans for the family',
     'author': 'Ros',

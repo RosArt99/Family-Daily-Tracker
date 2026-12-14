@@ -1,0 +1,3295 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20260908\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 18:59+0000\n"
+"PO-Revision-Date: 2026-12-14 18:59+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid "%d kcal a day is below the usual minimum (%d) - consider a later date."
+msgstr ""
+"%d ккал в день ниже обычного минимума (%d) — лучше выбрать более позднюю "
+"дату."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_recipe.py:0
+#, python-format
+msgid "%s cannot be an ingredient of itself (even through another recipe)."
+msgstr "%s не может быть ингредиентом самого себя (даже через другой рецепт)."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/recipes_screen.js:0
+#, python-format
+msgid "%s is in the diary"
+msgstr "%s есть в дневнике"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/groceries_picker.js:0
+#, python-format
+msgid "%s is not a food product."
+msgstr "%s не является продуктом питания."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "%s kg ahead of plan"
+msgstr "%s кг впереди плана"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "%s kg behind plan"
+msgstr "%s кг отстаёшь от плана"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "'s diary"
+msgstr "Дневник — "
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "(suggested date)"
+msgstr "(предлагаемая дата)"
+
+#. module: family_gym
+#: model:ir.model.fields,help:family_gym.field_gym_restaurant_item__serving_g
+msgid "0 when the menu does not say."
+msgstr "0, если в меню не указано."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_recipe.py:0
+#: model:ir.model.constraint,message:family_gym.constraint_gym_recipe_servings_positive
+#, python-format
+msgid "A recipe makes at least one serving."
+msgstr "Рецепт готовится минимум на одну порцию."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "About"
+msgstr "О приложении"
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_strength_log.py:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__abs
+#, python-format
+msgid "Abs"
+msgstr "Пресс"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#: code:addons/family_gym/static/src/xml/gym_graph.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Add"
+msgstr "Добавить"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "Add New Recipe"
+msgstr "Добавить рецепт"
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_recipe.py:0
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "Add at least one ingredient."
+msgstr "Добавь хотя бы один ингредиент."
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_strength_log.py:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#, python-format
+msgid "Add at least one set."
+msgstr "Добавь хотя бы один подход."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#, python-format
+msgid "Add food"
+msgstr "Добавить продукт"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid ""
+"Add food from your Groceries - or another recipe - and set how much of it "
+"goes in."
+msgstr ""
+"Добавь продукт из Продуктов или другой рецепт и укажи, сколько его нужно."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Add ingredient"
+msgstr "Добавить ингредиент"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "Add ingredients"
+msgstr "Добавить ингредиенты"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Add recipe"
+msgstr "Добавить рецепт"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Add set"
+msgstr "Добавить подход"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Add to"
+msgstr "Добавить в"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "Add to %s"
+msgstr "Добавить в %s"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Add weight"
+msgstr "Добавить вес"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Add your height in the weight plan to see your BMI."
+msgstr "Укажи рост в плане веса, чтобы увидеть ИМТ."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Age"
+msgstr "Возраст"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__age
+msgid "Age (years)"
+msgstr "Возраст (лет)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "All"
+msgstr "Все"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "All Products"
+msgstr "Все продукты"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "All weigh-ins"
+msgstr "Все взвешивания"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__quantity_g
+msgid "Amount (g/ml)"
+msgstr "Количество (г/мл)"
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_meal_log_quantity_positive
+msgid "Amount cannot be negative."
+msgstr "Количество не может быть отрицательным."
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_exercise_name_uniq
+msgid "An exercise with this name already exists."
+msgstr "Упражнение с таким названием уже есть."
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_recipe_ingredient_one_source
+msgid "An ingredient is either a food or a recipe."
+msgstr "Ингредиент — это либо продукт, либо рецепт."
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_recipe_ingredient_quantity_positive
+msgid "An ingredient needs a weight above zero."
+msgstr "Вес ингредиента должен быть больше нуля."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__muscle_group__arms
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__arms
+#, python-format
+msgid "Arms"
+msgstr "Руки"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__user_id
+msgid "Author"
+msgstr "Автор"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Avg"
+msgstr "Среднее"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "BMI"
+msgstr "ИМТ"
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_strength_log.py:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__muscle_group__back
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__back
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+#, python-format
+msgid "Back"
+msgstr "Спина"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_list
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_form
+#, python-format
+msgid "Best"
+msgstr "Лучший"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__chart_value
+msgid "Best (kg or reps)"
+msgstr "Лучший (кг или повторы)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Best of the session"
+msgstr "Лучший за тренировку"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_profile_form
+msgid "Body"
+msgstr "Тело"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_weight_log
+msgid "Body Weight Log"
+msgstr "Журнал веса"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_weight_log_graph
+msgid "Body weight"
+msgstr "Вес тела"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_meal_log__meal_type__breakfast
+msgid "Breakfast"
+msgstr "Завтрак"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_restaurant_item__category__burger
+msgid "Burgers"
+msgstr "Бургеры"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "C:"
+msgstr "У:"
+
+#. module: family_gym
+#: model:ir.actions.act_window,name:family_gym.action_gym_workout
+msgid "Calendar"
+msgstr "Календарь"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__calories
+msgid "Calories"
+msgstr "Калории"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__calorie_goal
+msgid "Calories (kcal/day)"
+msgstr "Калории (ккал/день)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "Calories Consumed"
+msgstr "Съедено калорий"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "Calories Remaining"
+msgstr "Осталось калорий"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_graph
+msgid "Calories per day"
+msgstr "Калорий в день"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Cancel"
+msgstr "Отмена"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__carbs
+#, python-format
+msgid "Carbs"
+msgstr "Углеводы"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__carbs
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__carbs
+msgid "Carbs (g)"
+msgstr "Углеводы (г)"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__carbs_goal
+msgid "Carbs (g/day)"
+msgstr "Углеводы (г/день)"
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_strength_log.py:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__muscle_group__cardio
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__cardio
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+#, python-format
+msgid "Cardio"
+msgstr "Кардио"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__category_id
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__category
+#, python-format
+msgid "Category"
+msgstr "Категория"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Change"
+msgstr "Изменить"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__check_in
+msgid "Check In"
+msgstr "Отметить приход"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__check_out
+msgid "Check Out"
+msgstr "Отметить уход"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__muscle_group__chest
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__chest
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+#, python-format
+msgid "Chest"
+msgstr "Грудь"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_restaurant_item__category__chicken
+msgid "Chicken"
+msgstr "Курица"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "Choose a category"
+msgstr "Выбери категорию"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_meal_log.py:0
+#, python-format
+msgid "Choose a person of the family."
+msgstr "Выбери члена семьи."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/groceries_picker.js:0
+#, python-format
+msgid "Choose food"
+msgstr "Выбери продукт"
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_strength_log.py:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#, python-format
+msgid "Choose or type an exercise."
+msgstr "Выбери или введи упражнение."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_form
+#, python-format
+msgid "Choose, or type a new exercise"
+msgstr "Выбери или введи новое упражнение"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Choose, or type a new one"
+msgstr "Выбери или введи новое"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Close"
+msgstr "Закрыть"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__source__wifi
+msgid "Club Wi-Fi"
+msgstr "Wi-Fi в клубе"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__code
+msgid "Code"
+msgstr "Код"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_form
+msgid "Comment"
+msgstr "Комментарий"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__muscle_group__core
+#, python-format
+msgid "Core"
+msgstr "Корпус"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_category__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__create_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__create_uid
+msgid "Created by"
+msgstr "Создал"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_category__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__create_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__create_date
+msgid "Created on"
+msgstr "Создано"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Current weight"
+msgstr "Текущий вес"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_profile_form
+#, python-format
+msgid "Daily goals"
+msgstr "Дневные цели"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__date
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__date
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__date
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__date
+#, python-format
+msgid "Date"
+msgstr "Дата"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/gym_graph.js:0
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_search
+#, python-format
+msgid "Day"
+msgstr "День"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Delete"
+msgstr "Удалить"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "Delete %s?"
+msgstr "Удалить %s?"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "Delete %s? Days you already logged it in keep their calories."
+msgstr ""
+"Удалить %s? Дни, в которых ты это уже отмечал(а), сохранят свои калории."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "Delete %s? Its %s dishes stay, they just have no category."
+msgstr "Удалить %s? Его блюда %s останутся, у них просто не будет категории."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Delete category"
+msgstr "Удалить категорию"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#, python-format
+msgid "Delete entry"
+msgstr "Удалить запись"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "Delete recipe"
+msgstr "Удалить рецепт"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__description
+#, python-format
+msgid "Description"
+msgstr "Описание"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_restaurant_item__category__dessert
+msgid "Desserts"
+msgstr "Десерты"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_meal_log__meal_type__dinner
+msgid "Dinner"
+msgstr "Ужин"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Discard"
+msgstr "Отменить"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_category__recipe_ids
+msgid "Dishes"
+msgstr "Блюда"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_category__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__display_name
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__display_name
+msgid "Display Name"
+msgstr "Отображаемое имя"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_restaurant_item__category__drink
+msgid "Drinks"
+msgstr "Напитки"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__duration_min
+msgid "Duration (min)"
+msgstr "Длительность (мин)"
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_profile_user_uniq
+msgid "Each person has exactly one profile."
+msgstr "У каждого человека ровно один профиль."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_meal_log.py:0
+#: code:addons/family_gym/models/gym_meal_log.py:0
+#: code:addons/family_gym/models/gym_meal_log.py:0
+#, python-format
+msgid "Eat at least a little of it."
+msgstr "Съешь хотя бы немного."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_meal_log.py:0
+#: code:addons/family_gym/models/gym_meal_log.py:0
+#, python-format
+msgid "Eat at least a part of it."
+msgstr "Съешь хотя бы часть."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Edit"
+msgstr "Изменить"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Edit exercise"
+msgstr "Изменить упражнение"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "Edit goals"
+msgstr "Изменить цели"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "Edit recipe"
+msgstr "Изменить рецепт"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#, python-format
+msgid "Enter your weight."
+msgstr "Введи свой вес."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "Essential product"
+msgstr "Важный продукт"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__is_estimate
+#, python-format
+msgid "Estimate"
+msgstr "Оценка"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "Every ingredient needs a weight above zero."
+msgstr "У каждого ингредиента должен быть вес больше нуля."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__exercise_id
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__log_id
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_exercise_form
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_form
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_search
+#, python-format
+msgid "Exercise"
+msgstr "Упражнение"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_strength_log
+msgid "Exercise Session"
+msgstr "Тренировка"
+
+#. module: family_gym
+#: model:ir.ui.menu,name:family_gym.menu_gym_sessions
+msgid "Exercise Sessions"
+msgstr "Тренировки"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_strength_set
+msgid "Exercise Set"
+msgstr "Подход"
+
+#. module: family_gym
+#: model:ir.ui.menu,name:family_gym.menu_gym_exercise_types
+msgid "Exercise Types"
+msgstr "Типы упражнений"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_graph
+msgid "Exercise progress"
+msgstr "Прогресс упражнений"
+
+#. module: family_gym
+#: model:ir.actions.act_window,name:family_gym.action_gym_strength_log
+msgid "Exercise sessions"
+msgstr "Тренировки"
+
+#. module: family_gym
+#: model:ir.actions.act_window,name:family_gym.action_gym_exercise
+#: model:ir.actions.client,name:family_gym.action_gym_exercises_screen
+#: model:ir.ui.menu,name:family_gym.menu_gym_exercises
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_exercise_list
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_list
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_form
+msgid "Exercises"
+msgstr "Упражнения"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "F:"
+msgstr "Ж:"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__fat
+#, python-format
+msgid "Fat"
+msgstr "Жиры"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__fat
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__fat
+msgid "Fat (g)"
+msgstr "Жиры (г)"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__fat_goal
+msgid "Fat (g/day)"
+msgstr "Жиры (г/день)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_profile__sex__female
+#, python-format
+msgid "Female"
+msgstr "Женский"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Fewer"
+msgstr "Меньше"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Fewer servings"
+msgstr "Меньше порций"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "Fill in the details below"
+msgstr "Заполни данные ниже"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid "Fill in: %s."
+msgstr "Заполни: %s."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Fine tune"
+msgstr "Точная настройка"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Finish"
+msgstr "Готово"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__cooked_weight_g
+msgid "Finished dish weight (g)"
+msgstr "Вес готового блюда (г)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "First"
+msgstr "Первый"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_profile
+msgid "Fitness Profile & Daily Goals"
+msgstr "Профиль фитнеса и дневные цели"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__product_id
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__product_id
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_form
+#, python-format
+msgid "Food"
+msgstr "Еда"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Food you have in stock"
+msgstr "Продукты, которые у тебя есть"
+
+#. module: family_gym
+#: model:ir.model.fields,help:family_gym.field_gym_workout__notes
+msgid "Free text, e.g. \"pressed 120 kg on legs - new personal record\"."
+msgstr "Свободный текст, например \"жим ногами 120 кг - новый личный рекорд\"."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Fri"
+msgstr "Пт"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_graph.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "From"
+msgstr "От"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "From Groceries"
+msgstr "Из продуктов"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__full_body
+msgid "Full Body"
+msgstr "Full Body"
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_strength_log.py:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Full body"
+msgstr "Всё тело"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid ""
+"Gaining faster than 0.5%% a week (%.1f%%) will be mostly fat - consider a "
+"later date."
+msgstr ""
+"Набор быстрее 0.5%% в неделю (%.1f%%) будет в основном жиром - лучше выбрать"
+" более позднюю дату."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_recipe.py:0
+#: code:addons/family_gym/models/gym_recipe.py:0
+#, python-format
+msgid "Give the category a name."
+msgstr "Дай категории название."
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_recipe.py:0
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "Give the recipe a name."
+msgstr "Дай рецепту название."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "Goal"
+msgstr "Цель"
+
+#. module: family_gym
+#: model:ir.actions.act_window,name:family_gym.action_gym_profile
+#: model:ir.ui.menu,name:family_gym.menu_gym_goals
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_profile_form
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_profile_list
+msgid "Goals"
+msgstr "Цели"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Grams"
+msgstr "Граммы"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Grams eaten"
+msgstr "Съедено граммов"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_weight_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+msgid "Group By"
+msgstr "Группировать по"
+
+#. module: family_gym
+#: model:ir.ui.menu,name:family_gym.menu_gym_root
+msgid "Gym & Fit"
+msgstr "Gym & Fit"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Gym Day"
+msgstr "День в зале"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_exercise
+msgid "Gym Exercise"
+msgstr "Упражнение в зале"
+
+#. module: family_gym
+#: model:ir.ui.menu,name:family_gym.menu_gym_visits
+msgid "Gym Visits"
+msgstr "Посещения зала"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Gym visit"
+msgstr "Визит в зал"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__gym_days_per_week
+#, python-format
+msgid "Gym visits per week"
+msgstr "Визитов в зал в неделю"
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_profile_gym_days_range
+msgid "Gym visits per week must be between 0 and 7."
+msgstr "Визитов в зал в неделю должно быть от 0 до 7."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Height"
+msgstr "Рост"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__height_cm
+msgid "Height (cm)"
+msgstr "Рост (см)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "History"
+msgstr "История"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "How it is cooked, tips, what it goes with..."
+msgstr "Как готовится, советы, с чем подаётся..."
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_category__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__id
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__id
+msgid "ID"
+msgstr "ID"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "In Stock"
+msgstr "В наличии"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Info"
+msgstr "Инфо"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__ingredient_ids
+#, python-format
+msgid "Ingredients"
+msgstr "Ингредиенты"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_graph.xml:0
+#, python-format
+msgid "Interval"
+msgstr "Интервал"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_recipe.py:0
+#, python-format
+msgid "It is an ingredient of: %s. Take it out of there first."
+msgstr "Это ингредиент для: %s. Сначала убери его оттуда."
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__item_count
+msgid "Item Count"
+msgstr "Количество позиций"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_restaurant_item__category__kebab
+msgid "Kebab"
+msgstr "Кебаб"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Last"
+msgstr "Последний"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_category__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__write_uid
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__write_uid
+msgid "Last Updated by"
+msgstr "Последнее изменение: кем"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_category__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__write_date
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__write_date
+msgid "Last Updated on"
+msgstr "Последнее изменение: когда"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Last measurement"
+msgstr "Последнее измерение"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Last time:"
+msgstr "В прошлый раз:"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Last:"
+msgstr "Последний:"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Leave Finish empty and a sensible date is suggested."
+msgstr "Оставь поле «Готово» пустым, и будет предложена подходящая дата."
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_strength_log.py:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__muscle_group__legs
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__legs
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+#, python-format
+msgid "Legs"
+msgstr "Ноги"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Less"
+msgstr "Меньше"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Log an exercise"
+msgstr "Записать упражнение"
+
+#. module: family_gym
+#: model_terms:ir.actions.act_window,help:family_gym.action_gym_strength_log
+msgid "Log your first exercise"
+msgstr "Запиши первое упражнение"
+
+#. module: family_gym
+#: model_terms:ir.actions.act_window,help:family_gym.action_gym_meal_log
+msgid "Log your first meal"
+msgstr "Запиши первый приём пищи"
+
+#. module: family_gym
+#: model_terms:ir.actions.act_window,help:family_gym.action_gym_weight_log
+msgid "Log your first weigh-in"
+msgstr "Запиши первое взвешивание"
+
+#. module: family_gym
+#: model_terms:ir.actions.act_window,help:family_gym.action_gym_workout
+msgid "Log your first workout"
+msgstr "Запиши свою первую тренировку"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__logo
+msgid "Logo"
+msgstr "Логотип"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid ""
+"Losing more than 1%% of your weight a week (%.1f%%) risks losing muscle - "
+"consider a later date."
+msgstr ""
+"Потеря более 1%% веса в неделю (%.1f%%) грозит потерей мышц — лучше выбрать "
+"более позднюю дату."
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_meal_log__meal_type__lunch
+msgid "Lunch"
+msgstr "Обед"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_profile__sex__male
+#, python-format
+msgid "Male"
+msgstr "Мужской"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "Manage categories"
+msgstr "Управление категориями"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_weight_log__source__manual
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__source__manual
+msgid "Manual"
+msgstr "Вручную"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Max"
+msgstr "Макс"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_restaurant_form
+msgid "McDonald's"
+msgstr "McDonald's"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "McDonald's, KFC, Burger King..."
+msgstr "McDonald's, KFC, Burger King..."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Me"
+msgstr "Я"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__meal_type
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_search
+msgid "Meal"
+msgstr "Приём пищи"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Meal (today)"
+msgstr "Приём пищи (сегодня)"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_meal_log
+msgid "Meal Log"
+msgstr "Журнал питания"
+
+#. module: family_gym
+#: model:ir.actions.act_window,name:family_gym.action_gym_meal_log
+#: model:ir.ui.menu,name:family_gym.menu_gym_meal_reports
+msgid "Meal Reports"
+msgstr "Отчёты о питании"
+
+#. module: family_gym
+#: model:ir.actions.client,name:family_gym.action_gym_meals_diary
+#: model:ir.ui.menu,name:family_gym.menu_gym_meals
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_list
+msgid "Meals"
+msgstr "Питание"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__measured_at
+msgid "Measured At"
+msgstr "Время измерения"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__item_ids
+msgid "Menu"
+msgstr "Меню"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_restaurant_item__category__menu
+msgid "Menu / meals"
+msgstr "Меню / питание"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid ""
+"Menu of the Polish restaurants. Values are community data (FatSecret) and can differ slightly\n"
+"                        from the chain's own figures; menu combos are the sum of their parts."
+msgstr ""
+"Меню польских ресторанов. Значения — данные сообщества (FatSecret) и могут немного отличаться\n"
+"                        от официальных данных сети; комбо считаются как сумма их частей."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Min"
+msgstr "Мин"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_weight_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+msgid "Mine"
+msgstr "Мои"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Mon"
+msgstr "Пн"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/gym_graph.js:0
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_weight_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+#, python-format
+msgid "Month"
+msgstr "Месяц"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "More"
+msgstr "Ещё"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "More servings"
+msgstr "Больше порций"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__muscle_group
+msgid "Muscle Group"
+msgstr "Группа мышц"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "My Saved Food"
+msgstr "Мои сохранённые продукты"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "My plan"
+msgstr "Мой план"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__name
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__name
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_category__name
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__name
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__name
+msgid "Name"
+msgstr "Название"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "New category..."
+msgstr "Новая категория..."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "New exercise type"
+msgstr "Новый тип упражнения"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "New recipe"
+msgstr "Новый рецепт"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "New:"
+msgstr "Новое:"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "Next day"
+msgstr "Следующий день"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Next month"
+msgstr "Следующий месяц"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "No category"
+msgstr "Без категории"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "No dishes here yet."
+msgstr "Блюд пока нет."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "No nutrition data for this product in Groceries yet"
+msgstr "Пока нет данных о питательности этого продукта в Продуктах"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "No other recipes yet."
+msgstr "Других рецептов пока нет."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/groceries_picker.js:0
+#, python-format
+msgid "No product with barcode %s in Groceries yet."
+msgstr "Продукта со штрихкодом %s в Продуктах пока нет."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "No products found."
+msgstr "Продукты не найдены."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "No recipes yet. Add your first one!"
+msgstr "Рецептов пока нет. Добавь свой первый!"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "No saved food yet. Add your first recipe!"
+msgstr "Сохранённых продуктов пока нет. Добавь свой первый рецепт!"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "No sessions in this period"
+msgstr "За этот период тренировок нет"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "No weigh-ins in this period"
+msgstr "За этот период взвешиваний нет"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "No weigh-ins yet. Tap + to add the first one."
+msgstr "Взвешиваний пока нет. Нажми +, чтобы добавить первое."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "None"
+msgstr "Нет"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "Normal weight"
+msgstr "Нормальный вес"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "Not filed"
+msgstr "Без папки"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#, python-format
+msgid "Not filed yet"
+msgstr "Пока без папки"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__note
+msgid "Note"
+msgstr "Заметка"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__notes
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__notes
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__notes
+#, python-format
+msgid "Notes"
+msgstr "Заметки"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Notes (optional)"
+msgstr "Заметки (необязательно)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Nothing logged for this day yet."
+msgstr "За этот день пока ничего не записано."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "Nothing matches your search."
+msgstr "Ничего не найдено по твоему запросу."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Nothing matches."
+msgstr "Ничего не подходит."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Number of servings"
+msgstr "Количество порций"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "Nutri-Score"
+msgstr "Nutri-Score"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_form
+msgid ""
+"Nutrition (filled from the food and amount; edit freely for free-text foods)"
+msgstr ""
+"Пищевая ценность (заполняется из продукта и количества; для свободного ввода"
+" редактируй вручную)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "Obese I"
+msgstr "Ожирение I"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "Obese II"
+msgstr "Ожирение II"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "Obese III"
+msgstr "Ожирение III"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "One portion is about"
+msgstr "Одна порция примерно"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Open"
+msgstr "Открыть"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Optional"
+msgstr "Необязательно"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__muscle_group__other
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__other
+#, python-format
+msgid "Other"
+msgstr "Другое"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "Overweight"
+msgstr "Избыточный вес"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "P"
+msgstr "Б"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "P:"
+msgstr "Б:"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Per serving"
+msgstr "На порцию"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_weight_log_search
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+msgid "Person"
+msgstr "Человек"
+
+#. module: family_gym
+#: model_terms:ir.actions.act_window,help:family_gym.action_gym_workout
+msgid ""
+"Pick a day, choose the type (chest, back, legs, cardio...) and add a "
+"comment."
+msgstr ""
+"Выбери день, тип (грудь, спина, ноги, кардио...) и добавь комментарий."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Pick a goal and a date: we draw the curve to follow"
+msgstr "Выбери цель и дату: мы построим кривую, по которой будешь двигаться"
+
+#. module: family_gym
+#: model_terms:ir.actions.act_window,help:family_gym.action_gym_meal_log
+msgid ""
+"Pick a product from your pantry (Groceries) and the amount - calories and macros are\n"
+"               calculated from its nutrition data."
+msgstr ""
+"Выбери продукт из своих запасов (Продукты) и количество — калории и БЖУ\n"
+"               считаются по его пищевой информации."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Plan"
+msgstr "План"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__plan_start_date
+msgid "Plan start"
+msgstr "Начало плана"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Portions eaten"
+msgstr "Съедено порций"
+
+#. module: family_gym
+#: model_terms:ir.actions.act_window,help:family_gym.action_gym_weight_log
+msgid ""
+"Press <b>Add</b>, enter the date and your weight (or let the scale do it: weigh-ins from\n"
+"               Zepp Life arrive automatically once the iPhone Shortcut is set up). The graph follows\n"
+"               both of you over time."
+msgstr ""
+"Нажми <b>Добавить</b>, укажи дату и свой вес (или пусть весы сделают это сами: замеры из\n"
+"               Zepp Life приходят автоматически после настройки Команды для iPhone). График\n"
+"               показывает динамику обоих из вас во времени."
+
+#. module: family_gym
+#: model_terms:ir.actions.act_window,help:family_gym.action_gym_strength_log
+msgid ""
+"Press <b>Add</b>, pick the exercise (type a new name to create it) and add a line per\n"
+"               set: weight and reps. The graph shows your heaviest set of each day - choose an\n"
+"               exercise and a period to see how it goes up."
+msgstr ""
+"Нажми <b>Добавить</b>, выбери упражнение (введи новое название, чтобы создать его) и добавь\n"
+"               строку на каждый подход: вес и повторения. График показывает самый тяжёлый подход\n"
+"               за каждый день — выбери упражнение и период, чтобы увидеть рост."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "Previous day"
+msgstr "Предыдущий день"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Previous month"
+msgstr "Предыдущий месяц"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Progress"
+msgstr "Прогресс"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_exercise__metric
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__metric
+msgid "Progress Metric"
+msgstr "Показатель прогресса"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Protein"
+msgstr "Белки"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__proteins
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__proteins
+msgid "Protein (g)"
+msgstr "Белки (г)"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__protein_goal
+msgid "Protein (g/day)"
+msgstr "Белки (г/день)"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__proteins
+msgid "Proteins"
+msgstr "Белки"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#, python-format
+msgid "Quick add"
+msgstr "Быстро добавить"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "Quick add (type a food)"
+msgstr "Быстро добавить (введи продукт)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__recipe_id
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__recipe_id
+#, python-format
+msgid "Recipe"
+msgstr "Рецепт"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_recipe_ingredient
+msgid "Recipe Ingredient"
+msgstr "Ингредиент рецепта"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__name
+msgid "Recipe Name"
+msgstr "Название рецепта"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__sub_recipe_id
+msgid "Recipe as ingredient"
+msgstr "Рецепт как ингредиент"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Recipe name"
+msgstr "Название рецепта"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#: model:ir.actions.client,name:family_gym.action_gym_recipes
+#: model:ir.ui.menu,name:family_gym.menu_recipes_root
+#, python-format
+msgid "Recipes"
+msgstr "Рецепты"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Remove"
+msgstr "Удалить"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#, python-format
+msgid "Remove %s from the diary?"
+msgstr "Удалить %s из дневника?"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Remove %s from this day?"
+msgstr "Удалить %s из этого дня?"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Remove set"
+msgstr "Удалить подход"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Remove the plan"
+msgstr "Удалить план"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Rename by editing the name. Deleting a category keeps its dishes."
+msgstr "Переименуй, изменив название. Удаление категории сохраняет её блюда."
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__reps
+msgid "Reps"
+msgstr "Повторения"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__metric__reps
+msgid "Reps (bodyweight)"
+msgstr "Повторения (с собственным весом)"
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_strength_set_reps_positive
+msgid "Reps cannot be negative."
+msgstr "Повторения не могут быть отрицательными."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Reps only"
+msgstr "Только повторения"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_restaurant
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__restaurant_id
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_restaurant_form
+msgid "Restaurant"
+msgstr "Ресторан"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_restaurant_item
+msgid "Restaurant Menu Item"
+msgstr "Позиция меню ресторана"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__menu_item_id
+msgid "Restaurant dish"
+msgstr "Блюдо ресторана"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/meals_recipes.js:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.actions.act_window,name:family_gym.action_gym_restaurant
+#: model:ir.ui.menu,name:family_gym.menu_gym_restaurants
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_restaurant_list
+#, python-format
+msgid "Restaurants"
+msgstr "Рестораны"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "Right on plan"
+msgstr "Всё по плану"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_restaurant_item__category__sandwich
+msgid "Sandwiches"
+msgstr "Сэндвичи"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Sat"
+msgstr "Сб"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Save"
+msgstr "Сохранить"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Save changes"
+msgstr "Сохранить изменения"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Save exercise"
+msgstr "Сохранить упражнение"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Save plan"
+msgstr "Сохранить план"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Save recipe"
+msgstr "Сохранить рецепт"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_recipe_category
+msgid "Saved Food Category"
+msgstr "Сохранённая категория продуктов"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_recipe
+msgid "Saved Recipe"
+msgstr "Сохранённый рецепт"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_weight_log__source__scale
+msgid "Scale"
+msgstr "Весы"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "Scan barcode"
+msgstr "Сканировать штрихкод"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_search
+msgid "Search Exercises"
+msgstr "Поиск упражнений"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_search
+msgid "Search Meals"
+msgstr "Поиск блюд"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_weight_log_search
+msgid "Search Weight Log"
+msgstr "Поиск в журнале веса"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+msgid "Search Workouts"
+msgstr "Поиск тренировок"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "Search products..."
+msgstr "Поиск продуктов..."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "Search recipes..."
+msgstr "Поиск рецептов..."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Search saved food..."
+msgstr "Поиск сохранённой еды..."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Search the menu..."
+msgstr "Поиск по меню..."
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_form
+msgid "Search your pantry..."
+msgstr "Поиск в кладовой..."
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_category__sequence
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__sequence
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant__sequence
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__sequence
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__sequence
+msgid "Sequence"
+msgstr "Порядок"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__servings
+#, python-format
+msgid "Servings"
+msgstr "Порции"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__servings
+#, python-format
+msgid "Servings eaten"
+msgstr "Съедено порций"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Set a weight plan"
+msgstr "Задай план по весу"
+
+#. module: family_gym
+#: model:ir.model.fields,help:family_gym.field_gym_strength_log__workout_id
+msgid "Set when the exercise was logged inside a calendar workout."
+msgstr "Укажи, когда упражнение было записано в тренировку календаря."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__set_ids
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__strength_ids
+#, python-format
+msgid "Sets"
+msgstr "Подходы"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__summary
+msgid "Sets done"
+msgstr "Выполнено подходов"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__sex
+#, python-format
+msgid "Sex"
+msgstr "Пол"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/gym_entry_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__muscle_group__shoulders
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__shoulders
+#, python-format
+msgid "Shoulders"
+msgstr "Плечи"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_restaurant_item__category__side
+msgid "Sides"
+msgstr "Гарниры"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_meal_log__meal_type__snack
+msgid "Snacks/Other"
+msgstr "Перекусы/Другое"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__source
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__source
+msgid "Source"
+msgstr "Источник"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Start"
+msgstr "Старт"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__plan_start_weight
+msgid "Starting weight (kg)"
+msgstr "Стартовый вес (кг)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "Still needed: "
+msgstr "Осталось: "
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Sun"
+msgstr "Вс"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "Tap a dish to add it to the diary"
+msgstr "Нажми на блюдо, чтобы добавить его в дневник"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__plan_target_date
+msgid "Target date"
+msgstr "Целевая дата"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Target weight"
+msgstr "Целевой вес"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__target_weight
+msgid "Target weight (kg)"
+msgstr "Целевой вес (кг)"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid ""
+"That target date is not reachable at a safe intake: by then you would be "
+"about %.1f kg."
+msgstr ""
+"Эта целевая дата недостижима при безопасном питании: к ней ты будешь весить "
+"примерно %.1f кг."
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_profile_calorie_positive
+msgid "The calorie goal cannot be negative."
+msgstr "Цель по калориям не может быть отрицательной."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "The plan"
+msgstr "План"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid "The target date must be after the start."
+msgstr "Целевая дата должна быть позже начала."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid "The target is the same as the current weight."
+msgstr "Цель совпадает с текущим весом."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_recipe.py:0
+#, python-format
+msgid "The weight of the dish cannot be negative."
+msgstr "Вес блюда не может быть отрицательным."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_recipe.py:0
+#, python-format
+msgid "There is already a category called \"%s\"."
+msgstr "Категория \"%s\" уже существует."
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_exercise_code_uniq
+msgid "This exercise code is already used."
+msgstr "Этот код упражнения уже используется."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_meal_log.py:0
+#: code:addons/family_gym/models/gym_restaurant.py:0
+#, python-format
+msgid "This menu item no longer exists."
+msgstr "Этого пункта меню больше нет."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_meal_log.py:0
+#, python-format
+msgid "This product no longer exists."
+msgstr "Этого продукта больше нет."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_meal_log.py:0
+#: code:addons/family_gym/models/gym_recipe.py:0
+#, python-format
+msgid "This recipe no longer exists."
+msgstr "Этого рецепта больше нет."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_restaurant.py:0
+#, python-format
+msgid "This restaurant no longer exists."
+msgstr "Этого ресторана больше нет."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Thu"
+msgstr "Чт"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_graph.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "To"
+msgstr "До"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/js/meals_diary.js:0
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_search
+#, python-format
+msgid "Today"
+msgstr "Сегодня"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Today's workout"
+msgstr "Сегодняшняя тренировка"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe__total_weight_g
+msgid "Total Weight G"
+msgstr "Общий вес г"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_list
+msgid "Total carbs"
+msgstr "Всего углеводов"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_list
+msgid "Total fat"
+msgstr "Всего жиров"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_list
+msgid "Total kcal"
+msgstr "Всего ккал"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_list
+msgid "Total protein"
+msgstr "Всего белков"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "Try \"All Products\"."
+msgstr "Попробуй \"Все продукты\"."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Tue"
+msgstr "Вт"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__workout_type
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_search
+msgid "Type"
+msgstr "Тип"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__workout_types
+msgid "Types"
+msgstr "Типы"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/weight_screen.js:0
+#, python-format
+msgid "Underweight"
+msgstr "Недовес"
+
+#. module: family_gym
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_gym/models/gym_strength_log.py:0
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_workout__workout_type__upper
+#, python-format
+msgid "Upper"
+msgstr "Верх"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Use it as my daily calorie goal"
+msgstr "Использовать как моя дневная цель по калориям"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Warning"
+msgstr "Предупреждение"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Wed"
+msgstr "Ср"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/gym_graph.js:0
+#, python-format
+msgid "Week"
+msgstr "Неделя"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid ""
+"Weigh the whole pan after cooking (cooking changes the weight). Leave empty to use\n"
+"                        the ingredients' weight ("
+msgstr ""
+"Взвесьте всю сковороду после готовки (приготовление меняет вес). Оставьте пустым, чтобы использовать\n"
+"                        вес ингредиентов ("
+
+#. module: family_gym
+#: model:ir.model.fields,help:family_gym.field_gym_recipe__cooked_weight_g
+msgid ""
+"Weigh the whole pan/pot after cooking. Leave 0 to use the sum of the "
+"ingredients."
+msgstr ""
+"Взвесь всю сковороду/кастрюлю после готовки. Оставь 0, чтобы использовать "
+"сумму ингредиентов."
+
+#. module: family_gym
+#: model:ir.actions.act_window,name:family_gym.action_gym_weight_log
+msgid "Weigh-ins"
+msgstr "Взвешивания"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: model:ir.actions.client,name:family_gym.action_gym_weight_screen
+#: model:ir.ui.menu,name:family_gym.menu_gym_weight
+#, python-format
+msgid "Weight"
+msgstr "Вес"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__serving_g
+msgid "Weight (g)"
+msgstr "Вес (г)"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_recipe_ingredient__quantity_g
+msgid "Weight (g/ml)"
+msgstr "Вес (г/мл)"
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_set__weight
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__weight
+msgid "Weight (kg)"
+msgstr "Вес (кг)"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_weight_log_form
+msgid "Weight Entry"
+msgstr "Запись веса"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_weight_log_list
+msgid "Weight Log"
+msgstr "Журнал веса"
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_strength_set_weight_positive
+msgid "Weight cannot be negative."
+msgstr "Вес не может быть отрицательным."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Weight in grams"
+msgstr "Вес в граммах"
+
+#. module: family_gym
+#: model:ir.model.constraint,message:family_gym.constraint_gym_weight_log_weight_positive
+msgid "Weight must be positive."
+msgstr "Вес должен быть положительным."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Weight of the finished dish"
+msgstr "Вес готового блюда"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Weight of the finished dish in grams"
+msgstr "Вес готового блюда в граммах"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_profile_form
+msgid "Weight plan (see the Weight screen)"
+msgstr "План веса (см. экран Вес)"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_exercise__metric__strength
+msgid "Weight x reps"
+msgstr "Вес x повторы"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "Weight × reps"
+msgstr "Вес × повторы"
+
+#. module: family_gym
+#: model:ir.model.fields,help:family_gym.field_gym_exercise__metric
+#: model:ir.model.fields,help:family_gym.field_gym_strength_log__metric
+msgid ""
+"What the progress graph tracks: the heaviest weight for weighted lifts, or "
+"the most reps for bodyweight exercises such as pull-ups."
+msgstr ""
+"Что отслеживает график прогресса: максимальный вес для упражнений с весом "
+"или максимальное число повторов для упражнений с собственным весом, например"
+" подтягиваний."
+
+#. module: family_gym
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__user_id
+#: model:ir.model.fields,field_description:family_gym.field_gym_profile__user_id
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__user_id
+#: model:ir.model.fields,field_description:family_gym.field_gym_weight_log__user_id
+#: model:ir.model.fields,field_description:family_gym.field_gym_workout__user_id
+msgid "Who"
+msgstr "Кто"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Whole recipe:"
+msgstr "Весь рецепт:"
+
+#. module: family_gym
+#: model:ir.model,name:family_gym.model_gym_workout
+#: model:ir.model.fields,field_description:family_gym.field_gym_strength_log__workout_id
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_form
+msgid "Workout"
+msgstr "Тренировка"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "Workout of"
+msgstr "Тренировка от"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_calendar
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_list
+msgid "Workouts"
+msgstr "Тренировки"
+
+#. module: family_gym
+#: model:ir.model.fields.selection,name:family_gym.selection__gym_restaurant_item__category__wrap
+msgid "Wraps & rolls"
+msgstr "Врапы и роллы"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#, python-format
+msgid "Yesterday"
+msgstr "Вчера"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#, python-format
+msgid "You are adding to"
+msgstr "Вы добавляете в"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "You burn about"
+msgstr "Ты сжигаешь примерно"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "Your goal"
+msgstr "Твоя цель"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Your recipes and saved meals"
+msgstr "Твои рецепты и сохранённые блюда"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "Your unsaved changes are back."
+msgstr "Твои несохранённые изменения восстановлены."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid ""
+"a day\n"
+"                    (you burn ~"
+msgstr ""
+"в день\n"
+"                    (ты сжигаешь ~"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "a week for"
+msgstr "в неделю для"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid "age"
+msgstr "возраст"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "by"
+msgstr "по"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "cm"
+msgstr "см"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "counted from the exercises below"
+msgstr "считается по упражнениям ниже"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid "current weight"
+msgstr "текущий вес"
+
+#. module: family_gym
+#: model:ir.model.fields,help:family_gym.field_gym_workout__workout_types
+msgid "e.g. \"legs,cardio\""
+msgstr "напр. \"ноги,кардио\""
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "e.g. Chicken with rice"
+msgstr "напр. Курица с рисом"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_form
+msgid "e.g. pressed 120 kg on legs - new personal record"
+msgstr "напр. жим 120 кг ногами - новый личный рекорд"
+
+#. module: family_gym
+#: model:ir.model.fields,help:family_gym.field_gym_restaurant_item__note
+msgid "e.g. what a menu combo contains."
+msgstr "напр. что входит в комбо меню."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "g"
+msgstr "г"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "g in total"
+msgstr "г всего"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid ""
+"g)\n"
+"                                    · P"
+msgstr ""
+"г)\n"
+"                                    · Б"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "g)."
+msgstr "г)."
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid "height"
+msgstr "рост"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "in stock"
+msgstr "в наличии"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "ingredient"
+msgstr "ингредиент"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid ""
+"it:\n"
+"                        about"
+msgstr ""
+"ты:\n"
+"                        примерно"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "items"
+msgstr "позиций"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#: code:addons/family_gym/static/src/xml/meals_diary.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: model:ir.model.fields,field_description:family_gym.field_gym_meal_log__calories
+#: model:ir.model.fields,field_description:family_gym.field_gym_restaurant_item__calories
+#, python-format
+msgid "kcal"
+msgstr "ккал"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "kcal / 100 g"
+msgstr "ккал / 100 г"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "kcal / day"
+msgstr "ккал / день"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "kcal a day, so that is"
+msgstr "ккал в день, так что это"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "kcal per 100 g (from Groceries)"
+msgstr "ккал на 100 г (из Продуктов)"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "kcal per 100 g of this dish"
+msgstr "ккал на 100 г этого блюда"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#, python-format
+msgid "kcal/100g"
+msgstr "ккал/100г"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "kg"
+msgstr "кг"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "kg a week"
+msgstr "кг в неделю"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "kg by"
+msgstr "кг к"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "kg on"
+msgstr "кг за"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "lifted"
+msgstr "поднято"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "min"
+msgstr "мин"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/groceries_picker.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "no nutrition data"
+msgstr "нет данных о питательности"
+
+#. module: family_gym
+#: model_terms:ir.ui.view,arch_db:family_gym.view_gym_meal_log_form
+msgid "or type any food, e.g. Restaurant pizza"
+msgstr "или введи любую еду, например Пицца из ресторана"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "per 100 g"
+msgstr "на 100 г"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid ""
+"per serving\n"
+"                                    ("
+msgstr ""
+"на порцию\n"
+"                                    ("
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid ""
+"per serving\n"
+"                        ·"
+msgstr ""
+"на порцию\n"
+"                        ·"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/exercises_screen.js:0
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "reps"
+msgstr "повторений"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "s"
+msgstr "с"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "serving"
+msgstr "порция"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/exercises_screen.xml:0
+#, python-format
+msgid "sets ·"
+msgstr "подходов ·"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/gym_entry_dialogs.xml:0
+#, python-format
+msgid "sets · total"
+msgstr "подходов · всего"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid "sex"
+msgstr "пол"
+
+#. module: family_gym
+#. odoo-python
+#: code:addons/family_gym/models/gym_profile.py:0
+#, python-format
+msgid "target weight"
+msgstr "целевой вес"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "weeks."
+msgstr "недель."
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/weight_screen.xml:0
+#, python-format
+msgid "years"
+msgstr "лет"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "· 1 serving ="
+msgstr "· 1 порция ="
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "· C"
+msgstr "· C"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "· F"
+msgstr "· Ж"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#: code:addons/family_gym/static/src/xml/recipes_screen.xml:0
+#, python-format
+msgid "· by"
+msgstr "· до"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "· recipe"
+msgstr "· рецепт"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/xml/meals_recipes.xml:0
+#, python-format
+msgid "· you ate"
+msgstr "· ты съел"

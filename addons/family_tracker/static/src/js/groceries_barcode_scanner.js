@@ -35,11 +35,13 @@ const MODES = [
 ];
 
 // What each action's running total is called and which of the scan's returned totals it reads.
+// After finishing a pack what matters is how many are LEFT at home, not how many were finished.
 const TOTAL_LABELS = {
-    to_buy: "On Shopping List",
-    in_stock: "Total In Stock",
-    consumed: "Total Consumed",
+    to_buy: _t("On Shopping List"),
+    in_stock: _t("Total In Stock"),
+    consumed: _t("Left In Stock"),
 };
+const TOTAL_KEYS = { to_buy: "to_buy", in_stock: "in_stock", consumed: "in_stock" };
 
 class GroceriesBarcodeScanner extends Component {
     setup() {
@@ -173,8 +175,12 @@ class GroceriesBarcodeScanner extends Component {
         return mode ? mode.label : action;
     }
 
+    totalValue(scan) {
+        return scan.totals[TOTAL_KEYS[scan.state] || scan.state];
+    }
+
     totalLabel(action) {
-        return TOTAL_LABELS[action] || "Total";
+        return TOTAL_LABELS[action] || _t("Total");
     }
 
     async onStartCamera() {

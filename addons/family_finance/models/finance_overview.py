@@ -3,7 +3,7 @@ from datetime import date
 
 from dateutil.relativedelta import relativedelta
 
-from odoo import api, fields, models
+from odoo import _, api, fields, models
 
 from .finance_expense import EXPENSE_CATEGORIES, PLAIN_CATEGORIES
 
@@ -11,6 +11,15 @@ from .finance_expense import EXPENSE_CATEGORIES, PLAIN_CATEGORIES
 class FinanceOverview(models.AbstractModel):
     _name = 'finance.overview'
     _description = 'Finance Overview (dashboard data)'
+
+    def _category_label(self, key):
+        """The category's name in the current language. A method (not a plain function) so that
+        _() finds the language on self.env."""
+        return {
+            'groceries': _('Groceries'), 'housing': _('Housing'), 'personal_care': _('Personal care'),
+            'subscriptions': _('Subscriptions'), 'restaurants': _('Restaurants'), 'clothes': _('Clothes'),
+            'car': _('Car'), 'other': _('Other'),
+        }.get(key, key)
 
     def _currency_info(self, currency=None):
         currency = currency or self.env.company.currency_id
@@ -119,7 +128,7 @@ class FinanceOverview(models.AbstractModel):
         expenses = {
             'total': spent,
             'rows': [{
-                'key': key, 'label': EXPENSE_CATEGORIES[key][0], 'icon': EXPENSE_CATEGORIES[key][1],
+                'key': key, 'label': self._category_label(key), 'icon': EXPENSE_CATEGORIES[key][1],
                 'amount': amounts[key], 'limit': limits_by_key[key],
             } for key in EXPENSE_CATEGORIES],
         }
@@ -221,7 +230,7 @@ class FinanceOverview(models.AbstractModel):
                 'saved': saved.get(user.id, 0.0),
                 'left': income.get(user.id, 0.0) - total - saved.get(user.id, 0.0),
                 'categories': sorted([{
-                    'key': key, 'label': EXPENSE_CATEGORIES[key][0], 'icon': EXPENSE_CATEGORIES[key][1],
+                    'key': key, 'label': self._category_label(key), 'icon': EXPENSE_CATEGORIES[key][1],
                     'amount': amount,
                 } for key, amount in by_category.items() if amount > 0], key=lambda c: -c['amount']),
             })

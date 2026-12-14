@@ -342,7 +342,7 @@
                         <button type="button" t-att-class="{ o_active: state.mode === 's' }"
                                 t-on-click="() => this.setMode('s')">Servings</button>
                     </div>
-                    <div class="o_gym_ui_label" t-esc="state.mode === 'g' ? 'Grams eaten' : 'Servings eaten'"/>
+                    <div class="o_gym_ui_label"><t t-if="state.mode === 'g'">Grams eaten</t><t t-else="">Servings eaten</t></div>
                     <div class="o_gym_ui_stepper">
                         <button type="button" class="o_gym_ui_step" aria-label="Less"
                                 t-on-click="() => state.mode === 'g' ? this.stepGrams(-1) : this.stepServings(-1)"><i class="fa fa-minus"/></button>

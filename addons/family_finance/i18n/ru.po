@@ -1,0 +1,3538 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20260908\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 18:59+0000\n"
+"PO-Revision-Date: 2026-12-14 18:59+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "% of"
+msgstr "% от"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_saving.py:0
+#, python-format
+msgid ""
+"%(user)s can transfer at most %(left).2f %(currency)s from the income of "
+"%(month)s - the rest has already been spent or put aside."
+msgstr ""
+"%(user)s может перевести не более %(left).2f %(currency)s из доходов за "
+"%(month)s — остальное уже потрачено или отложено."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "%s days ago"
+msgstr "%s дней назад"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "(optional)"
+msgstr "(необязательно)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "- it has all been spent or saved."
+msgstr "- всё уже потрачено или отложено."
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_kanban
+msgid "<i class=\"fa fa-car\" title=\"Car\"/>"
+msgstr "<i class=\"fa fa-car\" title=\"Car\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_kanban
+msgid "<i class=\"fa fa-cutlery\" title=\"Food\"/>"
+msgstr "<i class=\"fa fa-cutlery\" title=\"Food\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_kanban
+msgid "<i class=\"fa fa-cutlery\" title=\"Restaurants\"/>"
+msgstr "<i class=\"fa fa-cutlery\" title=\"Restaurants\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_kanban
+msgid "<i class=\"fa fa-ellipsis-h\" title=\"Other\"/>"
+msgstr "<i class=\"fa fa-ellipsis-h\" title=\"Other\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_kanban
+msgid "<i class=\"fa fa-home\" title=\"Household\"/>"
+msgstr "<i class=\"fa fa-home\" title=\"Household\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_kanban
+msgid "<i class=\"fa fa-plane\" title=\"Travel\"/>"
+msgstr "<i class=\"fa fa-plane\" title=\"Travel\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_kanban
+msgid "<i class=\"fa fa-plane\" title=\"Travel\"/> Travel"
+msgstr "<i class=\"fa fa-plane\" title=\"Travel\"/> Путешествия"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_kanban
+msgid "<i class=\"fa fa-repeat\" title=\"Subscriptions\"/>"
+msgstr "<i class=\"fa fa-repeat\" title=\"Subscriptions\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_kanban
+msgid "<i class=\"fa fa-shopping-bag\" title=\"Purchase\"/>"
+msgstr "<i class=\"fa fa-shopping-bag\" title=\"Purchase\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_kanban
+msgid "<i class=\"fa fa-shopping-bag\" title=\"Purchase\"/> Purchase"
+msgstr "<i class=\"fa fa-shopping-bag\" title=\"Purchase\"/> Покупка"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_kanban
+msgid "<i class=\"fa fa-shower\" title=\"Personal care\"/>"
+msgstr "<i class=\"fa fa-shower\" title=\"Personal care\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_kanban
+msgid "<i class=\"fa fa-tag\" title=\"Clothes\"/>"
+msgstr "<i class=\"fa fa-tag\" title=\"Clothes\"/>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_kanban
+msgid ""
+"<span class=\"o_fin_card_icon o_fin_icon_bill\"><i class=\"fa fa-shopping-"
+"basket\" role=\"img\" title=\"Bill\"/></span>"
+msgstr ""
+"<span class=\"o_fin_card_icon o_fin_icon_bill\"><i class=\"fa fa-shopping-"
+"basket\" role=\"img\" title=\"Bill\"/></span>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_kanban
+msgid ""
+"<span class=\"o_fin_card_icon o_fin_icon_housing\"><i class=\"fa fa-home\" "
+"role=\"img\" title=\"Housing\"/></span>"
+msgstr ""
+"<span class=\"o_fin_card_icon o_fin_icon_housing\"><i class=\"fa fa-home\" "
+"role=\"img\" title=\"Housing\"/></span>"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_kanban
+msgid ""
+"<span class=\"o_fin_card_icon o_fin_icon_income\"><i class=\"fa fa-arrow-"
+"down\" role=\"img\" title=\"Income\"/></span>"
+msgstr ""
+"<span class=\"o_fin_card_icon o_fin_icon_income\"><i class=\"fa fa-arrow-"
+"down\" role=\"img\" title=\"Income\"/></span>"
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_budget_limits_not_negative
+msgid "A limit cannot be negative."
+msgstr "Лимит не может быть отрицательным."
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_search
+msgid "Active"
+msgstr "Активно"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Add"
+msgstr "Добавить"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Add "
+msgstr "Добавить "
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Add a photo"
+msgstr "Добавь фото"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "Add expense"
+msgstr "Добавить расход"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "Add income"
+msgstr "Добавить доход"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Add item"
+msgstr "Добавить позицию"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Add photo"
+msgstr "Добавить фото"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Add purchase"
+msgstr "Добавить покупку"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Add the first one with “Add purchase”."
+msgstr "Добавь первую через «Добавить покупку»."
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_bill
+msgid "Add your first grocery bill"
+msgstr "Добавь первый чек за продукты"
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_income
+msgid "Add your first income"
+msgstr "Добавь первый доход"
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_housing
+msgid "Add your first rent or utilities payment"
+msgstr "Добавь первый платёж за аренду или коммуналку"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/crypto_chart.js:0
+#, python-format
+msgid "All"
+msgstr "Все"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "All categories"
+msgstr "Все категории"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__total_limit
+#, python-format
+msgid "All spending per month"
+msgstr "Все траты по месяцам"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "All spending:"
+msgstr "Все траты:"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "All transfers"
+msgstr "Все переводы"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__amount
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__amount
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__amount
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__amount
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__amount
+#, python-format
+msgid "Amount"
+msgstr "Сумма"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Amount ("
+msgstr "Сумма ("
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__quantity
+msgid "Amount bought"
+msgstr "Куплено на сумму"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__remaining_quantity
+msgid "Amount held"
+msgstr "Сумма в наличии"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__net_quantity
+#, python-format
+msgid "Amount received"
+msgstr "Получено на сумму"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__quantity
+msgid "Amount sold"
+msgstr "Продано на сумму"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_crypto_sale__total_usd
+msgid "Amount x price, as the exchange shows it."
+msgstr "Количество × цена, как показывает биржа."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Anything else"
+msgstr "Что-то другое"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_price__asset_id
+msgid "Asset"
+msgstr "Актив"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "B"
+msgstr "Б"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "B buy"
+msgstr "Б покупка"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__date_to
+msgid "Back on"
+msgstr "Вернуться к"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Back on (optional)"
+msgstr "Вернуться к (необязательно)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Back to general"
+msgstr "Назад к общему"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_form
+msgid "Biedronka, Lidl, ..."
+msgstr "Biedronka, Lidl, ..."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_plan__kind__purchase
+#, python-format
+msgid "Big purchase"
+msgstr "Крупная покупка"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_search
+msgid "Big purchases"
+msgstr "Крупные покупки"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__bill_id
+msgid "Bill"
+msgstr "Чек"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__total_amount
+#, python-format
+msgid "Bill total"
+msgstr "Итого по чеку"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Bills, food & household items"
+msgstr "Счета, продукты и товары для дома"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_crypto_asset__market
+msgid "Binance pair used for the price, e.g. BTCUSDT."
+msgstr "Торговая пара Binance для цены, например BTCUSDT."
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_crypto_lot__fee_in
+msgid "Binance usually takes the fee from the coin you receive."
+msgstr "Binance обычно берёт комиссию в той монете, которую ты получаешь."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_income__source__bonus
+#, python-format
+msgid "Bonus"
+msgstr "Бонус"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__user_id
+msgid "Bought by"
+msgstr "Купил"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__date
+#, python-format
+msgid "Bought on"
+msgstr "Куплено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__budget_amount
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_tree
+#, python-format
+msgid "Budget"
+msgstr "Бюджет"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__line_ids
+msgid "Budget items"
+msgstr "Статьи бюджета"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Buy it by"
+msgstr "Купить до"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "By hand"
+msgstr "Вручную"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+#, python-format
+msgid "Cancel"
+msgstr "Отмена"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_plan__state__cancelled
+msgid "Cancelled"
+msgstr "Отменено"
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.actions.act_window,name:family_finance.action_finance_expense_car
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__car
+#, python-format
+msgid "Car"
+msgstr "Машина"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Car expense"
+msgstr "Расход на машину"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__car_limit
+#, python-format
+msgid "Car per month"
+msgstr "Машина в месяц"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#, python-format
+msgid "Careful: this screenshot looks like a BUY order."
+msgstr "Внимание: этот скриншот похож на ордер на ПОКУПКУ."
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__category
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
+msgid "Category"
+msgstr "Категория"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Change photo"
+msgstr "Сменить фото"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
+#, python-format
+msgid "Choose a category below to see its expenses"
+msgstr "Выбери категорию ниже, чтобы увидеть её расходы"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Choose, or type a new one"
+msgstr "Выбери или введи новую"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Cleaning supplies, toilet paper... The rest counts as food."
+msgstr ""
+"Средства для уборки, туалетная бумага... Всё остальное считается едой."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_price__close
+#, python-format
+msgid "Close"
+msgstr "Закрыть"
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.actions.act_window,name:family_finance.action_finance_expense_clothes
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__clothes
+#, python-format
+msgid "Clothes"
+msgstr "Одежда"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Clothes & shoes"
+msgstr "Одежда и обувь"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__clothes_limit
+#, python-format
+msgid "Clothes per month"
+msgstr "Одежда в месяц"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__asset_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__asset_id
+msgid "Coin"
+msgstr "Монета"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Coins"
+msgstr "Монеты"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__color
+msgid "Color"
+msgstr "Цвет"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__company_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_currency_mixin__company_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__company_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__company_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__company_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__company_id
+msgid "Company"
+msgstr "Компания"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__company_currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_currency_mixin__company_currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__company_currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__company_currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__company_currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__company_currency_id
+msgid "Company currency"
+msgstr "Валюта компании"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__cost_usd
+msgid "Cost (USD)"
+msgstr "Стоимость (USD)"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__cost_basis_usd
+msgid "Cost of what was sold"
+msgstr "Себестоимость проданного"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Could not get the rate - enter it by hand."
+msgstr "Не удалось получить курс - введи его вручную."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#, python-format
+msgid "Could not use it: %s"
+msgstr "Не удалось использовать: %s"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_price__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_store__create_uid
+msgid "Created by"
+msgstr "Создал"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_price__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_store__create_date
+msgid "Created on"
+msgstr "Создано"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: model:ir.actions.client,name:family_finance.action_finance_crypto
+#: model:ir.ui.menu,name:family_finance.menu_crypto_root
+#: model:ir.ui.menu,name:family_finance.menu_finance_crypto
+#, python-format
+msgid "Crypto"
+msgstr "Крипто"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_crypto_asset
+msgid "Crypto asset"
+msgstr "Криптоактив"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_crypto_price
+msgid "Crypto daily price"
+msgstr "Дневная цена крипто"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_crypto_lot
+msgid "Crypto purchase"
+msgstr "Покупка крипто"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_crypto_sale
+msgid "Crypto sale"
+msgstr "Продажа крипто"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_currency_mixin__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__currency_id
+#, python-format
+msgid "Currency"
+msgstr "Валюта"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__date
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__date
+#: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__date
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__date
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__date
+#, python-format
+msgid "Date"
+msgstr "Дата"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_price__day
+msgid "Day"
+msgstr "День"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Delete"
+msgstr "Удалить"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid ""
+"Delete %s? The money saved for it stays in your savings, as general savings."
+msgstr ""
+"Удалить %s? Деньги, отложенные на него, останутся в твоих сбережениях как "
+"общие сбережения."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "Delete plan"
+msgstr "Удалить план"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#, python-format
+msgid "Delete purchase"
+msgstr "Удалить покупку"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Delete sale"
+msgstr "Удалить продажу"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#, python-format
+msgid "Delete the %(qty)s %(coin)s bought on %(date)s?"
+msgstr "Удалить покупку %(qty)s %(coin)s от %(date)s?"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#, python-format
+msgid "Delete the sale of %(qty)s %(coin)s on %(date)s?"
+msgstr "Удалить продажу %(qty)s %(coin)s от %(date)s?"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Delete this entry"
+msgstr "Удалить эту запись"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Delete this entry?"
+msgstr "Удалить эту запись?"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Delete this plan"
+msgstr "Удалить этот план"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Departure"
+msgstr "Отъезд"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_plan__target_date
+msgid "Departure date, or when you want to have bought it."
+msgstr "Дата отъезда или когда хочешь купить это."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Direction"
+msgstr "Направление"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_price__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_store__display_name
+msgid "Display Name"
+msgstr "Отображаемое имя"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_plan__state__done
+#, python-format
+msgid "Done"
+msgstr "Готово"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Eating out, cafés, delivery"
+msgstr "Еда вне дома, кафе, доставка"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Edit"
+msgstr "Изменить"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Edit "
+msgstr "Изменить "
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#, python-format
+msgid "Edit purchase"
+msgstr "Редактировать покупку"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Edit sale"
+msgstr "Редактировать продажу"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_housing__kind__electricity
+#, python-format
+msgid "Electricity"
+msgstr "Электричество"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Enough"
+msgstr "Хватит"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Enough saved!"
+msgstr "Достаточно накоплено!"
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "Enter how much to move."
+msgstr "Введи, сколько переместить."
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_bill
+msgid ""
+"Enter just the bill's total, and how much of it was household items\n"
+"               (cleaning supplies, toilet paper...). The rest is counted as food."
+msgstr ""
+"Введи только сумму чека и сколько из неё пришлось на бытовые товары\n"
+"               (средства для уборки, туалетная бумага...). Остальное считается как продукты."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Enter the amount."
+msgstr "Введи сумму."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Enter the bill total."
+msgstr "Введи сумму чека."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Enter the exchange rate."
+msgstr "Введи курс обмена."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Entered by hand"
+msgstr "Введено вручную"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#, python-format
+msgid "Every budget item needs an amount above zero."
+msgstr "Каждой статье бюджета нужна сумма больше нуля."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "Every budget item needs an amount."
+msgstr "Каждой статье бюджета нужна сумма."
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__exchange
+msgid "Exchange"
+msgstr "Обмен"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Exchange rate"
+msgstr "Курс обмена"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model,name:family_finance.model_finance_expense
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__expense_id
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_form
+#, python-format
+msgid "Expense"
+msgstr "Расход"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: model:ir.actions.client,name:family_finance.action_finance_expenses
+#: model:ir.ui.menu,name:family_finance.menu_finance_expenses
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_graph
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_tree
+#, python-format
+msgid "Expenses"
+msgstr "Расходы"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__fee
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__fee
+#, python-format
+msgid "Fee"
+msgstr "Комиссия"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__fee_in
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__fee_in
+msgid "Fee In"
+msgstr "Комиссия в"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Fee paid in"
+msgstr "Комиссия оплачена в"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Fill in from a screenshot"
+msgstr "Заполнить по скриншоту"
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_crypto.py:0
+#: code:addons/family_finance/models/finance_crypto.py:0
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#, python-format
+msgid "Fill in the amount and the price."
+msgstr "Заполни количество и цену."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#, python-format
+msgid "Filled in from the screenshot - check and save."
+msgstr "Заполнено по скриншоту - проверь и сохрани."
+
+#. module: family_finance
+#: model:ir.ui.menu,name:family_finance.menu_finance_root
+msgid "Finance"
+msgstr "Финансы"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_overview
+msgid "Finance Overview (dashboard data)"
+msgstr "Обзор финансов (данные панели)"
+
+#. module: family_finance
+#: model:ir.actions.server,name:family_finance.ir_cron_crypto_refresh_ir_actions_server
+msgid "Finance: crypto prices from Binance"
+msgstr "Финансы: курсы крипто с Binance"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_plan_line__name
+msgid "Flights, hotel, food, the thing itself..."
+msgstr "Перелёты, отель, еда, сама покупка..."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Flights, hotel, the car itself..."
+msgstr "Перелёты, отель, сама машина..."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__food_amount
+#, python-format
+msgid "Food"
+msgstr "Еда"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__food_base
+msgid "Food (company currency)"
+msgstr "Еда (валюта компании)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "For"
+msgstr "Для"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__period
+msgid "For month"
+msgstr "За месяц"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__plan_id
+msgid "For plan"
+msgstr "Для плана"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "For which month"
+msgstr "За какой месяц"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#, python-format
+msgid "From %s"
+msgstr "Из %s"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#, python-format
+msgid "From general savings"
+msgstr "Из общих накоплений"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "From screenshot"
+msgstr "Со скриншота"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "From the purchase of"
+msgstr "Из покупки"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "From whose general savings"
+msgstr "Из чьих общих накоплений"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "From whose income"
+msgstr "Из чьего дохода"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Fuel, service, insurance"
+msgstr "Топливо, обслуживание, страховка"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Fuel, service..."
+msgstr "Топливо, обслуживание..."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "General"
+msgstr "Общее"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "General savings"
+msgstr "Общие накопления"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Getting the NBU rate..."
+msgstr "Получаю курс НБУ..."
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "Give the plan a name."
+msgstr "Дай плану название."
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.actions.act_window,name:family_finance.action_finance_bill
+#, python-format
+msgid "Groceries"
+msgstr "Продукты"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Groceries bill"
+msgstr "Чек за продукты"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__groceries_limit
+#, python-format
+msgid "Groceries per month"
+msgstr "Продукты в месяц"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_bill
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_form
+msgid "Grocery Bill"
+msgstr "Чек за продукты"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_tree
+msgid "Grocery Bills"
+msgstr "Чеки за продукты"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_kanban
+msgid "Grocery bill"
+msgstr "Чек за продукты"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_graph
+msgid "Grocery spending"
+msgstr "Траты на продукты"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_search
+msgid "Group By"
+msgstr "Группировать по"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__has_image
+msgid "Has Image"
+msgstr "Есть изображение"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__household_base
+msgid "Household (company currency)"
+msgstr "Бытовая химия (валюта компании)"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__household_amount
+msgid "Household (non-food)"
+msgstr "Бытовые товары (не продукты)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid ""
+"Household and personal care together can't be more than the bill total."
+msgstr ""
+"Бытовые товары и личная гигиена вместе не могут быть больше суммы чека."
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.actions.act_window,name:family_finance.action_finance_housing
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__housing_id
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_graph
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_tree
+#, python-format
+msgid "Housing"
+msgstr "Жильё"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_housing
+msgid "Housing Payment (rent & utilities)"
+msgstr "Оплата жилья (аренда и коммунальные)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_form
+#, python-format
+msgid "Housing payment"
+msgstr "Оплата жилья"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__housing_limit
+#, python-format
+msgid "Housing per month"
+msgstr "Жильё в месяц"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_bill__rate
+#: model:ir.model.fields,help:family_finance.field_finance_currency_mixin__rate
+#: model:ir.model.fields,help:family_finance.field_finance_expense__rate
+#: model:ir.model.fields,help:family_finance.field_finance_housing__rate
+#: model:ir.model.fields,help:family_finance.field_finance_income__rate
+#: model:ir.model.fields,help:family_finance.field_finance_saving__rate
+msgid ""
+"How many units of the company currency 1 unit of this currency was worth "
+"that day (National Bank of Ukraine rate unless you changed it)."
+msgstr ""
+"Сколько единиц валюты компании стоила 1 единица этой валюты в тот день (курс"
+" Национального банка Украины, если ты его не менял)."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "How much"
+msgstr "Сколько"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Hygiene & body care"
+msgstr "Гигиена и уход за собой"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_price__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_store__id
+msgid "ID"
+msgstr "ID"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Icon"
+msgstr "Иконка"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "In"
+msgstr "Вход"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_lot__fee_in__usd
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__fee_in__usd
+msgid "In USD"
+msgstr "В USD"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__amount_base
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__amount_base
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__amount_base
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__signed_base
+msgid "In company currency"
+msgstr "В валюте компании"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_lot__fee_in__coin
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__fee_in__coin
+msgid "In the coin"
+msgstr "В монете"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: model:ir.actions.act_window,name:family_finance.action_finance_income
+#: model:ir.model,name:family_finance.model_finance_income
+#: model:ir.ui.menu,name:family_finance.menu_finance_income
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_form
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_graph
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_tree
+#, python-format
+msgid "Income"
+msgstr "Доходы"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "Income & what is left"
+msgstr "Доходы и остаток"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_housing__kind__internet
+#, python-format
+msgid "Internet"
+msgstr "Интернет"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Invested"
+msgstr "Вложено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Invested $"
+msgstr "Вложено $"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__is_foreign
+#: model:ir.model.fields,field_description:family_finance.field_finance_currency_mixin__is_foreign
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__is_foreign
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__is_foreign
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__is_foreign
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__is_foreign
+msgid "Is Foreign"
+msgstr "Иностранная"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "It was paid from the savings"
+msgstr "Оплачено из накоплений"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "It will be removed for good."
+msgstr "Будет удалено навсегда."
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#, python-format
+msgid "Item"
+msgstr "Позиция"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Keep it"
+msgstr "Оставить"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Keep it in the savings"
+msgstr "Оставить в накоплениях"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__kind
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__kind
+msgid "Kind"
+msgstr "Вид"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "Last 6 months"
+msgstr "Последние 6 месяцев"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_price__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_store__write_uid
+msgid "Last Updated by"
+msgstr "Последнее изменение: кем"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_price__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_store__write_date
+msgid "Last Updated on"
+msgstr "Последнее изменение: когда"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "Latest transfers"
+msgstr "Последние переводы"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_saving__plan_id
+msgid "Leave empty for general savings."
+msgstr "Оставь пустым для общих накоплений."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "Left this month"
+msgstr "Осталось в этом месяце"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_lot__order_type__limit
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__order_type__limit
+#, python-format
+msgid "Limit"
+msgstr "Лимит"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: model:ir.ui.menu,name:family_finance.menu_finance_limits
+#, python-format
+msgid "Limits"
+msgstr "Лимиты"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_crypto_asset__color
+msgid "Line colour on the chart."
+msgstr "Цвет линии на графике."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+#, python-format
+msgid "Links, ideas, booking numbers..."
+msgstr "Ссылки, идеи, номера броней..."
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_plan
+msgid ""
+"List what it will cost, then add the money you put aside - the card shows how close\n"
+"               you are."
+msgstr ""
+"Укажи, сколько это будет стоить, и добавь деньги, которые отложил(а) - карточка покажет, насколько ты близок(а)\n"
+"               к цели."
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+msgid "Mark Done"
+msgstr "Отметить выполненным"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Mark as done"
+msgstr "Отметить как выполненное"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Mark the plan done and leave the money where it is."
+msgstr "Отметь план выполненным и оставь деньги на месте."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__market
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_lot__order_type__market
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__order_type__market
+#, python-format
+msgid "Market"
+msgstr "Рынок"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_search
+msgid "Mine"
+msgstr "Мои"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_currency_mixin
+msgid "Money record with its own currency"
+msgstr "Денежная запись со своей валютой"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_search
+msgid "Month"
+msgstr "Месяц"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Monthly limits"
+msgstr "Месячные лимиты"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_budget_form
+msgid "Monthly limits shared by the whole household. 0 means no limit."
+msgstr "Месячные лимиты для всей семьи. 0 означает без лимита."
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_budget
+msgid "Monthly spending limits"
+msgstr "Месячные лимиты расходов"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_crypto.py:0
+#, python-format
+msgid "More %s sold than this purchase had (%s)."
+msgstr "Продано %s больше, чем было в этой покупке (%s)."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__move
+#, python-format
+msgid "Move"
+msgstr "Перенести"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Move all"
+msgstr "Перенести все"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Move savings"
+msgstr "Перенести накопления"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Move savings here"
+msgstr "Перенести накопления сюда"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_saving__move__transfer
+msgid "Moved between general savings and a plan"
+msgstr "Перенесено между общими накоплениями и планом"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "Moved in"
+msgstr "Перенесено сюда"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "Moved out"
+msgstr "Перенесено отсюда"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#, python-format
+msgid "Moved to %s"
+msgstr "Перенесено в %s"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#, python-format
+msgid "Moved to general savings"
+msgstr "Перенесено в общие накопления"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_fx_rate
+msgid "NBU exchange rate (cache)"
+msgstr "Курс НБУ (кэш)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "NBU rate for "
+msgstr "Курс НБУ для "
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__name
+#: model:ir.model.fields,field_description:family_finance.field_finance_store__name
+msgid "Name"
+msgstr "Название"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_tree
+msgid "Net"
+msgstr "Чистыми"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+msgid "Net saved"
+msgstr "Чистые накопления"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Netflix, Spotify, phone..."
+msgstr "Netflix, Spotify, телефон..."
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_expense__title
+msgid "Netflix, fuel, a restaurant name, a jacket..."
+msgstr "Netflix, бензин, название ресторана, куртка..."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "New"
+msgstr "Новый"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "New plan"
+msgstr "Новый план"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "New:"
+msgstr "Новое:"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "Next month"
+msgstr "Следующий месяц"
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_expense_car
+msgid "No car expenses yet"
+msgstr "Расходов на машину пока нет"
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_expense_clothes
+msgid "No clothes bought yet"
+msgstr "Одежду пока не покупали"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "No ideas yet. Add a trip or a big purchase and give it a price tag."
+msgstr "Идей пока нет. Добавь поездку или крупную покупку и укажи цену."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "No income added for this month yet."
+msgstr "Доходы за этот месяц пока не добавлены."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "No limit"
+msgstr "Без лимита"
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_expense_personal_care
+msgid "No personal care expenses yet"
+msgstr "Расходов на уход за собой пока нет"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "No price yet - open it to add the budget."
+msgstr "Цены пока нет — открой, чтобы добавить бюджет."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "No purchases yet."
+msgstr "Покупок пока нет."
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_expense_restaurants
+msgid "No restaurant bills yet"
+msgstr "Счетов из ресторанов пока нет"
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_expense_subscriptions
+msgid "No subscription payments yet"
+msgstr "Платежей по подпискам пока нет"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__notes
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__notes
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__notes
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__notes
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__notes
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__notes
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__notes
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__notes
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+#, python-format
+msgid "Notes"
+msgstr "Заметки"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Nothing done yet."
+msgstr "Пока ничего не сделано."
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_expense_other
+msgid "Nothing here yet"
+msgstr "Здесь пока пусто"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid ""
+"Nothing is being saved for right now. Start saving for a plan from the "
+"Planning tab."
+msgstr ""
+"Сейчас ничего не копится. Начни копить на план во вкладке «Планирование»."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Nothing is left of this income in"
+msgstr "От этого дохода ничего не осталось в"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Nothing is saved for this plan yet."
+msgstr "На этот план пока ничего не отложено."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "Nothing saved yet. Use \"Transfer from income\" to start."
+msgstr "Пока ничего не отложено. Используй «Перевод из дохода», чтобы начать."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "Nothing spent this month yet."
+msgstr "В этом месяце пока ничего не потрачено."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Of which household (non-food)"
+msgstr "Из них бытовые (не продукты)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Of which personal care (hygiene)"
+msgstr "Из них уход за собой (гигиена)"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_crypto_sale__fee_in
+msgid "On a sale Binance usually takes the fee from the USDT/USDC you get."
+msgstr "При продаже Binance обычно берёт комиссию с полученных USDT/USDC."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_price_asset_day_uniq
+msgid "One price per coin and day."
+msgstr "Одна цена за монету и день."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_fx_rate_currency_date_uniq
+msgid "One rate per currency and day."
+msgstr "Один курс за валюту и день."
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#, python-format
+msgid "Only %s is available there."
+msgstr "Там доступно только %s."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "Open"
+msgstr "Открыть"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Optional"
+msgstr "Необязательно"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__order_no
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__order_no
+#, python-format
+msgid "Order No."
+msgstr "Заказ №"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__order_type
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__order_type
+msgid "Order Type"
+msgstr "Тип заказа"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Order type"
+msgstr "Тип заказа"
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__other
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_housing__kind__other
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_income__source__other
+#, python-format
+msgid "Other"
+msgstr "Другое"
+
+#. module: family_finance
+#: model:ir.actions.act_window,name:family_finance.action_finance_expense_other
+msgid "Other expenses"
+msgstr "Прочие расходы"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__other_limit
+#, python-format
+msgid "Other per month"
+msgstr "Прочее в месяц"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Out"
+msgstr "Выход"
+
+#. module: family_finance
+#: model:ir.actions.client,name:family_finance.action_finance_overview
+#: model:ir.ui.menu,name:family_finance.menu_finance_overview
+msgid "Overview"
+msgstr "Обзор"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_kanban
+msgid "Paid"
+msgstr "Оплачено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Paid $"
+msgstr "Оплачено $"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__user_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__user_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__user_id
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
+#, python-format
+msgid "Paid by"
+msgstr "Оплатил"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#, python-format
+msgid "Paid for %s"
+msgstr "Оплачено для %s"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__date
+msgid "Paid on"
+msgstr "Оплачено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__paid_amount
+#, python-format
+msgid "Paid out"
+msgstr "Выплачено"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_saving__move__payout
+msgid "Paid out for the plan"
+msgstr "Выплачено по плану"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Paid out of savings"
+msgstr "Списано из сбережений"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Paid with"
+msgstr "Оплачено чем"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__period_label
+msgid "Period Label"
+msgstr "Метка периода"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_search
+msgid "Person"
+msgstr "Человек"
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.actions.act_window,name:family_finance.action_finance_expense_personal_care
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__personal_amount
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__personal_care
+#, python-format
+msgid "Personal care"
+msgstr "Уход за собой"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__personal_base
+msgid "Personal care (company currency)"
+msgstr "Уход за собой (валюта компании)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__personal_care_limit
+#, python-format
+msgid "Personal care per month"
+msgstr "Уход за собой в месяц"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_photo__image
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__image
+#, python-format
+msgid "Photo"
+msgstr "Фото"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__photo_count
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__photo_count
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__photo_count
+msgid "Photo Count"
+msgstr "Количество фото"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__name
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__plan_id
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_search
+#, python-format
+msgid "Plan"
+msgstr "План"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_plan_line
+msgid "Plan Budget Item"
+msgstr "Статья бюджета плана"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_kanban
+msgid "Plan photo"
+msgstr "Фото плана"
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_plan
+msgid "Plan your first trip or big purchase"
+msgstr "Запланируй первую поездку или крупную покупку"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_plan__state__planning
+#, python-format
+msgid "Planning"
+msgstr "Планирование"
+
+#. module: family_finance
+#: model:ir.actions.act_window,name:family_finance.action_finance_plan
+#: model:ir.actions.client,name:family_finance.action_finance_plans
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_tree
+msgid "Plans"
+msgstr "Планы"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Portfolio value"
+msgstr "Стоимость портфеля"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "Previous month"
+msgstr "Предыдущий месяц"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__price_usd
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__price_usd
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__price_usd
+#, python-format
+msgid "Price (USD)"
+msgstr "Цена (USD)"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__price_at
+msgid "Price checked"
+msgstr "Цена проверена"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__realized_usd
+msgid "Profit (USD)"
+msgstr "Прибыль (USD)"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__progress
+msgid "Progress (%)"
+msgstr "Прогресс (%)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__lot_id
+#, python-format
+msgid "Purchase"
+msgstr "Покупка"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__lot_ids
+msgid "Purchases"
+msgstr "Покупки"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__quote
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__quote
+msgid "Quote"
+msgstr "Котировка"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__rate
+#: model:ir.model.fields,field_description:family_finance.field_finance_currency_mixin__rate
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__rate
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__rate
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__rate
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__rate
+msgid "Rate"
+msgstr "Курс"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Reading"
+msgstr "Показание"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_crypto.py:0
+#: code:addons/family_finance/models/finance_crypto.py:0
+#, python-format
+msgid "Reading screenshots needs the Family Assistant module."
+msgstr "Чтение скриншотов требует модуля Family Assistant."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Reading the screenshot…"
+msgstr "Читаю скриншот…"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Realized profit"
+msgstr "Зафиксированная прибыль"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_form
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_form
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_form
+#, python-format
+msgid "Receipt"
+msgstr "Чек"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_photo
+msgid "Receipt / Payment Photo"
+msgstr "Фото чека / платежа"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_kanban
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_kanban
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_kanban
+msgid "Receipt photo attached"
+msgstr "Фото чека прикреплено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__photo_ids
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__photo_ids
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__photo_ids
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_form
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_form
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_form
+#, python-format
+msgid "Receipt photos"
+msgstr "Фото чеков"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Received $"
+msgstr "Получено $"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__proceeds_usd
+msgid "Received (USD)"
+msgstr "Получено (USD)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Record the sale"
+msgstr "Записать продажу"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Remove"
+msgstr "Удалить"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Remove photo"
+msgstr "Удалить фото"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_housing__kind__rent
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
+#, python-format
+msgid "Rent"
+msgstr "Аренда"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Rent & utilities"
+msgstr "Аренда и коммуналка"
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_housing
+msgid ""
+"Rent, electricity, internet... Each payment counts in the month it is <b>for</b>,\n"
+"               even if you paid a few days early. Attach a photo of the receipt if you like."
+msgstr ""
+"Аренда, электричество, интернет... Каждый платёж учитывается в том месяце, <b>за</b> который он,\n"
+"               даже если ты заплатил(а) за несколько дней заранее. При желании прикрепи фото чека."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+#, python-format
+msgid "Reopen"
+msgstr "Открыть снова"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Restaurant"
+msgstr "Ресторан"
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.actions.act_window,name:family_finance.action_finance_expense_restaurants
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__restaurants
+#, python-format
+msgid "Restaurants"
+msgstr "Рестораны"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__restaurants_limit
+#, python-format
+msgid "Restaurants per month"
+msgstr "Рестораны по месяцам"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_plan__date_to
+msgid "Return date (trips only)."
+msgstr "Дата возврата (только для поездок)."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "S"
+msgstr "S"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "S sell"
+msgstr "S продать"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_income__source__salary
+#, python-format
+msgid "Salary"
+msgstr "Зарплата"
+
+#. module: family_finance
+#: model_terms:ir.actions.act_window,help:family_finance.action_finance_income
+msgid ""
+"Salary varies month to month - add each payment as it arrives. Both of you can see\n"
+"               everything, but you can only change your own entries."
+msgstr ""
+"Зарплата меняется от месяца к месяцу - добавляй каждый платёж по мере поступления. Вы оба видите\n"
+"               всё, но менять можно только свои записи."
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__sale_ids
+msgid "Sales"
+msgstr "Продажи"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Save"
+msgstr "Сохранить"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__saved_amount
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_tree
+#, python-format
+msgid "Saved"
+msgstr "Сохранено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Saved rate"
+msgstr "Сохранённый курс"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Saved so far"
+msgstr "Отложено пока"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_plan__state__saving
+#, python-format
+msgid "Saving"
+msgstr "Накопление"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.actions.client,name:family_finance.action_finance_savings
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__saving_ids
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_tree
+#, python-format
+msgid "Savings"
+msgstr "Сбережения"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_saving
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_form
+msgid "Savings transfer"
+msgstr "Перевод в сбережения"
+
+#. module: family_finance
+#: model:ir.actions.act_window,name:family_finance.action_finance_saving_list
+msgid "Savings transfers"
+msgstr "Переводы в сбережения"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
+msgid "Search Bills"
+msgstr "Поиск счетов"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
+msgid "Search Expenses"
+msgstr "Поиск расходов"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
+msgid "Search Housing"
+msgstr "Поиск жилья"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_search
+msgid "Search Income"
+msgstr "Поиск доходов"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_search
+msgid "Search Plans"
+msgstr "Поиск планов"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_search
+msgid "Search Savings"
+msgstr "Поиск сбережений"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Sell"
+msgstr "Продать"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__sequence
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__sequence
+msgid "Sequence"
+msgstr "Последовательность"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid ""
+"Shower gel, toothpaste, deodorant... counted under Personal care, not "
+"Groceries."
+msgstr ""
+"Гель для душа, зубная паста, дезодорант... учитываются в категории Личная "
+"гигиена, а не в Продуктах."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Shower gel, toothpaste..."
+msgstr "Гель для душа, зубная паста..."
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__signed_amount
+msgid "Signed Amount"
+msgstr "Сумма со знаком"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Sold"
+msgstr "Продано"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__sold_quantity
+msgid "Sold Quantity"
+msgstr "Проданное количество"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__user_id
+msgid "Sold by"
+msgstr "Продано:"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__date
+#, python-format
+msgid "Sold on"
+msgstr "Дата продажи"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__closed
+#, python-format
+msgid "Sold out"
+msgstr "Распродано"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__source
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_search
+msgid "Source"
+msgstr "Источник"
+
+#. module: family_finance
+#: model:ir.actions.server,name:family_finance.action_finance_budget
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_budget_form
+msgid "Spending limits"
+msgstr "Лимиты расходов"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "Spent"
+msgstr "Потрачено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
+#, python-format
+msgid "Spent in"
+msgstr "Потрачено в"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+msgid "Start Saving"
+msgstr "Начни копить"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Start saving"
+msgstr "Начни копить"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__state
+msgid "State"
+msgstr "Состояние"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__state_order
+msgid "State Order"
+msgstr "Состояние заказа"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_search
+msgid "Status"
+msgstr "Статус"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__missing_amount
+#, python-format
+msgid "Still needed"
+msgstr "Всё ещё нужно"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: model:ir.model,name:family_finance.model_finance_store
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__store_id
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
+#, python-format
+msgid "Store"
+msgstr "Магазин"
+
+#. module: family_finance
+#: model:ir.actions.act_window,name:family_finance.action_finance_store
+#: model:ir.ui.menu,name:family_finance.menu_finance_stores
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_store_tree
+msgid "Stores"
+msgstr "Магазины"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Streaming, phone, memberships"
+msgstr "Стриминг, телефон, подписки"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Subscription"
+msgstr "Подписка"
+
+#. module: family_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.actions.act_window,name:family_finance.action_finance_expense_subscriptions
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__subscriptions
+#, python-format
+msgid "Subscriptions"
+msgstr "Подписки"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_budget__subscriptions_limit
+#, python-format
+msgid "Subscriptions per month"
+msgstr "Подписки в месяц"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Summer in Italy, new car..."
+msgstr "Лето в Италии, новая машина..."
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+msgid "Summer in Italy, new laptop, ..."
+msgstr "Лето в Италии, новый ноутбук, ..."
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_asset__symbol
+msgid "Symbol"
+msgstr "Символ"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Take it out of your savings - the balance goes down."
+msgstr "Возьми из накоплений - баланс уменьшится."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "That file could not be read as a photo."
+msgstr "Этот файл не удалось прочитать как фото."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_crypto.js:0
+#, python-format
+msgid "That is a %(found)s order, not %(coin)s."
+msgstr "Это заказ %(found)s, а не %(coin)s."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_lot_quantity_positive
+#: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_sale_quantity_positive
+msgid "The amount must be above zero."
+msgstr "Сумма должна быть больше нуля."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_expense_amount_positive
+#: model:ir.model.constraint,message:family_finance.constraint_finance_housing_amount_positive
+#: model:ir.model.constraint,message:family_finance.constraint_finance_income_amount_positive
+#: model:ir.model.constraint,message:family_finance.constraint_finance_saving_amount_positive
+msgid "The amount must be positive."
+msgstr "Сумма должна быть положительной."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_bill_total_not_negative
+msgid "The bill total cannot be negative."
+msgstr "Сумма чека не может быть отрицательной."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_bill_household_not_negative
+msgid "The household part cannot be negative."
+msgstr "Часть для дома не может быть отрицательной."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid ""
+"The overview turns amber at 80% and red when you go over. Leave empty for no"
+" limit."
+msgstr ""
+"Обзор станет жёлтым при 80% и красным, когда превысишь лимит. Оставь пустым,"
+" если лимита нет."
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_bill__household_amount
+msgid ""
+"The part of the bill spent on household chemicals, toilet paper and other "
+"non-food items."
+msgstr ""
+"Часть чека, потраченная на бытовую химию, туалетную бумагу и другие "
+"непродуктовые товары для дома."
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_bill__personal_amount
+msgid ""
+"The part of the bill spent on personal hygiene products (shower gel, "
+"toothpaste, deodorant...). It is counted under Personal care, not Groceries."
+msgstr ""
+"Часть чека, потраченная на средства личной гигиены (гель для душа, зубная "
+"паста, дезодорант...). Учитывается в разделе Личная гигиена, а не в "
+"Продуктах."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_bill_personal_not_negative
+msgid "The personal care part cannot be negative."
+msgstr "Часть на личную гигиену не может быть отрицательной."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_lot_price_positive
+#: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_sale_price_positive
+msgid "The price must be above zero."
+msgstr "Цена должна быть больше нуля."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid ""
+"There are no general savings to move. Put money aside first with \"Transfer "
+"from income\"."
+msgstr ""
+"Нет общих накоплений для перевода. Сначала отложи деньги через «Перевод из "
+"доходов»."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "There is no plan yet - create one on the Plans tab first."
+msgstr "Плана пока нет - сначала создай его на вкладке Планы."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_asset_symbol_uniq
+msgid "This coin is already in the list."
+msgstr "Эта монета уже есть в списке."
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_search
+msgid "This month"
+msgstr "Этот месяц"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid ""
+"This only says what the money is for - it is not new saving, so this month's"
+" numbers stay as they are."
+msgstr ""
+"Это только показывает, на что идут деньги - это не новые накопления, поэтому"
+" цифры за этот месяц остаются прежними."
+
+#. module: family_finance
+#: model:ir.model.constraint,message:family_finance.constraint_finance_store_name_uniq
+msgid "This store already exists."
+msgstr "Такой магазин уже есть."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "To a plan"
+msgstr "В план"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_saving__kind__deposit
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_search
+#, python-format
+msgid "To savings"
+msgstr "В накопления"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "To the plan"
+msgstr "В план"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_income_tree
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_form
+#, python-format
+msgid "Total"
+msgstr "Итого"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_sale__total_usd
+msgid "Total (USD)"
+msgstr "Итого (USD)"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_bill__total_base
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_tree
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_tree
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_tree
+msgid "Total (company currency)"
+msgstr "Итого (валюта компании)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Total paid"
+msgstr "Всего оплачено"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__total_usd
+msgid "Total paid (USD)"
+msgstr "Всего оплачено (USD)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "Total saved"
+msgstr "Всего накоплено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "Transfer"
+msgstr "Перевод"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "Transfer from income"
+msgstr "Перевод из доходов"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_plan__kind__travel
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_search
+msgid "Travel"
+msgstr "Путешествия"
+
+#. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_plan
+msgid "Travel / Big Purchase Plan"
+msgstr "План путешествий / крупных покупок"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Trip"
+msgstr "Поездка"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_search
+#, python-format
+msgid "Type"
+msgstr "Тип"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__uah_rate
+msgid "UAH per 1 unit"
+msgstr "UAH за 1 единицу"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_lot__quote__usd
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__quote__usd
+#, python-format
+msgid "USD"
+msgstr "USD"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_lot__quote__usdc
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__quote__usdc
+msgid "USDC"
+msgstr "USDC"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_lot__quote__usdt
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__quote__usdt
+msgid "USDT"
+msgstr "USDT"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_plan.py:0
+#, python-format
+msgid "Unknown status."
+msgstr "Неизвестный статус."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "Use all"
+msgstr "Использовать все"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_housing__kind__utilities
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
+#, python-format
+msgid "Utilities"
+msgstr "Коммунальные услуги"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "Value over time"
+msgstr "Значение во времени"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_expense__title
+#: model:ir.model.fields,field_description:family_finance.field_finance_housing__kind
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__name
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
+#, python-format
+msgid "What"
+msgstr "Что"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "What about the money saved for it?"
+msgstr "А что с деньгами, отложенными на это?"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "What are you planning?"
+msgstr "Что ты планируешь?"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "What did you buy?"
+msgstr "Что ты купил?"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "What for"
+msgstr "На что"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid ""
+"What is left of each income after what that person paid and already saved."
+msgstr ""
+"Что остаётся от каждого дохода после того, что этот человек уже заплатил и "
+"отложил."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "What kind"
+msgstr "Какой вид"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_crypto_lot__total_usd
+msgid "What the order cost (USDT/USDC). Empty: amount x price (+ a USD fee)."
+msgstr ""
+"Сколько стоил ордер (USDT/USDC). Если пусто: количество x цена (+ комиссия в"
+" USD)."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "What was it?"
+msgstr "Что это было?"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_plan__paid_amount
+msgid "What was taken out of the savings to pay for it."
+msgstr "Что было снято из накоплений на оплату этого."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: model:ir.model.fields,field_description:family_finance.field_finance_plan__target_date
+#, python-format
+msgid "When"
+msgstr "Когда"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Where did you eat?"
+msgstr "Где ты ел?"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_bill__store_id
+msgid "Where it was bought (Biedronka, Lidl, ...)."
+msgstr "Где это купили (Biedronka, Lidl, ...)."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Which plan"
+msgstr "Какой план"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_income__user_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_saving__user_id
+msgid "Who"
+msgstr "Кто"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "Whose"
+msgstr "Чей"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "Whose income"
+msgstr "Чей доход"
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_saving__user_id
+msgid "Whose income the money came from (or went back to)."
+msgstr "С какого дохода пришли деньги (или куда вернулись)."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "Whose money"
+msgstr "Чьи деньги"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
+msgid "With household items"
+msgstr "Бытовая химия"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
+msgid "With personal care"
+msgstr "Средства личной гигиены"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "Withdraw"
+msgstr "Снять"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_saving__kind__withdraw
+msgid "Withdrawal"
+msgstr "Снятие"
+
+#. module: family_finance
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_saving_search
+msgid "Withdrawals"
+msgstr "Снятия"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "Withdrawn"
+msgstr "Снято"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "You can transfer"
+msgstr "Можно перевести"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#, python-format
+msgid "You can transfer at most %s from the income of %s."
+msgstr "Можно перевести не больше %s из дохода %s."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "You can transfer up to"
+msgstr "Можно перевести до"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "a month to make it"
+msgstr "в месяц, чтобы накопить"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "at today's rate"
+msgstr "по сегодняшнему курсу"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "bought @ $"
+msgstr "куплено по $"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "drag · pinch to zoom · tap"
+msgstr "перетащи · щипок для масштаба · нажми"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "for $"
+msgstr "за $"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "for what cost $"
+msgstr "за сколько $"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "from"
+msgstr "из"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "in"
+msgstr "в"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "in %s days"
+msgstr "через %s дн."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "in %s months"
+msgstr "через %s мес."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "income"
+msgstr "доход"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "is set aside for this plan."
+msgstr "отложено на этот план."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "left"
+msgstr "осталось"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#, python-format
+msgid "nothing left"
+msgstr "ничего не осталось"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "now, in USD"
+msgstr "сейчас, в USD"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#: code:addons/family_finance/static/src/xml/finance_savings.xml:0
+#: model_terms:ir.ui.view,arch_db:family_finance.view_finance_plan_kanban
+#, python-format
+msgid "of"
+msgstr "из"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "purchase"
+msgstr "покупка"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "s"
+msgstr "с"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "saved"
+msgstr "отложено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "spent"
+msgstr "потрачено"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "this month"
+msgstr "в этом месяце"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_plans.xml:0
+#, python-format
+msgid "to"
+msgstr "до"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_plans.js:0
+#, python-format
+msgid "today"
+msgstr "сегодня"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#, python-format
+msgid "· Household"
+msgstr "· Бытовая химия"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
+#, python-format
+msgid "· Personal"
+msgstr "· Личная гигиена"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "· average price $"
+msgstr "· средняя цена $"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "· fee"
+msgstr "· комиссия"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "· realized"
+msgstr "· зафиксировано"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "→ now $"
+msgstr "→ сейчас $"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
+#, python-format
+msgid "→ received $"
+msgstr "→ получено $"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates xml:space="preserve">
     <t t-name="family_ai.ChatFab">
-        <button t-if="!state.open" type="button" class="o_fam_ai_fab" aria-label="Помощник" t-on-click="open">
+        <button t-if="!state.open" type="button" class="o_fam_ai_fab" aria-label="Assistant" t-on-click="open">
             <span class="o_fam_ai_mark"/>
         </button>
         <t t-if="state.open">
@@ -11,19 +11,19 @@
     </t>
 
     <t t-name="family_ai.ChatPanel">
-        <div class="o_fam_ai_panel" t-ref="panel" role="dialog" aria-label="Помощник">
+        <div class="o_fam_ai_panel" t-ref="panel" role="dialog" aria-label="Assistant">
             <div class="o_fam_ai_head">
                 <span class="o_fam_ai_head_mark"><span class="o_fam_ai_mark"/></span>
-                <span class="o_fam_ai_title">Помощник</span>
+                <span class="o_fam_ai_title">Assistant</span>
                 <button type="button" class="o_fam_ai_icon_btn" t-att-class="{ o_active: state.showPush }"
-                        title="Уведомления" aria-label="Уведомления" t-on-click="togglePush">
+                        title="Notifications" aria-label="Notifications" t-on-click="togglePush">
                     <i class="fa fa-bell"/>
                 </button>
-                <button type="button" class="o_fam_ai_icon_btn" title="Новый разговор" aria-label="Новый разговор"
+                <button type="button" class="o_fam_ai_icon_btn" title="New conversation" aria-label="New conversation"
                         t-on-click="newChat" t-att-disabled="state.sending">
                     <i class="fa fa-refresh"/>
                 </button>
-                <button type="button" class="o_fam_ai_icon_btn" aria-label="Закрыть" t-on-click="props.close">
+                <button type="button" class="o_fam_ai_icon_btn" aria-label="Close" t-on-click="props.close">
                     <i class="fa fa-times"/>
                 </button>
             </div>
@@ -34,10 +34,10 @@
 
             <div class="o_fam_ai_list" t-ref="list">
                 <div t-if="!state.configured" class="o_fam_ai_note">
-                    На сервере не задан ключ ANTHROPIC_API_KEY, помощник пока не отвечает.
+                    No ANTHROPIC_API_KEY on the server: the assistant does not answer yet.
                 </div>
                 <t t-if="state.loaded and !state.messages.length">
-                    <p class="o_fam_ai_note">Спроси про продукты дома, список покупок, питание, вес или деньги.</p>
+                    <p class="o_fam_ai_note">Ask about the food at home, the shopping list, meals, weight or money.</p>
                     <div class="o_fam_ai_examples">
                         <button t-foreach="examples" t-as="example" t-key="example" type="button"
                                 class="o_fam_ai_example" t-on-click="() => this.send(example)">
@@ -55,9 +55,9 @@
             </div>
 
             <div class="o_fam_ai_input">
-                <textarea t-ref="input" rows="1" placeholder="Спроси что-нибудь…" enterkeyhint="send"
+                <textarea t-ref="input" rows="1" placeholder="Ask anything…" enterkeyhint="send"
                           t-on-input="onInput" t-on-keydown="onKeydown"/>
-                <button type="button" class="o_fam_ai_send" aria-label="Отправить"
+                <button type="button" class="o_fam_ai_send" aria-label="Send"
                         t-att-disabled="state.sending or !state.text.trim()" t-on-click="() => this.send()">
                     <i class="fa fa-paper-plane"/>
                 </button>

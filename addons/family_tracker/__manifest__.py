@@ -1,6 +1,6 @@
 {
     'name': 'Family Daily Tracker',
-    'version': '17.0.2.6.0',
+    'version': '17.0.2.7.0',
     'category': 'Productivity',
     'summary': 'Track daily family tasks and routines',
     'author': 'Ros',
@@ -27,6 +27,7 @@
             'family_tracker/static/src/js/family_theme.js',
             'family_tracker/static/src/js/family_bottom_nav.js',
             'family_tracker/static/src/js/family_home.js',
+            'family_tracker/static/src/js/language_flags.js',
             'family_tracker/static/src/js/barcode_scan_dialog.js',
             'family_tracker/static/src/js/groceries_barcode_scanner.js',
             'family_tracker/static/src/js/groceries_form_leave.js',
@@ -37,6 +38,7 @@
             'family_tracker/static/src/js/shopping_list.js',
             'family_tracker/static/src/xml/family_bottom_nav.xml',
             'family_tracker/static/src/xml/family_home.xml',
+            'family_tracker/static/src/xml/language_flags.xml',
             'family_tracker/static/src/xml/barcode_scan_dialog.xml',
             'family_tracker/static/src/xml/groceries_barcode_scanner.xml',
             'family_tracker/static/src/xml/groceries_stock_list.xml',

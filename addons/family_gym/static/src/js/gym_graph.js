@@ -1,5 +1,6 @@
 /** @odoo-module **/
 
+import { _t } from "@web/core/l10n/translation";
 import { registry } from "@web/core/registry";
 import { session } from "@web/session";
 import { useService } from "@web/core/utils/hooks";
@@ -33,9 +34,9 @@ export class GymGraphRenderer extends GraphRenderer {
 
     get intervals() {
         return [
-            { value: "day", label: "Day" },
-            { value: "week", label: "Week" },
-            { value: "month", label: "Month" },
+            { value: "day", label: _t("Day") },
+            { value: "week", label: _t("Week") },
+            { value: "month", label: _t("Month") },
         ];
     }
 

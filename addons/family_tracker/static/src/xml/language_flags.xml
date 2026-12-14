@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="family_tracker.LanguageFlags">
+        <div class="o_family_flags">
+            <button t-foreach="languages" t-as="language" t-key="language.code" type="button"
+                    class="o_family_flag" t-att-class="{ o_active: language.code === current }"
+                    t-att-title="language.label" t-att-aria-label="language.label"
+                    t-on-click="() => this.choose(language)">
+                <img t-att-src="language.flag" alt=""/>
+            </button>
+        </div>
+    </t>
+</templates>

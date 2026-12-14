@@ -18,7 +18,7 @@
                         <span t-if="state.lastScan.product_created" class="o_groceries_scan_popup_new">new product</span>
                     </div>
                     <div class="o_groceries_scan_popup_total">
-                        <t t-esc="totalLabel(state.lastScan.state)"/>: <b t-esc="state.lastScan.totals[state.lastScan.state]"/>
+                        <t t-esc="totalLabel(state.lastScan.state)"/>: <b t-esc="totalValue(state.lastScan)"/>
                     </div>
                 </div>
             </div>
@@ -66,7 +66,7 @@
                 </button>
                 <button type="button" t-attf-class="o_groceries_torch_btn #{state.torchOn ? 'o_on' : ''}"
                         t-att-disabled="!state.cameraActive or !state.torchSupported"
-                        t-att-title="state.cameraActive and !state.torchSupported ? 'Flashlight is not available on this device/browser' : 'Flashlight'"
+                        title="Flashlight (if this device has one)"
                         t-on-click="toggleTorch">
                     <i class="fa fa-bolt"/> Flashlight
                     <span t-if="state.cameraActive and !state.torchSupported" class="o_groceries_torch_na">not available</span>
@@ -98,7 +98,7 @@
                         </span>
                     </div>
                     <div class="o_groceries_scan_total text-muted">
-                        <t t-esc="totalLabel(item.state)"/>: <b t-esc="item.totals[item.state]"/>
+                        <t t-esc="totalLabel(item.state)"/>: <b t-esc="totalValue(item)"/>
                     </div>
                 </div>
             </div>

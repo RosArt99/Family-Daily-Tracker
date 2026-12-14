@@ -6,7 +6,7 @@
         <field name="name">family.ai.message.form</field>
         <field name="model">family.ai.message</field>
         <field name="arch" type="xml">
-            <form string="Сообщение" create="false" edit="false" class="o_family_ai_message_form">
+            <form string="Message" create="false" edit="false" class="o_family_ai_message_form">
                 <sheet>
                     <div class="o_family_ai_message_meta">
                         <field name="create_date" readonly="1" widget="datetime"/>
@@ -22,17 +22,17 @@
         <field name="name">family.ai.message.tree</field>
         <field name="model">family.ai.message</field>
         <field name="arch" type="xml">
-            <tree string="Сообщения помощника" create="false" decoration-bf="not is_read">
-                <field name="create_date" string="Когда" widget="datetime"/>
-                <field name="title" string="Тема"/>
-                <field name="body" string="Текст"/>
+            <tree string="Assistant messages" create="false" decoration-bf="not is_read">
+                <field name="create_date" string="When" widget="datetime"/>
+                <field name="title" string="Subject"/>
+                <field name="body" string="Text"/>
                 <field name="is_read" column_invisible="1"/>
             </tree>
         </field>
     </record>
 
     <record id="action_family_ai_messages" model="ir.actions.act_window">
-        <field name="name">Сообщения помощника</field>
+        <field name="name">Assistant messages</field>
         <field name="res_model">family.ai.message</field>
         <field name="view_mode">tree,form</field>
     </record>

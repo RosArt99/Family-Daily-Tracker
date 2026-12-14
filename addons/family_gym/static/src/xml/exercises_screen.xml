@@ -34,7 +34,7 @@
             <!-- log an exercise (what the "+ Add" window used to do) -->
             <div class="o_gw_card o_ge_form" t-ref="form">
                 <div class="o_ge_form_head">
-                    <span class="o_gw_card_title" t-esc="state.editId ? 'Edit exercise' : 'Log an exercise'"/>
+                    <span class="o_gw_card_title"><t t-if="state.editId">Edit exercise</t><t t-else="">Log an exercise</t></span>
                     <button t-if="state.editId" type="button" class="o_gw_pill o_small" t-on-click="cancelEdit">Cancel</button>
                 </div>
                 <div t-if="state.error" class="o_gym_ui_error" t-esc="state.error"/>

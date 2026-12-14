@@ -10,10 +10,18 @@ MODEL = 'claude-haiku-5-5'
 
 BASE_SYSTEM = (
     "You are the assistant inside a private family app (groceries, meals and calories, gym, "
-    "finances) used by two people on their iPhones. Always write in Russian, informal "
-    "('ты'), warm and to the point. Every number you mention must come from the facts you "
+    "finances) used by two people on their iPhones. Write warm and to the point (informal "
+    "'ты'/'ти' in Russian/Ukrainian). Every number you mention must come from the facts you "
     "are given: never compute new totals or invent data. No markdown, no emojis unless asked."
 )
+
+# The app's languages; anything else falls back to English.
+LANGUAGES = {'en': 'English', 'ru': 'Russian', 'uk': 'Ukrainian'}
+
+
+def language_name(lang):
+    """'ru_RU' -> 'Russian': what the assistant writes in for a user of that language."""
+    return LANGUAGES.get((lang or 'en_US').split('_')[0], 'English')
 
 
 class FamilyAi(models.AbstractModel):
@@ -27,12 +35,13 @@ class FamilyAi(models.AbstractModel):
         return bool(os.environ.get('ANTHROPIC_API_KEY'))
 
     @api.model
-    def _ask(self, prompt, system=None, max_tokens=1500, effort='low', schema=None, images=None):
+    def _ask(self, prompt, system=None, max_tokens=1500, effort='low', schema=None, images=None, lang=None):
         """Send one prompt and return Claude's text, or None when it could not answer (no key,
         network error, refusal...). Callers decide what to do without a text, so a cron never
         crashes because the API had a bad minute. With `schema` (a JSON schema) the answer is
         guaranteed to be JSON of that shape. `images`: [(media type, base64 data)] shown before
-        the prompt (photos of receipts, screenshots...)."""
+        the prompt (photos of receipts, screenshots...). The answer is written in the language
+        of `lang` (default: the current user's)."""
         if not self._is_configured():
             _logger.warning('family_ai: ANTHROPIC_API_KEY is not set, skipping the Claude call.')
             return None
@@ -43,7 +52,8 @@ class FamilyAi(models.AbstractModel):
             response = client.messages.create(
                 model=MODEL,
                 max_tokens=max_tokens,
-                system=BASE_SYSTEM + ('\n\n' + system if system else ''),
+                system=BASE_SYSTEM + '\nAlways write your answer in %s.' % language_name(lang or self.env.lang)
+                + ('\n\n' + system if system else ''),
                 output_config=dict({'effort': effort}, **({'format': {'type': 'json_schema', 'schema': schema}} if schema else {})),
                 messages=[{'role': 'user', 'content': [
                     {'type': 'image', 'source': {'type': 'base64', 'media_type': media, 'data': data}}

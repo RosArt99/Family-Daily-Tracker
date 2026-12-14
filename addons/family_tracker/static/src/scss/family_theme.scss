@@ -249,3 +249,39 @@ body.o_family_theme {
         }
     }
 }
+
+// Home: language flags (language_flags.js), top right of the page.
+.o_family_home {
+    position: relative;
+}
+
+.o_family_flags {
+    position: absolute;
+    top: 22px;
+    right: 16px;
+    display: flex;
+    gap: 8px;
+
+    .o_family_flag {
+        width: 38px;
+        height: 26px;
+        padding: 0;
+        border: 2px solid transparent;
+        border-radius: 6px;
+        background: none;
+        opacity: 0.55;
+        overflow: hidden;
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        &.o_active {
+            border-color: #3B4A54;
+            opacity: 1;
+        }
+    }
+}

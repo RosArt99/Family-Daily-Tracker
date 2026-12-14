@@ -3,6 +3,7 @@
 import { Component, onWillStart, useRef, useState } from "@odoo/owl";
 import { ConfirmationDialog } from "@web/core/confirmation_dialog/confirmation_dialog";
 import { Dialog } from "@web/core/dialog/dialog";
+import { _t } from "@web/core/l10n/translation";
 import { registry } from "@web/core/registry";
 import { CryptoChart } from "./crypto_chart";
 import { useService } from "@web/core/utils/hooks";
@@ -74,6 +75,10 @@ export class CryptoLotDialog extends Component {
 
     // Named "selected", not "coin": the coin buttons loop over "c", and a getter called "coin"
     // would win over the loop variable in the template (every button showed BTC).
+    get dialogTitle() {
+        return this.props.lot ? _t("Edit purchase") : _t("Add purchase");
+    }
+
     get selected() {
         return this.props.coins.find((c) => c.id === this.state.assetId);
     }
@@ -98,7 +103,7 @@ export class CryptoLotDialog extends Component {
     async save() {
         const { state } = this;
         if (this.num(state.quantity) <= 0 || this.num(state.price) <= 0) {
-            state.error = "Fill in the amount and the price.";
+            state.error = _t("Fill in the amount and the price.");
             return;
         }
         state.busy = true;
@@ -251,9 +256,9 @@ export class FinanceCrypto extends Component {
 
     deleteLot(coin, lot) {
         this.dialog.add(ConfirmationDialog, {
-            title: "Delete purchase",
-            body: `Delete the ${qty(lot.quantity)} ${coin.symbol} bought on ${this.lotDate(lot.date)}?`,
-            confirmLabel: "Delete",
+            title: _t("Delete purchase"),
+            body: _t("Delete the %(qty)s %(coin)s bought on %(date)s?", { qty: qty(lot.quantity), coin: coin.symbol, date: this.lotDate(lot.date) }),
+            confirmLabel: _t("Delete"),
             confirm: async () => {
                 this.setData(await this.orm.call(MODEL, "delete_lot", [lot.id]));
             },
@@ -272,9 +277,9 @@ export class FinanceCrypto extends Component {
 
     deleteSale(coin, sale) {
         this.dialog.add(ConfirmationDialog, {
-            title: "Delete sale",
-            body: `Delete the sale of ${qty(sale.quantity)} ${coin.symbol} on ${this.lotDate(sale.date)}?`,
-            confirmLabel: "Delete",
+            title: _t("Delete sale"),
+            body: _t("Delete the sale of %(qty)s %(coin)s on %(date)s?", { qty: qty(sale.quantity), coin: coin.symbol, date: this.lotDate(sale.date) }),
+            confirmLabel: _t("Delete"),
             confirm: async () => {
                 this.setData(await this.orm.call(MODEL, "delete_sale", [sale.id]));
             },
@@ -355,6 +360,10 @@ export class CryptoSaleDialog extends Component {
         return qty(v);
     }
 
+    get dialogTitle() {
+        return (this.props.sale ? _t("Edit sale") : _t("Sell")) + " " + this.props.coin.symbol;
+    }
+
     pickScreenshot() {
         this.fileRef.el.value = "";
         this.fileRef.el.click();
@@ -377,11 +386,11 @@ export class CryptoSaleDialog extends Component {
             });
             const r = await this.orm.call(MODEL, "read_order_screenshot", [{ type: file.type || "image/jpeg", data }]);
             if (!r.ok) {
-                this.state.error = `Could not use it: ${r.message}`;
+                this.state.error = _t("Could not use it: %s", r.message);
                 return;
             }
             if (r.symbol !== this.props.coin.symbol) {
-                this.state.error = `That is a ${r.symbol} order, not ${this.props.coin.symbol}.`;
+                this.state.error = _t("That is a %(found)s order, not %(coin)s.", { found: r.symbol, coin: this.props.coin.symbol });
                 return;
             }
             Object.assign(this.state, {
@@ -395,8 +404,8 @@ export class CryptoSaleDialog extends Component {
                 orderNo: r.order_no,
             });
             this.state.info = r.side === "sell"
-                ? "Filled in from the screenshot - check and save."
-                : "Careful: this screenshot looks like a BUY order.";
+                ? _t("Filled in from the screenshot - check and save.")
+                : _t("Careful: this screenshot looks like a BUY order.");
         } finally {
             this.state.reading = false;
         }
@@ -405,7 +414,7 @@ export class CryptoSaleDialog extends Component {
     async save() {
         const { state } = this;
         if (this.num(state.quantity) <= 0 || this.num(state.price) <= 0) {
-            state.error = "Fill in the amount and the price.";
+            state.error = _t("Fill in the amount and the price.");
             return;
         }
         state.busy = true;

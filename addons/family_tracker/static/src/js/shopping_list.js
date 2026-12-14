@@ -1,6 +1,7 @@
 /** @odoo-module **/
 
 import { Component, onWillStart, useRef, useState } from "@odoo/owl";
+import { _t } from "@web/core/l10n/translation";
 import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
 import { BarcodeScanDialog } from "./barcode_scan_dialog";
@@ -135,14 +136,14 @@ export class ShoppingList extends Component {
     // ---- adding a specific product
     scan() {
         this.dialog.add(BarcodeScanDialog, {
-            title: "Add to the list",
+            title: _t("Add to the list"),
             onScan: async (barcode) => {
                 const result = await this.rpc("/groceries/scan", { barcode, action: "to_buy" });
                 if (result.error) {
                     this.notification.add(result.error, { type: "danger" });
                     return;
                 }
-                this.notification.add(`Added: ${result.product_name}`, { type: "success" });
+                this.notification.add(_t("Added: %s", result.product_name), { type: "success" });
                 await this.load();
             },
         });

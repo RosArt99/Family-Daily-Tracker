@@ -1,0 +1,1692 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* family_tracker
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20260908\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 18:59+0000\n"
+"PO-Revision-Date: 2026-12-14 18:59+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_product.py:0
+#, python-format
+msgid ""
+"%(found)s checked, %(missing)s not found anywhere yet, %(failed)s failed."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_product.py:0
+#, python-format
+msgid ""
+"%s differ from Open Food Facts - see Groceries > Open Food Facts changes."
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+msgid ""
+".\n"
+"                        Barcodes of store brands are sometimes used for a different product in another\n"
+"                        country, so check that this is the same thing before updating."
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "<i class=\"fa fa-refresh\"/> Re-Stock"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid ""
+"<span class=\"flex-grow-1\">Open Food Facts has a different name or "
+"nutrition for this product.</span>"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_form
+msgid "<span class=\"o_stat_text\">Product card</span>"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product__nutriscore_grade__a
+msgid "A"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.constraint,message:family_tracker.constraint_groceries_product_barcode_uniq
+msgid "A product with this barcode already exists."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__active
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__active
+msgid "Active"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "Add"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_stock_entry
+msgid "Add something to the shopping list"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/shopping_list.js:0
+#, python-format
+msgid "Add to the list"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_product
+msgid "Add your first product to the catalog"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__user_id
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+msgid "Added By"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__user_id
+msgid "Added by"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/shopping_list.js:0
+#, python-format
+msgid "Added: %s"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/family_home.xml:0
+#, python-format
+msgid "App logo"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__auto_reorder
+msgid "Auto Add to Shopping List"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
+msgid "Auto Reorder"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_product__auto_reorder
+msgid "Automatically create a \"To Buy\" stock entry when stock runs low."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product__nutriscore_grade__b
+msgid "B"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__barcode
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__barcode
+msgid "Barcode (EAN-13)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__done
+msgid "Bought"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__bought_from_list
+msgid "Bought From List"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_list.xml:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+#, python-format
+msgid "Buy Again"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_sort.xml:0
+#, python-format
+msgid "By date added"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_sort.xml:0
+#, python-format
+msgid "By name"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product__nutriscore_grade__c
+msgid "C"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_off_update.py:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+#, python-format
+msgid "Calories"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/barcode_scan_dialog.xml:0
+#, python-format
+msgid ""
+"Camera scanning isn't supported in this browser. Type the barcode below."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid ""
+"Camera scanning isn't supported in this browser. Use manual entry below."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__carbohydrates_100g
+msgid "Carbohydrates (g/100g)"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_off_update.py:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+#, python-format
+msgid "Carbs"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__old_carbs
+msgid "Carbs now"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__new_carbs
+msgid "Carbs on OFF"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__category_ids
+msgid "Categories"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
+msgid "Category"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_product__is_essential
+#: model:ir.model.fields,help:family_tracker.field_groceries_stock_entry__is_essential
+msgid "Check if this product must always be restocked (e.g. bread, milk)."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "Clear ticked ("
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+#, python-format
+msgid "Consumed"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_landing.js:0
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#: model:ir.actions.act_window,name:family_tracker.action_groceries_stock_consumed
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_stock_entry__state__consumed
+#, python-format
+msgid "Consumed / Discarded"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__consumed_date
+msgid "Consumed / Discarded Date"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/barcode_scan_dialog.js:0
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#, python-format
+msgid "Could not start camera: "
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/barcode_scan_dialog.js:0
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#, python-format
+msgid "Could not switch the flashlight."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__create_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_category__create_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__create_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__create_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__create_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__create_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_category__create_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__create_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__create_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__create_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__stock_quantity
+msgid "Current Stock"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product__nutriscore_grade__d
+msgid "D"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_product.py:0
+#, python-format
+msgid "Data refreshed. A missing photo, if any, will appear in a few seconds."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__default_uom_id
+msgid "Default Unit of Measure"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Delete Product"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid ""
+"Delete this product and its whole stock history (to buy / in stock / "
+"consumed)? This cannot be undone. Use this for a wrong scan (e.g. a box's "
+"barcode instead of what's inside), not for something you simply finished."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__display_name
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_category__display_name
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__display_name
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__display_name
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__display_name
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__done_date
+msgid "Done Date"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product__nutriscore_grade__e
+msgid "E"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__energy_kj_100g
+msgid "Energy (kJ/100g)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__energy_kcal_100g
+msgid "Energy (kcal/100g)"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/barcode_scan_dialog.xml:0
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Enter barcode manually"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
+msgid "Essential"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__is_essential
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__is_essential
+msgid "Essential Product"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_list.xml:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+#, python-format
+msgid "Essential product"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_product_off_update__values_json
+msgid "Everything OFF returned, applied as a whole when you accept."
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+msgid "Exp"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__expiration_date
+msgid "Expiration Date"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/family_home.xml:0
+#, python-format
+msgid "Family"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_off_update.py:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+#, python-format
+msgid "Fat"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__fat_100g
+msgid "Fat (g/100g)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__old_fat
+msgid "Fat now"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__new_fat
+msgid "Fat on OFF"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Fewer"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__fiber_100g
+msgid "Fiber (g/100g)"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/barcode_scan_dialog.xml:0
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Find"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#, python-format
+msgid "Find Product"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/barcode_scan_dialog.xml:0
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Flashlight"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Flashlight (if this device has one)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+msgid "Food / Household"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__is_food
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__is_food
+msgid "Food Item"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_tree
+msgid "Found"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__fruits_vegetables_100g
+msgid "Fruits/Vegetables/Legumes (%)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.ui.menu,name:family_tracker.menu_groceries_root
+msgid "Groceries"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model,name:family_tracker.model_groceries_product
+msgid "Groceries Product (Catalog)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model,name:family_tracker.model_groceries_product_category
+msgid "Groceries Product Category (Open Food Facts)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model,name:family_tracker.model_groceries_stock_entry
+msgid "Groceries Stock Entry"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.server,name:family_tracker.ir_cron_check_off_changes_ir_actions_server
+msgid "Groceries: check products for changes on Open Food Facts"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.server,name:family_tracker.ir_cron_fetch_product_images_ir_actions_server
+msgid "Groceries: fetch product photos from Open Food Facts"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.server,name:family_tracker.ir_cron_refresh_unresolved_products_ir_actions_server
+msgid "Groceries: re-check unresolved products on Open Food Facts"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+msgid "Group By"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__has_pending_off_update
+msgid "Has Pending Off Update"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/family_home.xml:0
+#, python-format
+msgid "Hi,"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__hint
+msgid "Hint"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/barcode_scan_dialog.xml:0
+#, python-format
+msgid "Hold the barcode inside the frame."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.client,name:family_tracker.action_family_home
+#: model:ir.ui.menu,name:family_tracker.menu_home_root
+msgid "Home"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+msgid "Household (non-food)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__qty
+msgid "How many"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__id
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_category__id
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__id
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__id
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__id
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__id
+msgid "ID"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_stock_entry__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_stock_entry__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#: code:addons/family_tracker/static/src/js/groceries_stock_landing.js:0
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#: model:ir.actions.act_window,name:family_tracker.action_groceries_stock_in_stock
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_stock_entry__state__in_stock
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+#, python-format
+msgid "In Stock"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+msgid "In your catalog"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+msgid "Keep what I have"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product_off_update__state__dismissed
+msgid "Kept as it was"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__write_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_category__write_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__write_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__write_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__write_uid
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__write_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_category__write_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__write_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__write_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__write_date
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__off_checked_on
+msgid "Last checked on OFF"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#, python-format
+msgid "Left In Stock"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "Less or remove"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__is_low_stock
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
+msgid "Low Stock"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#, python-format
+msgid "Mark %s as %s?"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_list.xml:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+#, python-format
+msgid "Mark Consumed"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.server,name:family_tracker.action_server_groceries_bulk_mark_consumed
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_form
+msgid "Mark Consumed / Discarded"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_list.xml:0
+#: model:ir.actions.server,name:family_tracker.action_server_groceries_bulk_mark_purchased
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_form
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+#, python-format
+msgid "Mark Purchased"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#, python-format
+msgid "Mark all %s packs of %s (%s %s) as %s?"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#, python-format
+msgid "Mark all Consumed"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#, python-format
+msgid "Mark all Purchased"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__min_quantity
+msgid "Minimum Required Quantity"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "More"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "Move to another section"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "Move «"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+msgid "My Entries"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_off_update.py:0
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_category__name
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__name
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__name
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+#, python-format
+msgid "Name"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__old_name
+msgid "Name now"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__new_name
+msgid "Name on OFF"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Negative Points"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#, python-format
+msgid "No product with barcode %s in your catalog yet."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_product.py:0
+#, python-format
+msgid ""
+"No product with barcode %s was found on Open Food Facts, Open Products Facts"
+" or Open Beauty Facts. Add it on openfoodfacts.org (food), "
+"openproductsfacts.org (household) or openbeautyfacts.org (beauty/personal "
+"care), then try again."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_product.py:0
+#, python-format
+msgid "Not found yet"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_stock_consumed
+msgid "Nothing consumed or discarded yet"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_stock_in_stock
+msgid "Nothing in stock yet"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_stock_to_buy
+msgid "Nothing on the shopping list"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_off_update
+msgid "Nothing to review"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_stock_entry__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_stock_entry__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_list.xml:0
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__nutriscore_grade
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__nutriscore_grade
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+#, python-format
+msgid "Nutri-Score"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Nutri-Score A"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Nutri-Score B"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__nutriscore_breakdown
+msgid "Nutri-Score Breakdown"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Nutri-Score C"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Nutri-Score D"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Nutri-Score E"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__nutriscore_negative_points
+msgid "Nutri-Score Negative Points"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__nutriscore_negative_points_max
+msgid "Nutri-Score Negative Points (Max)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__nutriscore_positive_points
+msgid "Nutri-Score Positive Points"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__nutriscore_positive_points_max
+msgid "Nutri-Score Positive Points (Max)"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Nutrition"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Nutrition Facts (per 100g/100ml)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__off_update_ids
+msgid "OFF changes"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Off: a consumed pack of this product is not re-added automatically."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#, python-format
+msgid "On Shopping List"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid ""
+"On: consuming a pack of this product immediately adds a fresh one to the "
+"shopping list."
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+msgid "Open Food Facts"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_category__off_tag
+msgid "Open Food Facts Tag"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model,name:family_tracker.model_groceries_product_off_update
+msgid "Open Food Facts change waiting for a decision"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_product.py:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+#, python-format
+msgid "Open Food Facts changed this product"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.act_window,name:family_tracker.action_groceries_off_update
+#: model:ir.ui.menu,name:family_tracker.menu_groceries_off_updates
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_search
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_tree
+msgid "Open Food Facts changes"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+msgid "Open Food Facts disagrees with your catalog about:"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_product.py:0
+#, python-format
+msgid ""
+"Open Food Facts, Open Products Facts and Open Beauty Facts could not be "
+"reached. Please try again in a minute."
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+msgid "Open product card"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Packs in this scan"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__off_image_url
+msgid "Pending OFF Photo URL"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__image
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__product_image
+msgid "Photo"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Positive Points"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__product_id
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__product_id
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Product"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__name
+msgid "Product Name"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+#, python-format
+msgid "Product photo"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.act_window,name:family_tracker.action_groceries_product
+#: model:ir.ui.menu,name:family_tracker.menu_groceries_products
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_list
+msgid "Products"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_product
+msgid ""
+"Products are the catalog of items you buy (e.g. \"Milk 1L\"), identified by barcode.\n"
+"                Actual purchased packs are tracked separately as Stock Entries."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_off_update.py:0
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+#, python-format
+msgid "Protein"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__old_protein
+msgid "Protein now"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__new_protein
+msgid "Protein on OFF"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__proteins_100g
+msgid "Proteins (g/100g)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__purchase_date
+msgid "Purchase Date"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__quantity
+msgid "Quantity"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__auto_restock
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__auto_restock
+msgid "Re-Stock"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+msgid "Re-Stock is off: click to turn on"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_kanban
+msgid "Re-Stock is on: a consumed pack goes straight back to To Buy"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid ""
+"Re-read this product from Open Food Facts (e.g. after you added it there). "
+"Manual names and photos are kept."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Recent Scans"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_product.py:0
+#: model:ir.actions.server,name:family_tracker.action_server_groceries_product_bulk_refresh_off
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+#, python-format
+msgid "Refresh from Open Food Facts"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.server,name:family_tracker.action_server_groceries_bulk_refresh_off
+msgid "Refresh products from Open Food Facts"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "Remove from the list"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid ""
+"Removes this product and every stock entry / recipe ingredient that uses it."
+" Meal diary entries already logged keep their calories, they just lose the "
+"product link."
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+msgid "Replace the data of this product with what Open Food Facts says?"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "Review"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__salt_100g
+msgid "Salt (g/100g)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__saturated_fat_100g
+msgid "Saturated Fat (g/100g)"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#: model:ir.actions.client,name:family_tracker.action_groceries_barcode_scanner
+#: model:ir.ui.menu,name:family_tracker.menu_groceries_scan
+#, python-format
+msgid "Scan Barcode"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "Scan a barcode"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_stock_in_stock
+msgid "Scan a barcode at checkout (\"Mark Purchased\") to move it here."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Scan a barcode to open that product's card. Stock isn't changed."
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_stock_to_buy
+msgid "Scan a barcode with \"Add to shopping list\" to put something here."
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_stock_consumed
+msgid ""
+"Scan a pack's barcode once it's finished or thrown away to log it here."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/barcode_scan_dialog.js:0
+#, python-format
+msgid "Scan barcode"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Scan mode"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
+msgid "Search Products"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+msgid "Search Stock Entries"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_section__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#: model:ir.actions.client,name:family_tracker.action_shopping_list
+#: model:ir.ui.menu,name:family_tracker.menu_shopping_root
+#, python-format
+msgid "Shopping List"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.act_window,name:family_tracker.action_groceries_stock_entry
+#: model:ir.actions.client,name:family_tracker.action_groceries_stock_landing
+#: model:ir.ui.menu,name:family_tracker.menu_groceries_shopping
+msgid "Shopping List & Stock"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model,name:family_tracker.model_groceries_shopping_list
+msgid "Shopping list (screen API)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model,name:family_tracker.model_groceries_shopping_item
+msgid "Shopping list item (plain words)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__signature
+msgid "Signature"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__sodium_100g
+msgid "Sodium (g/100g)"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_sort.xml:0
+#: code:addons/family_tracker/static/src/xml/groceries_stock_sort.xml:0
+#, python-format
+msgid "Sort"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/barcode_scan_dialog.xml:0
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Start Camera"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__state
+msgid "State"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__state
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+msgid "Status"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__stock_entry_ids
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_list
+msgid "Stock Entries"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_form
+msgid "Stock Entry"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__stock_entry_count
+msgid "Stock Entry Count"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_product__is_low_stock
+msgid "Stock quantity has dropped below the minimum required quantity."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Stop Camera"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model,name:family_tracker.model_groceries_shopping_section
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__shopping_section_id
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_shopping_item__section_id
+msgid "Store section"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.actions.act_window,name:family_tracker.action_shopping_section
+#: model:ir.ui.menu,name:family_tracker.menu_groceries_shopping_sections
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_shopping_section_tree
+msgid "Store sections"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__off_image_source_url
+msgid "Stored OFF Photo URL"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "Submit"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product__sugars_100g
+msgid "Sugars (g/100g)"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_product__stock_quantity
+msgid "Sum of quantity across all stock entries currently \"In Stock\"."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid ""
+"The list is empty. Type what to buy, or scan a barcode for a specific "
+"product."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.constraint,message:family_tracker.constraint_groceries_product_category_off_tag_uniq
+msgid "This Open Food Facts category already exists."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#: code:addons/family_tracker/static/src/js/groceries_stock_landing.js:0
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#: model:ir.actions.act_window,name:family_tracker.action_groceries_stock_to_buy
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_stock_entry__state__to_buy
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_stock_entry_search
+#, python-format
+msgid "To Buy"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product_off_update__state__pending
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_search
+msgid "To review"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#, python-format
+msgid "Total"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_barcode_scanner.js:0
+#, python-format
+msgid "Total In Stock"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_stock_entry
+msgid ""
+"Track items from \"to buy\" through \"in stock\" to \"consumed / discarded\"\n"
+"                by scanning the same product's barcode at each stage."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_shopping_list.py:0
+#, python-format
+msgid "Type what to buy."
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid ""
+"Uncheck for household items (cleaning supplies, toilet paper, ...) - keeps "
+"them out of the Meals food picker."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_product__is_food
+#: model:ir.model.fields,help:family_tracker.field_groceries_stock_entry__is_food
+msgid ""
+"Unchecked for household/non-food products (cleaning supplies, toilet paper, "
+"...). Set automatically when a scan is only found on Open Products Facts, "
+"not Open Food Facts; flip it by hand for anything scanned or typed in by "
+"name. Keeps these out of the Meals food picker and hides the (meaningless) "
+"Nutrition tab below."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_product__default_uom_id
+msgid ""
+"Unit new stock entries for this product will default to (e.g. Liter for "
+"milk)."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__uom_id
+msgid "Unit of Measure"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#, python-format
+msgid "Unknown product"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_form
+msgid "Update from Open Food Facts"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product_off_update__state__applied
+msgid "Updated"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-python
+#: code:addons/family_tracker/models/groceries_product.py:0
+#, python-format
+msgid "Updated from Open Food Facts"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__values_json
+msgid "Values Json"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_shopping_section__hint
+msgid ""
+"What belongs here, in a few words - helps the assistant sort new items."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__changed
+msgid "What changed"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_shopping_section_tree
+msgid "What goes here (helps the assistant)"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_landing.js:0
+#, python-format
+msgid "What still needs buying"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_landing.js:0
+#, python-format
+msgid "What you actually have"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_landing.js:0
+#, python-format
+msgid "What you used up or threw out"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.actions.act_window,help:family_tracker.action_groceries_off_update
+msgid ""
+"When Open Food Facts changes the name or the calories, protein, fat or carbs of a\n"
+"               product you have, it shows up here and nothing is replaced until you decide."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_product__auto_restock
+#: model:ir.model.fields,help:family_tracker.field_groceries_stock_entry__auto_restock
+msgid ""
+"When a pack of this product is marked Consumed, immediately add a fresh one "
+"to the shopping list (To Buy) - for things you always keep around."
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,help:family_tracker.field_groceries_product__min_quantity
+msgid ""
+"When total in-stock quantity drops below this, it qualifies for auto "
+"reorder."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_landing.xml:0
+#, python-format
+msgid "changed on Open Food Facts - review"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#, python-format
+msgid "consumed"
+msgstr ""
+
+#. module: family_tracker
+#: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_form
+msgid "e.g. Milk 1L Łaciate"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__old_kcal
+msgid "kcal now"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__new_kcal
+msgid "kcal on OFF"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "left"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "milk, garlic, buckwheat…"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "new product"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
+#, python-format
+msgid "not available"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_list.xml:0
+#, python-format
+msgid "packs)"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_landing.xml:0
+#, python-format
+msgid "product"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
+#, python-format
+msgid "purchased"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/groceries_stock_landing.xml:0
+#, python-format
+msgid "s"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "scanned product"
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
+#, python-format
+msgid "» to"
+msgstr ""

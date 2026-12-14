@@ -4,50 +4,50 @@
         <div class="o_family_ai_card">
             <div class="o_family_ai_card_head">
                 <i class="fa fa-bell" role="img"/>
-                <span class="o_family_ai_card_title">Уведомления</span>
+                <span class="o_family_ai_card_title">Notifications</span>
                 <button type="button" class="btn btn-link o_family_ai_link" t-on-click="openMessages">
-                    Сообщения
+                    Messages
                 </button>
             </div>
 
             <t t-if="state.status === 'not_installed'">
                 <p class="o_family_ai_hint">
-                    Чтобы получать уведомления, открой Family с иконки на главном экране
-                    (Safari → Поделиться → На экран «Домой»). Нужен iOS 16.4 или новее.
+                    To get notifications, open Family from its icon on the home screen
+                    (Safari → Share → Add to Home Screen). iOS 16.4 or newer is needed.
                 </p>
             </t>
             <t t-elif="state.status === 'unsupported'">
-                <p class="o_family_ai_hint">Этот браузер не поддерживает push-уведомления.</p>
+                <p class="o_family_ai_hint">This browser does not support push notifications.</p>
             </t>
             <t t-elif="state.status === 'denied'">
                 <p class="o_family_ai_hint">
-                    Уведомления запрещены. Включи их в Настройки → Уведомления → Family
-                    и открой приложение заново.
+                    Notifications are blocked. Allow them in Settings → Notifications → Family
+                    and open the app again.
                 </p>
             </t>
             <t t-elif="state.status === 'off'">
-                <p class="o_family_ai_hint">Советы по белку и итоги по финансам будут приходить на этот телефон.</p>
+                <p class="o_family_ai_hint">Protein tips and money reports will come to this phone.</p>
                 <button type="button" class="btn btn-primary o_family_ai_btn" t-att-disabled="state.busy"
                         t-on-click="enable">
-                    <i class="fa fa-bell-o me-1"/> Включить уведомления
+                    <i class="fa fa-bell-o me-1"/> Turn on notifications
                 </button>
             </t>
             <t t-else="">
                 <p class="o_family_ai_hint">
-                    <i class="fa fa-check-circle text-success me-1"/> Уведомления включены на этом телефоне.
+                    <i class="fa fa-check-circle text-success me-1"/> Notifications are on for this phone.
                 </p>
                 <p class="o_family_ai_hint text-warning" t-if="!state.aiConfigured">
-                    На сервере не задан ключ ANTHROPIC_API_KEY: помощник пока молчит.
+                    No ANTHROPIC_API_KEY on the server: the assistant stays quiet for now.
                 </p>
                 <div class="o_family_ai_actions">
                     <button type="button" class="btn btn-secondary o_family_ai_btn" t-att-disabled="state.busy"
                             t-on-click="sendTest">
                         <i t-attf-class="fa {{ state.busy ? 'fa-spinner fa-spin' : 'fa-paper-plane-o' }} me-1"/>
-                        Тестовое уведомление
+                        Test notification
                     </button>
                     <button type="button" class="btn btn-link o_family_ai_link" t-att-disabled="state.busy"
                             t-on-click="disable">
-                        Выключить
+                        Turn off
                     </button>
                 </div>
                 <p class="o_family_ai_last" t-if="state.lastText" t-esc="state.lastText"/>

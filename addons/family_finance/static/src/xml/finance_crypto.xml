@@ -130,7 +130,7 @@
     </t>
 
     <t t-name="family_finance.CryptoLotDialog">
-        <Dialog title="props.lot ? 'Edit purchase' : 'Add purchase'" size="'md'" footer="false" contentClass="'o_crypto_dialog'">
+        <Dialog title="dialogTitle" size="'md'" footer="false" contentClass="'o_crypto_dialog'">
             <div class="o_crypto_form">
                 <div t-if="state.error" class="alert alert-danger py-2" t-esc="state.error"/>
 
@@ -267,7 +267,7 @@
     </t>
 
     <t t-name="family_finance.CryptoSaleDialog">
-        <Dialog title="(props.sale ? 'Edit sale' : 'Sell') + ' ' + props.coin.symbol" size="'md'" footer="false" contentClass="'o_crypto_dialog'">
+        <Dialog title="dialogTitle" size="'md'" footer="false" contentClass="'o_crypto_dialog'">
             <div class="o_crypto_form">
                 <div class="o_crypto_sell_lot">
                     <img t-att-src="'/family_finance/static/src/img/coins/' + props.coin.symbol.toLowerCase() + '.svg'" alt=""/>

@@ -4,17 +4,18 @@ import { Component, onMounted, onPatched, onWillStart, onWillUnmount, useRef, us
 import { registry } from "@web/core/registry";
 import { useBus, useService } from "@web/core/utils/hooks";
 import { FamilyPushCard } from "./push_card";
+import { _t } from "@web/core/l10n/translation";
 
 const MODEL = "family.ai.chat";
-// Anything (e.g. the Home card's "Спросить помощника") can open the chat with
+// Anything can open the chat with
 // env.bus.trigger(OPEN_CHAT_EVENT).
 export const OPEN_CHAT_EVENT = "FAMILY_AI:OPEN_CHAT";
 
 const EXAMPLES = [
-    "Что у нас есть сладкого?",
-    "Сколько белка мне осталось сегодня?",
-    "Сколько мы потратили на рестораны в этом месяце?",
-    "Что есть на ужин с высоким белком?",
+    _t("What sweets do we have?"),
+    _t("How much protein is left for me today?"),
+    _t("How much did we spend on restaurants this month?"),
+    _t("What high-protein dinner can I make?"),
 ];
 
 // The chat itself: a sheet over the lower part of the screen.
@@ -113,12 +114,12 @@ export class FamilyChatPanel extends Component {
             const result = await this.orm.call(MODEL, "send", [question]);
             this.state.messages = result.messages;
             if (result.changed) {
-                this.notification.add("Shopping List обновлён", { type: "success" });
+                this.notification.add(_t("Shopping List updated"), { type: "success" });
             }
         } catch (error) {
             this.state.messages = [
                 ...this.state.messages,
-                { role: "assistant", text: "Не получилось отправить. Попробуй ещё раз." },
+                { role: "assistant", text: _t("Could not send it. Try again.") },
             ];
             throw error;
         } finally {
