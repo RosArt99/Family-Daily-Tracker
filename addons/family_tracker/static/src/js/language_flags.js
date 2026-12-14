@@ -1,6 +1,6 @@
 /** @odoo-module **/
 
-import { Component } from "@odoo/owl";
+import { Component, onWillStart } from "@odoo/owl";
 import { browser } from "@web/core/browser/browser";
 import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
@@ -22,6 +22,12 @@ export class FamilyLanguageFlags extends Component {
         this.orm = useService("orm");
         this.user = useService("user");
         this.languages = LANGUAGES;
+        // Only offer a language the server has installed (it is turned on by the family_tracker
+        // upgrade): picking one that is not would be refused.
+        onWillStart(async () => {
+            const installed = new Set((await this.orm.call("res.lang", "get_installed", [])).map(([code]) => code));
+            this.languages = LANGUAGES.filter((language) => installed.has(language.code));
+        });
     }
 
     get current() {

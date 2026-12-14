@@ -1,6 +1,7 @@
 /** @odoo-module **/
 
 import { registry } from "@web/core/registry";
+import { _t } from "@web/core/l10n/translation";
 
 // Registers Gym & Fit with the shared family shell (theme colours, Home tile, phone tab bar).
 registry.category("family_apps").add(
@@ -12,7 +13,7 @@ registry.category("family_apps").add(
         color: "#c41e3f",
         pattern: "/family_gym/static/src/img/navbar_pattern_gym.png?v=2",
         modelPrefix: "gym.",
-        description: "Exercises, weight & meals",
+        description: _t("Exercises, weight & meals"),
         tabs: [
             { xmlid: "family_gym.menu_gym_meals", icon: "fa-cutlery" },
             { xmlid: "family_gym.menu_gym_weight", icon: "fa-balance-scale", svg: "/family_gym/static/src/img/icons/scale.svg" },
@@ -31,7 +32,7 @@ registry.category("family_apps").add(
         icon: "fa-book",
         color: "#D2691E",
         pattern: "/family_gym/static/src/img/navbar_pattern_gym.png?v=2",
-        description: "Your dishes - tap to add to the diary",
+        description: _t("Your dishes - tap to add to the diary"),
         tabs: [],
     },
     { sequence: 25 }

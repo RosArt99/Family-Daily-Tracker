@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0-20260908\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 18:59+0000\n"
-"PO-Revision-Date: 2026-12-14 18:59+0000\n"
+"POT-Creation-Date: 2026-12-14 20:32+0000\n"
+"PO-Revision-Date: 2026-12-14 20:32+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -334,6 +334,11 @@ msgid "D"
 msgstr ""
 
 #. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_dairy
+msgid "Dairy"
+msgstr ""
+
+#. module: family_tracker
 #. odoo-python
 #: code:addons/family_tracker/models/groceries_product.py:0
 #, python-format
@@ -376,6 +381,11 @@ msgstr ""
 #. module: family_tracker
 #: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product__nutriscore_grade__e
 msgid "E"
+msgstr ""
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_eggs
+msgid "Eggs"
 msgstr ""
 
 #. module: family_tracker
@@ -503,6 +513,11 @@ msgid "Flashlight (if this device has one)"
 msgstr ""
 
 #. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_flour
+msgid "Flour & baking"
+msgstr ""
+
+#. module: family_tracker
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_follower_ids
 msgid "Followers"
 msgstr ""
@@ -527,6 +542,16 @@ msgstr ""
 #. module: family_tracker
 #: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_tree
 msgid "Found"
+msgstr ""
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_frozen
+msgid "Frozen"
+msgstr ""
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_produce
+msgid "Fruit & veg"
 msgstr ""
 
 #. module: family_tracker
@@ -608,6 +633,11 @@ msgstr ""
 #: model:ir.actions.client,name:family_tracker.action_family_home
 #: model:ir.ui.menu,name:family_tracker.menu_home_root
 msgid "Home"
+msgstr ""
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_household
+msgid "Household"
 msgstr ""
 
 #. module: family_tracker
@@ -769,6 +799,11 @@ msgstr ""
 #: code:addons/family_tracker/static/src/js/groceries_stock_list.js:0
 #, python-format
 msgid "Mark all Purchased"
+msgstr ""
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_meat
+msgid "Meat & fish"
 msgstr ""
 
 #. module: family_tracker
@@ -1050,10 +1085,20 @@ msgid "Open product card"
 msgstr ""
 
 #. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_other
+msgid "Other"
+msgstr ""
+
+#. module: family_tracker
 #. odoo-javascript
 #: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
 #, python-format
 msgid "Packs in this scan"
+msgstr ""
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_grains
+msgid "Pasta & grains"
 msgstr ""
 
 #. module: family_tracker
@@ -1313,6 +1358,13 @@ msgid "Shopping list item (plain words)"
 msgstr ""
 
 #. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/family_apps_registry.js:0
+#, python-format
+msgid "Shopping list, stock & barcodes"
+msgstr ""
+
+#. module: family_tracker
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__signature
 msgid "Signature"
 msgstr ""
@@ -1415,6 +1467,11 @@ msgid "Sum of quantity across all stock entries currently \"In Stock\"."
 msgstr ""
 
 #. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_sweets
+msgid "Sweets & snacks"
+msgstr ""
+
+#. module: family_tracker
 #. odoo-javascript
 #: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
 #, python-format
@@ -1426,6 +1483,13 @@ msgstr ""
 #. module: family_tracker
 #: model:ir.model.constraint,message:family_tracker.constraint_groceries_product_category_off_tag_uniq
 msgid "This Open Food Facts category already exists."
+msgstr ""
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/family_apps_registry.js:0
+#, python-format
+msgid "Tick things off in the store"
 msgstr ""
 
 #. module: family_tracker
@@ -1531,6 +1595,11 @@ msgstr ""
 #. module: family_tracker
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__values_json
 msgid "Values Json"
+msgstr ""
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_water
+msgid "Water & drinks"
 msgstr ""
 
 #. module: family_tracker

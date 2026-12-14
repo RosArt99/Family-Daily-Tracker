@@ -9,7 +9,7 @@ class GroceriesShoppingSection(models.Model):
     _description = 'Store section'
     _order = 'sequence, id'
 
-    name = fields.Char(required=True, translate=False)
+    name = fields.Char(required=True, translate=True)
     sequence = fields.Integer(default=50)
     hint = fields.Char(help='What belongs here, in a few words - helps the assistant sort new items.')
     active = fields.Boolean(default=True)

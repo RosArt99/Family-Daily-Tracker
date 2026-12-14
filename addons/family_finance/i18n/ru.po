@@ -347,6 +347,13 @@ msgid "B buy"
 msgstr "Б покупка"
 
 #. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_app.js:0
+#, python-format
+msgid "BTC, ETH, XRP - value and profit"
+msgstr "BTC, ETH, XRP - стоимость и прибыль"
+
+#. module: family_finance
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__date_to
 msgid "Back on"
 msgstr "Вернуться к"
@@ -480,7 +487,7 @@ msgstr "Отменено"
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_car
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__car
@@ -560,7 +567,7 @@ msgstr "Закрыть"
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_clothes
@@ -1037,6 +1044,13 @@ msgstr "Расходы"
 
 #. module: family_finance
 #. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_app.js:0
+#, python-format
+msgid "Expenses, income & crypto"
+msgstr "Расходы, доходы и крипта"
+
+#. module: family_finance
+#. odoo-javascript
 #: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
 #: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
 #: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__fee
@@ -1239,7 +1253,7 @@ msgstr "Дай плану название."
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_bill
 #, python-format
@@ -1319,7 +1333,7 @@ msgstr ""
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_housing
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__housing_id
@@ -2056,7 +2070,7 @@ msgstr "Тип заказа"
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
@@ -2172,7 +2186,7 @@ msgstr "Человек"
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_personal_care
@@ -2472,7 +2486,7 @@ msgstr "Ресторан"
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_restaurants
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__restaurants
@@ -2791,7 +2805,7 @@ msgstr "Подписка"
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_subscriptions
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__subscriptions

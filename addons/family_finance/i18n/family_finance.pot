@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0-20260908\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 18:59+0000\n"
-"PO-Revision-Date: 2026-12-14 18:59+0000\n"
+"POT-Creation-Date: 2026-12-14 20:32+0000\n"
+"PO-Revision-Date: 2026-12-14 20:32+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -341,6 +341,13 @@ msgid "B buy"
 msgstr ""
 
 #. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_app.js:0
+#, python-format
+msgid "BTC, ETH, XRP - value and profit"
+msgstr ""
+
+#. module: family_finance
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__date_to
 msgid "Back on"
 msgstr ""
@@ -474,7 +481,7 @@ msgstr ""
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_car
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__car
@@ -553,7 +560,7 @@ msgstr ""
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_clothes
@@ -1026,6 +1033,13 @@ msgstr ""
 
 #. module: family_finance
 #. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_app.js:0
+#, python-format
+msgid "Expenses, income & crypto"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
 #: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
 #: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
 #: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__fee
@@ -1228,7 +1242,7 @@ msgstr ""
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_bill
 #, python-format
@@ -1307,7 +1321,7 @@ msgstr ""
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_housing
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__housing_id
@@ -2039,7 +2053,7 @@ msgstr ""
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
@@ -2155,7 +2169,7 @@ msgstr ""
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_personal_care
@@ -2453,7 +2467,7 @@ msgstr ""
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_restaurants
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__restaurants
@@ -2768,7 +2782,7 @@ msgstr ""
 #. module: family_finance
 #. odoo-javascript
 #. odoo-python
-#: code:addons/family_finance/models/finance_expense.py:0
+#: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_subscriptions
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__subscriptions

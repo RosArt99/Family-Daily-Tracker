@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0-20260908\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 18:59+0000\n"
-"PO-Revision-Date: 2026-12-14 18:59+0000\n"
+"POT-Creation-Date: 2026-12-14 20:32+0000\n"
+"PO-Revision-Date: 2026-12-14 20:32+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -893,6 +893,13 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:family_gym.view_gym_strength_log_list
 #: model_terms:ir.ui.view,arch_db:family_gym.view_gym_workout_form
 msgid "Exercises"
+msgstr ""
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/gym_app.js:0
+#, python-format
+msgid "Exercises, weight & meals"
 msgstr ""
 
 #. module: family_gym
@@ -2796,6 +2803,13 @@ msgstr ""
 #: code:addons/family_gym/static/src/xml/weight_screen.xml:0
 #, python-format
 msgid "You burn about"
+msgstr ""
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/gym_app.js:0
+#, python-format
+msgid "Your dishes - tap to add to the diary"
 msgstr ""
 
 #. module: family_gym

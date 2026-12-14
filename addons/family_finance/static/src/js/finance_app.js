@@ -1,6 +1,7 @@
 /** @odoo-module **/
 
 import { registry } from "@web/core/registry";
+import { _t } from "@web/core/l10n/translation";
 
 // Registers Finance with the shared family shell (theme colours, Home tile, phone tab bar).
 registry.category("family_apps").add(
@@ -13,7 +14,7 @@ registry.category("family_apps").add(
         color: "#4194c8",
         pattern: "/family_finance/static/src/img/navbar_pattern_finance.png",
         modelPrefix: "finance.",
-        description: "Expenses, income & crypto",
+        description: _t("Expenses, income & crypto"),
         tabs: [
             { xmlid: "family_finance.menu_finance_overview", icon: "fa-pie-chart" },
             { xmlid: "family_finance.menu_finance_expenses", icon: "fa-shopping-basket" },
@@ -33,7 +34,7 @@ registry.category("family_apps").add(
         icon: "fa-btc",
         color: "#F0B90B",
         pattern: "/family_finance/static/src/img/navbar_pattern_finance.png",
-        description: "BTC, ETH, XRP - value and profit",
+        description: _t("BTC, ETH, XRP - value and profit"),
         tabs: [],
     },
     { sequence: 45 }

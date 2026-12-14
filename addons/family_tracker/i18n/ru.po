@@ -346,6 +346,11 @@ msgid "D"
 msgstr "D"
 
 #. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_dairy
+msgid "Dairy"
+msgstr "Молочное"
+
+#. module: family_tracker
 #. odoo-python
 #: code:addons/family_tracker/models/groceries_product.py:0
 #, python-format
@@ -394,6 +399,11 @@ msgstr "Дата завершения"
 #: model:ir.model.fields.selection,name:family_tracker.selection__groceries_product__nutriscore_grade__e
 msgid "E"
 msgstr "E"
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_eggs
+msgid "Eggs"
+msgstr "Яйца"
 
 #. module: family_tracker
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_product__energy_kj_100g
@@ -520,6 +530,11 @@ msgid "Flashlight (if this device has one)"
 msgstr "Фонарик (если есть на этом устройстве)"
 
 #. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_flour
+msgid "Flour & baking"
+msgstr "Мука и выпечка"
+
+#. module: family_tracker
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_follower_ids
 msgid "Followers"
 msgstr "Подписчики"
@@ -545,6 +560,16 @@ msgstr "Позиция еды"
 #: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_off_update_tree
 msgid "Found"
 msgstr "Найдено"
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_frozen
+msgid "Frozen"
+msgstr "Заморозка"
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_produce
+msgid "Fruit & veg"
+msgstr "Овощи и фрукты"
 
 #. module: family_tracker
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_product__fruits_vegetables_100g
@@ -626,6 +651,11 @@ msgstr "Наведи штрихкод в рамку."
 #: model:ir.ui.menu,name:family_tracker.menu_home_root
 msgid "Home"
 msgstr "Главная"
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_household
+msgid "Household"
+msgstr "Бытовое"
 
 #. module: family_tracker
 #: model_terms:ir.ui.view,arch_db:family_tracker.view_groceries_product_search
@@ -787,6 +817,11 @@ msgstr "Отметить все как израсходованное"
 #, python-format
 msgid "Mark all Purchased"
 msgstr "Отметить все как купленное"
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_meat
+msgid "Meat & fish"
+msgstr "Мясо и рыба"
 
 #. module: family_tracker
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__message_has_error
@@ -1077,11 +1112,21 @@ msgid "Open product card"
 msgstr "Открыть карточку продукта"
 
 #. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_other
+msgid "Other"
+msgstr "Другое"
+
+#. module: family_tracker
 #. odoo-javascript
 #: code:addons/family_tracker/static/src/xml/groceries_barcode_scanner.xml:0
 #, python-format
 msgid "Packs in this scan"
 msgstr "Упаковок в этом сканировании"
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_grains
+msgid "Pasta & grains"
+msgstr "Макароны и крупы"
 
 #. module: family_tracker
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_product__off_image_url
@@ -1355,6 +1400,13 @@ msgid "Shopping list item (plain words)"
 msgstr "Пункт списка покупок (простыми словами)"
 
 #. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/family_apps_registry.js:0
+#, python-format
+msgid "Shopping list, stock & barcodes"
+msgstr "Список покупок, запасы и штрихкоды"
+
+#. module: family_tracker
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__signature
 msgid "Signature"
 msgstr "Подпись"
@@ -1457,6 +1509,11 @@ msgid "Sum of quantity across all stock entries currently \"In Stock\"."
 msgstr "Сумма количества по всем записям запасов со статусом «В наличии»."
 
 #. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_sweets
+msgid "Sweets & snacks"
+msgstr "Сладости и снеки"
+
+#. module: family_tracker
 #. odoo-javascript
 #: code:addons/family_tracker/static/src/xml/shopping_list.xml:0
 #, python-format
@@ -1471,6 +1528,13 @@ msgstr ""
 #: model:ir.model.constraint,message:family_tracker.constraint_groceries_product_category_off_tag_uniq
 msgid "This Open Food Facts category already exists."
 msgstr "Такая категория Open Food Facts уже есть."
+
+#. module: family_tracker
+#. odoo-javascript
+#: code:addons/family_tracker/static/src/js/family_apps_registry.js:0
+#, python-format
+msgid "Tick things off in the store"
+msgstr "Отмечай покупки в магазине"
 
 #. module: family_tracker
 #. odoo-javascript
@@ -1587,6 +1651,11 @@ msgstr "Обновлено из Open Food Facts"
 #: model:ir.model.fields,field_description:family_tracker.field_groceries_product_off_update__values_json
 msgid "Values Json"
 msgstr "Значения JSON"
+
+#. module: family_tracker
+#: model:groceries.shopping_section,name:family_tracker.section_water
+msgid "Water & drinks"
+msgstr "Вода и напитки"
 
 #. module: family_tracker
 #: model:ir.model.fields,help:family_tracker.field_groceries_shopping_section__hint

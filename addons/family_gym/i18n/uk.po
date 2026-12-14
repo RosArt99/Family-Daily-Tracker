@@ -898,6 +898,13 @@ msgstr "Вправи"
 
 #. module: family_gym
 #. odoo-javascript
+#: code:addons/family_gym/static/src/js/gym_app.js:0
+#, python-format
+msgid "Exercises, weight & meals"
+msgstr "Вправи, вага та харчування"
+
+#. module: family_gym
+#. odoo-javascript
 #: code:addons/family_gym/static/src/xml/meals_diary.xml:0
 #, python-format
 msgid "F:"
@@ -2824,6 +2831,13 @@ msgstr "Ви додаєте до"
 #, python-format
 msgid "You burn about"
 msgstr "Ти спалюєш близько"
+
+#. module: family_gym
+#. odoo-javascript
+#: code:addons/family_gym/static/src/js/gym_app.js:0
+#, python-format
+msgid "Your dishes - tap to add to the diary"
+msgstr "Твої страви - натисни, щоб додати в щоденник"
 
 #. module: family_gym
 #. odoo-javascript

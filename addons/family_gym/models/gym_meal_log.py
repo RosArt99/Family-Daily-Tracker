@@ -196,11 +196,12 @@ class GymMealLog(models.Model):
             }
 
         sections = []
-        for key, label in MEAL_TYPES:
+        labels = dict(self._fields['meal_type']._description_selection(self.env))
+        for key, _label in MEAL_TYPES:
             items = entries.filtered(lambda e, key=key: e.meal_type == key)
             sections.append({
                 'key': key,
-                'label': label,
+                'label': labels[key],
                 'calories': round(sum(items.mapped('calories'))),
                 'entries': [{
                     'id': e.id,

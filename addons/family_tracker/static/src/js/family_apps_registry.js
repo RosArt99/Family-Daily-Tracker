@@ -1,6 +1,7 @@
 /** @odoo-module **/
 
 import { registry } from "@web/core/registry";
+import { _t } from "@web/core/l10n/translation";
 
 const apps = registry.category("family_apps");
 
@@ -28,7 +29,7 @@ apps.add(
         icon: "fa-check-square-o",
         color: "#2E8B47",
         pattern: "/family_tracker/static/src/img/navbar_pattern.png",
-        description: "Tick things off in the store",
+        description: _t("Tick things off in the store"),
         tabs: [],
     },
     { sequence: 15 }
@@ -43,7 +44,7 @@ apps.add(
         color: "#347136",
         pattern: "/family_tracker/static/src/img/navbar_pattern.png",
         modelPrefix: "groceries.",
-        description: "Shopping list, stock & barcodes",
+        description: _t("Shopping list, stock & barcodes"),
         tabs: [
             { xmlid: "family_tracker.menu_groceries_scan", icon: "fa-barcode" },
             { xmlid: "family_tracker.menu_groceries_shopping", icon: "fa-shopping-basket" },

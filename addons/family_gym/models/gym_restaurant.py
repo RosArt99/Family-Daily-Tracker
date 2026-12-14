@@ -41,7 +41,7 @@ class GymRestaurant(models.Model):
         restaurant = self.browse(restaurant_id).exists()
         if not restaurant:
             raise UserError(_('This restaurant no longer exists.'))
-        labels = dict(MENU_CATEGORIES)
+        labels = dict(self.env['gym.restaurant.item']._fields['category']._description_selection(self.env))
         return {
             'id': restaurant.id,
             'name': restaurant.name,
