@@ -220,7 +220,7 @@
                 <button t-foreach="periods" t-as="p" t-key="p.key" type="button"
                         t-att-class="{ o_active: state.period === p.key }"
                         t-on-click="() => this.setPeriod(p)" t-esc="p.label"/>
-                <span class="o_crypto_chart_hint">drag · pinch · tap</span>
+                <span class="o_crypto_chart_hint">drag · pinch to zoom · tap</span>
             </div>
             <div class="o_crypto_plot" t-ref="root"
                  t-on-pointerdown="onPointerDown" t-on-pointermove="onPointerMove"

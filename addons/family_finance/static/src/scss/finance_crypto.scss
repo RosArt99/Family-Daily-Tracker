@@ -187,7 +187,7 @@ $crypto-down: #f6465d;
         position: relative;
         height: 230px;
         cursor: grab;
-        touch-action: pan-y;          // vertical swipes still scroll the page
+        touch-action: none;           // the chart handles every touch: pinch never scrolls the page
         user-select: none;
         -webkit-user-select: none;
 

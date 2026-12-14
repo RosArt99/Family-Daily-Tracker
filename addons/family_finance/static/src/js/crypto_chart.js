@@ -11,6 +11,9 @@ const PERIODS = [
     { key: "6m", label: "6M", days: 183 },
     { key: "all", label: "All", days: 0 },
 ];
+const RIGHT_SPACE = 0.12;    // empty space right of the latest day when a period is chosen
+const RIGHT_SLACK = 0.5;     // dragging can leave up to half the screen empty on the right
+const LEFT_SLACK = 0.1;      // ...and a little on the left
 const UP = "#0ecb81";
 const DOWN = "#f6465d";
 
@@ -33,9 +36,9 @@ export class CryptoChart extends Component {
     setup() {
         this.rootRef = useRef("root");
         this.periods = PERIODS;
-        const n = this.props.chart.days.length;
-        this.state = useState({ width: 340, start: 0, end: Math.max(1, n - 1), hover: null, period: "all" });
+        this.state = useState({ width: 340, start: 0, end: 1, hover: null, period: "all" });
         this.pointers = new Map();
+        this.setPeriod(PERIODS[PERIODS.length - 1]);
         onMounted(() => {
             this.observer = new ResizeObserver(() => this.measure());
             this.observer.observe(this.rootRef.el);
@@ -55,11 +58,12 @@ export class CryptoChart extends Component {
         return Math.max(1, this.props.chart.days.length - 1);
     }
 
-    // ---- window (which days are on screen)
+    // ---- window (which days are on screen). Like Binance, the chart can be pulled away from
+    // the edges: empty space on the right (up to half the screen), a little on the left.
     setWindow(start, end) {
         const last = this.last;
-        let span = Math.min(Math.max(end - start, Math.min(MIN_SPAN, last)), last);
-        start = Math.min(Math.max(0, start), last - span);
+        const span = Math.min(Math.max(end - start, Math.min(MIN_SPAN, last)), last * 1.6);
+        start = Math.min(Math.max(start, -span * LEFT_SLACK), last - span * (1 - RIGHT_SLACK));
         this.state.start = start;
         this.state.end = start + span;
     }
@@ -68,7 +72,10 @@ export class CryptoChart extends Component {
         this.state.period = period.key;
         this.state.hover = null;
         const last = this.last;
-        this.setWindow(period.days ? last - period.days : 0, last);
+        const days = period.days ? Math.min(period.days, last) : last;
+        // the latest day sits a bit in from the right edge, with room to see where it is going
+        const span = days / (1 - RIGHT_SPACE);
+        this.setWindow(last + span * RIGHT_SPACE - span, last + span * RIGHT_SPACE);
     }
 
     indexAt(px) {
@@ -83,60 +90,93 @@ export class CryptoChart extends Component {
         this.state.period = "";
     }
 
-    // ---- gestures
-    localX(ev) {
-        return ev.clientX - this.rootRef.el.getBoundingClientRect().left;
+    // ---- gestures. The plot takes all touches itself (touch-action: none), so a pinch never
+    // turns into a page scroll; a one-finger swipe that is mostly vertical scrolls the page by hand.
+    local(ev) {
+        const box = this.rootRef.el.getBoundingClientRect();
+        return { x: ev.clientX - box.left, y: ev.clientY - box.top };
     }
 
-    onPointerDown(ev) {
-        ev.currentTarget.setPointerCapture(ev.pointerId);
-        this.pointers.set(ev.pointerId, { x: this.localX(ev), x0: this.localX(ev) });
+    scroller() {
+        return this.rootRef.el.closest(".o_fin_overview");
+    }
+
+    startGesture() {
+        const pts = [...this.pointers.values()];
+        const scroller = this.scroller();
         this.gesture = {
             start: this.state.start,
             end: this.state.end,
             moved: false,
+            axis: pts.length >= 2 ? "pinch" : null,
             distance: this.pinchDistance(),
+            mid: pts.length >= 2 ? (pts[0].x + pts[1].x) / 2 : 0,
+            scrollTop: scroller ? scroller.scrollTop : 0,
         };
+        for (const p of pts) {
+            p.x0 = p.x;
+            p.y0 = p.y;
+        }
+    }
+
+    onPointerDown(ev) {
+        ev.currentTarget.setPointerCapture(ev.pointerId);
+        this.pointers.set(ev.pointerId, this.local(ev));
+        this.startGesture();
     }
 
     pinchDistance() {
         const [a, b] = [...this.pointers.values()];
-        return a && b ? Math.abs(a.x - b.x) : 0;
+        return a && b ? Math.hypot(a.x - b.x, a.y - b.y) : 0;
     }
 
     onPointerMove(ev) {
-        const x = this.localX(ev);
+        const pos = this.local(ev);
         const pointer = this.pointers.get(ev.pointerId);
         if (!pointer) {
             if (ev.pointerType === "mouse") {
-                this.state.hover = Math.round(this.indexAt(x));
+                this.state.hover = Math.round(this.indexAt(pos.x));
             }
             return;
         }
-        pointer.x = x;
+        pointer.x = pos.x;
+        pointer.y = pos.y;
         const g = this.gesture;
         const span = g.end - g.start;
-        if (this.pointers.size >= 2) {
-            // pinch: the span shrinks/grows with the distance between the two fingers
+
+        if (g.axis === "pinch") {
+            // the span shrinks/grows with the distance between the fingers, around their middle
             const distance = this.pinchDistance();
-            if (g.distance > 10 && distance > 10) {
-                const [a, b] = [...this.pointers.values()];
-                const mid = (a.x + b.x) / 2;
-                const at = g.start + (mid / this.state.width) * span;
+            if (g.distance > 20 && distance > 20) {
+                const at = g.start + (g.mid / this.state.width) * span;
                 const factor = g.distance / distance;
                 this.setWindow(at - (at - g.start) * factor, at + (g.end - at) * factor);
                 this.state.period = "";
+                this.state.hover = null;
                 g.moved = true;
             }
             return;
         }
-        const dx = x - pointer.x0;
-        if (Math.abs(dx) > 4) {
+
+        const dx = pos.x - pointer.x0;
+        const dy = pos.y - pointer.y0;
+        if (!g.axis) {
+            if (Math.hypot(dx, dy) < 6) {
+                return;
+            }
+            g.axis = Math.abs(dx) >= Math.abs(dy) ? "x" : "y";
             g.moved = true;
             this.state.hover = null;
+        }
+        if (g.axis === "x") {
             const shift = (-dx / this.state.width) * span;
             this.setWindow(g.start + shift, g.end + shift);
             this.state.period = "";
+        } else {
+            const scroller = this.scroller();
+            if (scroller) {
+                scroller.scrollTop = g.scrollTop - dy;
+            }
         }
     }
 
@@ -146,13 +186,15 @@ export class CryptoChart extends Component {
         if (pointer && this.gesture && !this.gesture.moved && this.pointers.size === 0) {
             // a tap: show (or hide) that day's values
             const i = Math.round(this.indexAt(pointer.x));
-            this.state.hover = this.state.hover === i ? null : i;
+            if (i >= 0 && i <= this.last) {
+                this.state.hover = this.state.hover === i ? null : i;
+            }
         }
         if (this.pointers.size) {
             // one finger of a pinch lifted: carry on panning from here
-            const [p] = this.pointers.values();
-            p.x0 = p.x;
-            this.gesture = { start: this.state.start, end: this.state.end, moved: true, distance: 0 };
+            this.startGesture();
+            this.gesture.moved = true;
+            this.gesture.axis = "x";
         }
     }
 
@@ -164,7 +206,15 @@ export class CryptoChart extends Component {
 
     onWheel(ev) {
         ev.preventDefault();
-        this.zoom(ev.deltaY > 0 ? 1.15 : 1 / 1.15, this.localX(ev));
+        if (Math.abs(ev.deltaX) > Math.abs(ev.deltaY)) {
+            // trackpad sideways swipe: move along time
+            const { start, end, width } = this.state;
+            const shift = (ev.deltaX / width) * (end - start);
+            this.setWindow(start + shift, end + shift);
+            this.state.period = "";
+            return;
+        }
+        this.zoom(ev.deltaY > 0 ? 1.15 : 1 / 1.15, this.local(ev).x);
     }
 
     // ---- what to draw
