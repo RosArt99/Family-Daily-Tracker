@@ -260,7 +260,6 @@ export class FinanceCrypto extends Component {
             cancel: () => {},
         });
     }
-}
 
     // ---- sales: always of one purchase
     sellLot(coin, lot) {
