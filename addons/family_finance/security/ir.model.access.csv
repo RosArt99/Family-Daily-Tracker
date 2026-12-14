@@ -16,3 +16,5 @@ access_finance_crypto_price_read,finance.crypto.price read,model_finance_crypto_
 access_finance_crypto_price_admin,finance.crypto.price admin,model_finance_crypto_price,base.group_system,1,1,1,1
 access_finance_crypto_lot_read,finance.crypto.lot read,model_finance_crypto_lot,base.group_user,1,0,0,0
 access_finance_crypto_lot_admin,finance.crypto.lot admin,model_finance_crypto_lot,base.group_system,1,1,1,1
+access_finance_crypto_sale_read,finance.crypto.sale read,model_finance_crypto_sale,base.group_user,1,0,0,0
+access_finance_crypto_sale_admin,finance.crypto.sale admin,model_finance_crypto_sale,base.group_system,1,1,1,1

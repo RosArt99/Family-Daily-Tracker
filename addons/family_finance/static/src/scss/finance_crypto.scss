@@ -143,6 +143,187 @@ $crypto-down: #f6465d;
         border-radius: 50%;
     }
 
+
+    // ---- realized profit (sold parts) in the hero
+    .o_crypto_realized {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 12px;
+        padding: 8px 12px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.75);
+
+        .o_crypto_realized_label {
+            font-weight: 600;
+        }
+
+        b {
+            font-size: 16px;
+        }
+
+        .o_up { color: #0a8f5b; }
+        .o_down { color: #d0263c; }
+    }
+
+    // ---- interactive chart (crypto_chart.js)
+    .o_crypto_chart2 {
+        padding: 10px 0 10px;
+        overflow: hidden;
+
+        .o_crypto_periods {
+            align-items: center;
+            padding: 0 12px 8px;
+        }
+    }
+
+    .o_crypto_chart_hint {
+        margin-left: auto;
+        color: #b0b8bf;
+        font-size: 11px;
+    }
+
+    .o_crypto_plot {
+        position: relative;
+        height: 230px;
+        cursor: grab;
+        touch-action: pan-y;          // vertical swipes still scroll the page
+        user-select: none;
+        -webkit-user-select: none;
+
+        &:active {
+            cursor: grabbing;
+        }
+    }
+
+    .o_crypto_svg2 {
+        display: block;
+        overflow: visible;
+    }
+
+    .o_crypto_axis_text {
+        fill: #a3acb4;
+        font-size: 10px;
+    }
+
+    .o_crypto_cross {
+        stroke: #9aa4ad;
+        stroke-width: 1;
+        stroke-dasharray: 3 3;
+    }
+
+    .o_crypto_marker_text {
+        fill: #fff;
+        font-size: 11px;
+        font-weight: 800;
+        text-anchor: middle;
+        pointer-events: none;
+    }
+
+    .o_crypto_tip {
+        position: absolute;
+        top: 8px;
+        z-index: 2;
+        min-width: 150px;
+        padding: 8px 10px;
+        border-radius: 10px;
+        background: rgba(30, 32, 38, 0.92);
+        color: #fff;
+        font-size: 12px;
+        pointer-events: none;
+
+        .o_crypto_tip_date {
+            margin-bottom: 4px;
+            color: #f0b90b;
+            font-weight: 700;
+        }
+
+        .o_crypto_tip_row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0 10px;
+
+            &.o_total {
+                margin-top: 4px;
+                padding-top: 4px;
+                border-top: 1px solid rgba(255, 255, 255, 0.2);
+            }
+        }
+
+        .o_crypto_tip_trade {
+            width: 100%;
+            color: #c9ced3;
+            font-size: 11px;
+        }
+    }
+
+    .o_crypto_xaxis {
+        position: relative;
+        height: 16px;
+        margin-top: 2px;
+
+        span {
+            position: absolute;
+            transform: translateX(-50%);
+            color: #9aa4ad;
+            font-size: 11px;
+            white-space: nowrap;
+        }
+    }
+
+    .o_crypto_chart2 .o_crypto_legend {
+        padding: 0 12px;
+    }
+
+    // ---- lots and sales
+    .o_crypto_tag {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 18px;
+        height: 18px;
+        margin-right: 2px;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 10px;
+        font-weight: 800;
+        vertical-align: 1px;
+
+        &.o_buy { background: $crypto-up; }
+        &.o_sell { background: $crypto-down; }
+    }
+
+    .o_crypto_lot.o_closed {
+        background: #f7f8f9;
+    }
+
+    .o_crypto_closed {
+        padding: 1px 8px;
+        border-radius: 8px;
+        background: #e9ecef;
+        color: #6c757d;
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .o_crypto_sale {
+        margin-top: 8px;
+        padding: 8px 10px;
+        border-left: 3px solid $crypto-down;
+        border-radius: 8px;
+        background: #fff5f6;
+    }
+
+    .o_crypto_lot_actions .o_crypto_sell_btn {
+        width: auto;
+        margin-right: auto;
+        padding: 0 12px;
+        background: $crypto-down;
+        color: #fff;
+        font-weight: 700;
+    }
+
     // ---- coins
     .o_crypto_coin {
         padding: 0;
@@ -356,5 +537,48 @@ $crypto-down: #f6465d;
 
         &.o_up { color: $crypto-up; }
         &.o_down { color: $crypto-down; }
+    }
+}
+
+// ---- Sell window
+.o_crypto_form {
+    .o_crypto_sell_lot {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: #f6f7f8;
+
+        img {
+            width: 36px;
+            height: 36px;
+        }
+    }
+
+    .o_crypto_shot_btn {
+        height: 46px;
+        margin-top: 6px;
+        border-radius: 12px;
+        background: #1e2026;
+        color: #F0B90B;
+        font-weight: 700;
+    }
+
+    .o_crypto_sell_result {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        margin-top: 10px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: #f6f7f8;
+        font-size: 14px;
+
+        b { font-size: 16px; }
+        .o_up { color: #0ecb81; }
+        .o_down { color: #f6465d; }
     }
 }

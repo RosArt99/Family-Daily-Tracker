@@ -4,7 +4,7 @@ from datetime import datetime
 
 import pytz
 
-from odoo import _, api, models
+from odoo import _, api, fields, models
 from odoo.exceptions import UserError
 
 _logger = logging.getLogger(__name__)
@@ -43,76 +43,142 @@ If a value is not on the screen, use 0 (numbers) or "" (text). If it is not an o
 class FinanceCryptoLot(models.Model):
     _inherit = 'finance.crypto.lot'
 
+    # ------------------------------------------------------------------ reading one picture
+
+    @api.model
+    def _read_order(self, image):
+        """(order dict, None) or (None, why not) for one screenshot {data, type}."""
+        media = image.get('type') or 'image/jpeg'
+        data = image.get('data') or ''
+        if media not in MEDIA_TYPES or len(data) * 3 / 4 > MAX_IMAGE_BYTES:
+            return None, _('not a picture, or too big')
+        text = self.env['family.ai']._ask(
+            PROMPT, system='You read exchange order screenshots into JSON. Reply only with the JSON.',
+            max_tokens=3000, effort='medium', schema=ORDER_SCHEMA, images=[(media, data)])
+        try:
+            order = json.loads(text or '')
+        except ValueError:
+            return None, _('could not read it')
+        return order, None
+
+    @api.model
+    def _order_time(self, order):
+        """The screenshot's local time (the phone's, i.e. the user's time zone) as naive UTC."""
+        tz = pytz.timezone(self.env.user.tz or 'Europe/Warsaw')
+        try:
+            local = datetime.strptime((order.get('time') or '').strip()[:19], '%Y-%m-%d %H:%M:%S')
+            return tz.localize(local).astimezone(pytz.utc).replace(tzinfo=None)
+        except ValueError:
+            return datetime.utcnow()
+
+    @api.model
+    def _order_values(self, order, asset):
+        """Fields shared by a purchase and a sale, from what was read."""
+        fee_currency = (order.get('fee_currency') or '').upper()
+        quote = (order.get('quote') or '').upper()
+        return {
+            'date': self._order_time(order),
+            'quantity': order['filled_amount'],
+            'price_usd': order['avg_price'],
+            'fee': order.get('fee') or 0.0,
+            'fee_in': 'coin' if fee_currency == asset.symbol else 'usd',
+            'total_usd': order.get('total') or 0.0,
+            'quote': quote if quote in ('USDT', 'USDC') else 'USD',
+            'order_type': order['order_type'] if order['order_type'] in ('market', 'limit') else 'market',
+            'order_no': (order.get('order_no') or '').strip() or False,
+            'notes': _('Added from a screenshot'),
+        }
+
+    @api.model
+    def read_order_screenshot(self, image):
+        """For the Sell / Add window: the fields read from one screenshot, to check and save."""
+        if not self.env['family.ai']._is_configured():
+            raise UserError(_('The assistant is not set up (no ANTHROPIC_API_KEY on the server).'))
+        order, error = self._read_order(image)
+        if error:
+            return {'ok': False, 'message': error}
+        if not order.get('is_order'):
+            return {'ok': False, 'message': _('this is not an order screenshot')}
+        asset = self.env['finance.crypto.asset'].search([('symbol', '=', (order.get('base') or '').upper())], limit=1)
+        if not asset:
+            return {'ok': False, 'message': _('%s is not one of your coins', order.get('base') or '?')}
+        vals = self._order_values(order, asset)
+        return {
+            'ok': True, 'side': order.get('side'), 'asset_id': asset.id, 'symbol': asset.symbol,
+            'date': fields.Datetime.to_string(vals['date']), 'quantity': vals['quantity'],
+            'price': vals['price_usd'], 'fee': vals['fee'], 'fee_in': vals['fee_in'], 'total': vals['total_usd'],
+            'quote': vals['quote'], 'order_type': vals['order_type'], 'order_no': vals['order_no'] or '',
+        }
+
+    @api.model
+    def _lot_for_sale(self, asset, quantity):
+        """The purchase a sale was made from: you sell exactly what one purchase brought (its
+        ordered amount, or what arrived after the fee, or what is left of it)."""
+        lots = self.search([('asset_id', '=', asset.id), ('closed', '=', False)])
+
+        def same(a, b):
+            return abs(a - b) <= max(1e-8, abs(b) * 1e-6)
+
+        matches = lots.filtered(lambda l: same(quantity, l.quantity) or same(quantity, l.net_quantity)
+                                or same(quantity, l.remaining_quantity))
+        return matches if len(matches) == 1 else matches[:0], len(matches)
+
+    # ------------------------------------------------------------------ many pictures at once
+
     @api.model
     def add_from_screenshots(self, images):
-        """`images`: [{data: base64, type: 'image/jpeg'}]. Each screenshot of a filled buy order
-        becomes a purchase; an order already recorded (same Order No.) is skipped. Returns what
-        happened to each picture and the refreshed portfolio."""
+        """`images`: [{data: base64, type: 'image/jpeg'}]. A filled buy becomes a purchase; a filled
+        sell is recorded on the purchase it was made from (matched by amount). Orders already
+        recorded (same Order No.) are skipped. Returns what happened to each picture and the
+        refreshed portfolio."""
         if not self.check_access_rights('create', raise_exception=False):
             raise UserError(_('Only the portfolio owner can add purchases.'))
         if not self.env['family.ai']._is_configured():
             raise UserError(_('The assistant is not set up (no ANTHROPIC_API_KEY on the server).'))
         Asset = self.env['finance.crypto.asset']
-        tz = pytz.timezone(self.env.user.tz or 'Europe/Warsaw')
+        Sale = self.env['finance.crypto.sale']
         results = []
         for index, image in enumerate(images or [], start=1):
             label = _('Screenshot %s', index)
-            media = image.get('type') or 'image/jpeg'
-            data = image.get('data') or ''
-            if media not in MEDIA_TYPES or len(data) * 3 / 4 > MAX_IMAGE_BYTES:
-                results.append({'ok': False, 'label': label, 'message': _('not a picture, or too big')})
-                continue
-            text = self.env['family.ai']._ask(
-                PROMPT, system='You read exchange order screenshots into JSON. Reply only with the JSON.',
-                max_tokens=3000, effort='medium', schema=ORDER_SCHEMA, images=[(media, data)])
-            try:
-                order = json.loads(text or '')
-            except ValueError:
-                results.append({'ok': False, 'label': label, 'message': _('could not read it')})
-                continue
-            message = self._check_order(order, Asset)
+            order, error = self._read_order(image)
+            message = error or self._check_order(order, Asset)
             if message:
                 results.append({'ok': False, 'label': label, 'message': message})
                 continue
             asset = Asset.search([('symbol', '=', order['base'].upper())], limit=1)
-            order_no = (order.get('order_no') or '').strip()
-            if order_no and self.search_count([('order_no', '=', order_no)]):
-                results.append({'ok': False, 'label': '%s %s' % (order['filled_amount'], asset.symbol),
-                                'message': _('already in the list (order %s)', order_no)})
+            vals = self._order_values(order, asset)
+            what = '%s %s @ $%s' % (order['filled_amount'], asset.symbol, order['avg_price'])
+            order_no = vals['order_no']
+            if order['side'] == 'buy':
+                if order_no and self.search_count([('order_no', '=', order_no)]):
+                    results.append({'ok': False, 'label': what, 'message': _('already in the list (order %s)', order_no)})
+                    continue
+                self.create(dict(vals, asset_id=asset.id, exchange='Binance'))
+                results.append({'ok': True, 'label': what, 'message': _('purchase added')})
                 continue
-            try:
-                local = datetime.strptime(order['time'].strip()[:19], '%Y-%m-%d %H:%M:%S')
-                when = tz.localize(local).astimezone(pytz.utc).replace(tzinfo=None)
-            except ValueError:
-                when = datetime.utcnow()
-            fee_currency = (order.get('fee_currency') or '').upper()
-            quote = (order.get('quote') or '').upper()
-            self.create({
-                'asset_id': asset.id,
-                'date': when,
-                'quantity': order['filled_amount'],
-                'price_usd': order['avg_price'],
-                'fee': order.get('fee') or 0.0,
-                'fee_in': 'coin' if fee_currency == asset.symbol or not fee_currency else 'usd',
-                'total_usd': order.get('total') or 0.0,
-                'quote': quote if quote in ('USDT', 'USDC') else 'USD',
-                'order_type': order['order_type'] if order['order_type'] in ('market', 'limit') else 'market',
-                'order_no': order_no or False,
-                'exchange': 'Binance',
-                'notes': _('Added from a screenshot'),
-            })
-            results.append({'ok': True, 'label': '%s %s @ $%s' % (order['filled_amount'], asset.symbol, order['avg_price']),
-                             'message': _('added')})
+            # a sale
+            if order_no and Sale.search_count([('order_no', '=', order_no)]):
+                results.append({'ok': False, 'label': what, 'message': _('this sale is already recorded (order %s)', order_no)})
+                continue
+            lot, count = self._lot_for_sale(asset, order['filled_amount'])
+            if not lot:
+                results.append({'ok': False, 'label': what, 'message': _(
+                    'no single purchase of exactly this amount (%s found) - use "Sell" on the purchase', count)})
+                continue
+            sale = Sale.create(dict(vals, lot_id=lot.id))
+            results.append({'ok': True, 'label': what, 'message': _(
+                'sale recorded on the %s purchase: %s$%.2f (%+.1f%%)',
+                fields.Date.to_string(lot.date.date()), '+' if sale.realized_usd >= 0 else '-',
+                abs(sale.realized_usd), (sale.realized_usd / sale.cost_basis_usd * 100.0) if sale.cost_basis_usd else 0.0)})
         return {'results': results, 'portfolio': self.get_portfolio()}
 
     @api.model
     def _check_order(self, order, Asset):
-        """Why this picture cannot become a purchase, or None when it can."""
+        """Why this picture cannot be recorded, or None when it can."""
         if not order.get('is_order'):
             return _('this is not an order screenshot')
-        if order.get('side') != 'buy':
-            return _('only buy orders are recorded (this is a sell)') if order.get('side') == 'sell' \
-                else _('could not see whether it is a buy')
+        if order.get('side') not in ('buy', 'sell'):
+            return _('could not see whether it is a buy or a sell')
         if not order.get('status_filled'):
             return _('the order is not filled')
         symbol = (order.get('base') or '').upper()

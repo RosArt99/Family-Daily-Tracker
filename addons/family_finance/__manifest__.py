@@ -1,6 +1,6 @@
 {
     'name': 'Family Finance',
-    'version': '17.0.1.6.0',
+    'version': '17.0.1.7.0',
     'category': 'Productivity',
     'summary': 'Grocery bills, income and savings plans for the family',
     'author': 'Ros',
@@ -30,6 +30,7 @@
             'family_finance/static/src/js/finance_overview.js',
             'family_finance/static/src/js/finance_savings.js',
             'family_finance/static/src/js/finance_expenses.js',
+            'family_finance/static/src/js/crypto_chart.js',
             'family_finance/static/src/js/finance_crypto.js',
             'family_finance/static/src/xml/finance_dialogs.xml',
             'family_finance/static/src/xml/finance_overview.xml',

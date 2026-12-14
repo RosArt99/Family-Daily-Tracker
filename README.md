@@ -100,7 +100,14 @@ their own key.
   **From screenshot**: pick one or more screenshots of filled Binance buy orders and the assistant
   (Claude Haiku, reading the picture) adds each purchase - coin, amount, average price, fee, total,
   USDT/USDC, order type and number, time (taken as your local time). An order already recorded (same
-  Order No.) is skipped; sells, unfilled orders and other coins are refused with a note.
+  Order No.) is skipped; unfilled orders and other coins are refused with a note.
+  **Sales**: you sell from one purchase (lot). "Sell" on a purchase opens a window that can be filled
+  from a screenshot of the sell order; a sell screenshot dropped on "From screenshot" is matched to
+  the one open purchase of exactly that amount. The profit of a sale (what came in after the fee,
+  minus what that part of the purchase cost) is **realized profit**, shown under the portfolio value;
+  value and P/L above it count only what is still held. A sold-out purchase is marked "Sold out".
+  **Chart**: drag to move, pinch / mouse wheel to zoom, tap or hover for a day's values; green B and
+  red S mark every buy and sell on its coin's line. Plain SVG, no chart library.
 - Savings and Plans were taken off the menus (not used); their models and data are still there.
 - **Limits**: monthly limits per category and for everything together; the overview turns
   amber at 80% and red when you go over.

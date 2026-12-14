@@ -4,17 +4,10 @@ import { Component, onWillStart, useRef, useState } from "@odoo/owl";
 import { ConfirmationDialog } from "@web/core/confirmation_dialog/confirmation_dialog";
 import { Dialog } from "@web/core/dialog/dialog";
 import { registry } from "@web/core/registry";
+import { CryptoChart } from "./crypto_chart";
 import { useService } from "@web/core/utils/hooks";
 
 const MODEL = "finance.crypto.lot";
-const CHART_W = 340;
-const CHART_H = 170;
-const PERIODS = [
-    { key: "1m", label: "1M", days: 31 },
-    { key: "3m", label: "3M", days: 92 },
-    { key: "6m", label: "6M", days: 183 },
-    { key: "all", label: "All", days: 0 },
-];
 
 export function usd(value, decimals = 2) {
     return (value || 0).toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
@@ -141,6 +134,7 @@ export class CryptoLotDialog extends Component {
 // ---------------------------------------------------------------------------------------------
 export class FinanceCrypto extends Component {
     static template = "family_finance.FinanceCrypto";
+    static components = { CryptoChart };
     static props = ["*"];
 
     setup() {
@@ -148,15 +142,20 @@ export class FinanceCrypto extends Component {
         this.dialog = useService("dialog");
         this.notification = useService("notification");
         this.fileRef = useRef("file");
-        this.state = useState({ data: null, period: "all", open: {}, loading: false, reading: 0 });
-        this.periods = PERIODS;
+        this.state = useState({ data: null, open: {}, loading: false, reading: 0, chartKey: 0 });
         onWillStart(() => this.load());
+    }
+
+    // The chart keeps its own zoom; a new key re-creates it when the data changes.
+    setData(data) {
+        this.state.data = data;
+        this.state.chartKey++;
     }
 
     async load() {
         this.state.loading = true;
         try {
-            this.state.data = await this.orm.call(MODEL, "get_portfolio", []);
+            this.setData(await this.orm.call(MODEL, "get_portfolio", []));
         } finally {
             this.state.loading = false;
         }
@@ -188,39 +187,6 @@ export class FinanceCrypto extends Component {
         return d ? d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }) : "";
     }
 
-    // ---- chart: one line per coin, value in USD
-    setPeriod(key) {
-        this.state.period = key;
-    }
-
-    get chart() {
-        const { days, series } = this.state.data.chart;
-        if (!days.length) {
-            return null;
-        }
-        const period = PERIODS.find((p) => p.key === this.state.period);
-        const from = period.days ? Math.max(0, days.length - period.days) : 0;
-        const shown = days.slice(from);
-        const lines = series.map((s) => ({ ...s, values: s.values.slice(from) }));
-        const max = Math.max(1, ...lines.flatMap((s) => s.values)) * 1.08;
-        const n = Math.max(1, shown.length - 1);
-        const x = (i) => (i / n) * CHART_W;
-        const y = (v) => CHART_H - (v / max) * CHART_H;
-        const label = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
-        return {
-            width: CHART_W,
-            height: CHART_H,
-            lines: lines.map((s) => ({
-                symbol: s.symbol,
-                color: s.color,
-                last: s.values[s.values.length - 1],
-                points: s.values.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" "),
-            })),
-            grid: [0.25, 0.5, 0.75].map((f) => ({ y: (CHART_H * f).toFixed(1), label: usd(max * (1 - f), 0) })),
-            xLabels: [label(shown[0]), label(shown[Math.floor(shown.length / 2)]), label(shown[shown.length - 1])],
-        };
-    }
-
     // ---- purchases from screenshots of the exchange order (read by the assistant)
     pickScreenshots() {
         this.fileRef.el.value = "";
@@ -245,7 +211,7 @@ export class FinanceCrypto extends Component {
         try {
             const images = await Promise.all(files.map((file) => this.readFile(file)));
             const result = await this.orm.call(MODEL, "add_from_screenshots", [images]);
-            this.state.data = result.portfolio;
+            this.setData(result.portfolio);
             for (const r of result.results) {
                 this.notification.add(`${r.label}: ${r.message}`, { type: r.ok ? "success" : "warning" });
             }
@@ -271,7 +237,7 @@ export class FinanceCrypto extends Component {
         this.dialog.add(CryptoLotDialog, {
             coins: this.coinsList,
             coinId,
-            onSaved: (data) => (this.state.data = data),
+            onSaved: (data) => this.setData(data),
         });
     }
 
@@ -279,7 +245,7 @@ export class FinanceCrypto extends Component {
         this.dialog.add(CryptoLotDialog, {
             coins: this.coinsList,
             lot: { ...lot, asset_id: coin.id },
-            onSaved: (data) => (this.state.data = data),
+            onSaved: (data) => this.setData(data),
         });
     }
 
@@ -289,10 +255,180 @@ export class FinanceCrypto extends Component {
             body: `Delete the ${qty(lot.quantity)} ${coin.symbol} bought on ${this.lotDate(lot.date)}?`,
             confirmLabel: "Delete",
             confirm: async () => {
-                this.state.data = await this.orm.call(MODEL, "delete_lot", [lot.id]);
+                this.setData(await this.orm.call(MODEL, "delete_lot", [lot.id]));
             },
             cancel: () => {},
         });
+    }
+}
+
+    // ---- sales: always of one purchase
+    sellLot(coin, lot) {
+        this.dialog.add(CryptoSaleDialog, { coin, lot, onSaved: (data) => this.setData(data) });
+    }
+
+    editSale(coin, lot, sale) {
+        this.dialog.add(CryptoSaleDialog, { coin, lot, sale, onSaved: (data) => this.setData(data) });
+    }
+
+    deleteSale(coin, sale) {
+        this.dialog.add(ConfirmationDialog, {
+            title: "Delete sale",
+            body: `Delete the sale of ${qty(sale.quantity)} ${coin.symbol} on ${this.lotDate(sale.date)}?`,
+            confirmLabel: "Delete",
+            confirm: async () => {
+                this.setData(await this.orm.call(MODEL, "delete_sale", [sale.id]));
+            },
+            cancel: () => {},
+        });
+    }
+}
+
+// ---------------------------------------------------------------------------------------------
+// Sell (part of) one purchase - by hand or from a screenshot of the sell order.
+// ---------------------------------------------------------------------------------------------
+export class CryptoSaleDialog extends Component {
+    static template = "family_finance.CryptoSaleDialog";
+    static components = { Dialog };
+    static props = {
+        coin: Object,
+        lot: Object,
+        sale: { type: Object, optional: true },
+        onSaved: Function,
+        close: Function,
+    };
+
+    setup() {
+        this.orm = useService("orm");
+        this.fileRef = useRef("file");
+        const { lot, sale } = this.props;
+        // Selling everything that is left: what the exchange shows is the ordered amount.
+        const all = lot.sold ? lot.remaining : lot.quantity;
+        this.state = useState({
+            date: toLocalInput(sale ? fromUtc(sale.date) : null),
+            quantity: String(sale ? sale.quantity : all),
+            price: sale ? String(sale.price) : "",
+            fee: sale && sale.fee ? String(sale.fee) : "",
+            feeIn: sale ? sale.fee_in : "usd",
+            total: sale && sale.total ? String(sale.total) : "",
+            quote: sale ? sale.quote : "USDT",
+            orderNo: sale ? sale.order_no : "",
+            notes: sale ? sale.notes : "",
+            error: "",
+            info: "",
+            busy: false,
+            reading: false,
+        });
+    }
+
+    num(text) {
+        const n = parseFloat(String(text || "").replace(/\s/g, "").replace(",", "."));
+        return Number.isFinite(n) ? n : 0;
+    }
+
+    onNumber(ev, field) {
+        const cleaned = ev.target.value.replace(/[^\d.,]/g, "");
+        ev.target.value = cleaned;
+        this.state[field] = cleaned;
+    }
+
+    // Live result: what comes in minus what this part of the purchase cost.
+    get preview() {
+        const { lot } = this.props;
+        const q = this.num(this.state.quantity);
+        const price = this.num(this.state.price);
+        if (!q || !price) {
+            return null;
+        }
+        const total = this.num(this.state.total) || q * price;
+        const fee = this.num(this.state.fee);
+        const proceeds = total - (this.state.feeIn === "usd" ? fee : fee * price);
+        const cost = lot.cost * Math.min(1, q / lot.net_quantity);
+        const profit = proceeds - cost;
+        return { proceeds, cost, profit, pct: cost ? (profit / cost) * 100 : 0 };
+    }
+
+    usd(v) {
+        return usd(v);
+    }
+
+    qty(v) {
+        return qty(v);
+    }
+
+    pickScreenshot() {
+        this.fileRef.el.value = "";
+        this.fileRef.el.click();
+    }
+
+    async onScreenshot(ev) {
+        const file = ev.target.files[0];
+        if (!file) {
+            return;
+        }
+        this.state.reading = true;
+        this.state.error = "";
+        this.state.info = "";
+        try {
+            const data = await new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = () => resolve(reader.result.split(",")[1]);
+                reader.onerror = reject;
+                reader.readAsDataURL(file);
+            });
+            const r = await this.orm.call(MODEL, "read_order_screenshot", [{ type: file.type || "image/jpeg", data }]);
+            if (!r.ok) {
+                this.state.error = `Could not use it: ${r.message}`;
+                return;
+            }
+            if (r.symbol !== this.props.coin.symbol) {
+                this.state.error = `That is a ${r.symbol} order, not ${this.props.coin.symbol}.`;
+                return;
+            }
+            Object.assign(this.state, {
+                date: toLocalInput(fromUtc(r.date)),
+                quantity: String(r.quantity),
+                price: String(r.price),
+                fee: r.fee ? String(r.fee) : "",
+                feeIn: r.fee_in,
+                total: r.total ? String(r.total) : "",
+                quote: r.quote,
+                orderNo: r.order_no,
+            });
+            this.state.info = r.side === "sell"
+                ? "Filled in from the screenshot - check and save."
+                : "Careful: this screenshot looks like a BUY order.";
+        } finally {
+            this.state.reading = false;
+        }
+    }
+
+    async save() {
+        const { state } = this;
+        if (this.num(state.quantity) <= 0 || this.num(state.price) <= 0) {
+            state.error = "Fill in the amount and the price.";
+            return;
+        }
+        state.busy = true;
+        try {
+            const data = await this.orm.call(MODEL, "save_sale", [{
+                id: this.props.sale ? this.props.sale.id : false,
+                lot_id: this.props.lot.id,
+                date: toUtc(state.date),
+                quantity: this.num(state.quantity),
+                price: this.num(state.price),
+                fee: this.num(state.fee),
+                fee_in: state.feeIn,
+                total: this.num(state.total),
+                quote: state.quote,
+                order_no: state.orderNo,
+                notes: state.notes,
+            }]);
+            this.props.onSaved(data);
+            this.props.close();
+        } finally {
+            state.busy = false;
+        }
     }
 }
 

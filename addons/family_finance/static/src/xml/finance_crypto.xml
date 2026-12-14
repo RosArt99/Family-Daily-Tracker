@@ -19,6 +19,13 @@
                         (<t t-esc="sign(d.pnl)"/><t t-esc="Math.abs(d.pnl_pct).toFixed(2)"/>%)
                     </span>
                 </div>
+                <div class="o_crypto_realized" t-if="d.realized or d.coins.some((c) => c.lots.some((l) => l.sales.length))">
+                    <span class="o_crypto_realized_label"><i class="fa fa-check-circle"/> Realized profit</span>
+                    <b t-attf-class="#{pnlClass(d.realized)}">
+                        <t t-esc="sign(d.realized)"/>$<t t-esc="usd(Math.abs(d.realized))"/>
+                        (<t t-esc="sign(d.realized)"/><t t-esc="Math.abs(d.realized_pct).toFixed(1)"/>%)
+                    </b>
+                </div>
                 <div t-if="d.can_edit" class="o_crypto_hero_actions">
                     <button type="button" class="o_fin_hero_btn" t-on-click="pickScreenshots" t-att-disabled="state.reading">
                         <t t-if="state.reading"><i class="fa fa-spinner fa-spin"/> Reading <t t-esc="state.reading"/>…</t>
@@ -31,40 +38,12 @@
                 </div>
             </div>
 
-            <!-- value over time, one line per coin -->
-            <t t-set="c" t-value="chart"/>
-            <div class="o_fin_section" t-if="c">
+            <!-- value over time, one line per coin, with every buy (B) and sell (S) -->
+            <div class="o_fin_section" t-if="d.chart.days.length">
                 <div class="o_fin_section_head">
                     <span class="o_fin_section_title">Value over time</span>
-                    <div class="o_crypto_periods">
-                        <button t-foreach="periods" t-as="p" t-key="p.key" type="button"
-                                t-att-class="{ o_active: state.period === p.key }"
-                                t-on-click="() => this.setPeriod(p.key)" t-esc="p.label"/>
-                    </div>
                 </div>
-                <div class="o_fin_panel o_crypto_chart">
-                    <svg t-att-viewBox="'0 0 ' + c.width + ' ' + (c.height + 18)" preserveAspectRatio="none" class="o_crypto_svg">
-                        <t t-foreach="c.grid" t-as="g" t-key="g_index">
-                            <line x1="0" t-att-x2="c.width" t-att-y1="g.y" t-att-y2="g.y" class="o_crypto_grid"/>
-                        </t>
-                        <line x1="0" t-att-x2="c.width" t-att-y1="c.height" t-att-y2="c.height" class="o_crypto_axis"/>
-                        <polyline t-foreach="c.lines" t-as="line" t-key="line.symbol" t-att-points="line.points"
-                                  fill="none" t-att-stroke="line.color" stroke-width="2.2" stroke-linejoin="round"
-                                  vector-effect="non-scaling-stroke"/>
-                    </svg>
-                    <div class="o_crypto_ylabels">
-                        <span t-foreach="c.grid" t-as="g" t-key="g_index" t-attf-style="top: #{g.y / (c.height + 18) * 100}%">$<t t-esc="g.label"/></span>
-                    </div>
-                    <div class="o_crypto_xlabels">
-                        <span t-foreach="c.xLabels" t-as="l" t-key="l_index" t-esc="l"/>
-                    </div>
-                    <div class="o_crypto_legend">
-                        <span t-foreach="c.lines" t-as="line" t-key="line.symbol">
-                            <i class="o_crypto_dot" t-attf-style="background: #{line.color}"/>
-                            <t t-esc="line.symbol"/> <b>$<t t-esc="usd(line.last, 0)"/></b>
-                        </span>
-                    </div>
-                </div>
+                <CryptoChart t-key="state.chartKey" chart="d.chart"/>
             </div>
 
             <!-- coins -->
@@ -96,23 +75,47 @@
                         <div class="o_crypto_lots_summary o_fin_muted">
                             Invested $<t t-esc="usd(coin.cost)"/> · average price $<t t-esc="price(coin.avg_price)"/>
                             · <t t-esc="coin.lots.length"/> purchase<t t-if="coin.lots.length !== 1">s</t>
+                            <t t-if="coin.realized"> · realized <b t-attf-class="#{pnlClass(coin.realized)}"><t t-esc="sign(coin.realized)"/>$<t t-esc="usd(Math.abs(coin.realized))"/></b></t>
                         </div>
-                        <div t-foreach="coin.lots" t-as="lot" t-key="lot.id" class="o_crypto_lot">
+                        <div t-foreach="coin.lots" t-as="lot" t-key="lot.id" class="o_crypto_lot" t-att-class="{ o_closed: lot.closed }">
                             <div class="o_crypto_lot_top">
-                                <span class="o_crypto_lot_date" t-esc="lotDate(lot.date)"/>
-                                <span t-attf-class="o_crypto_pnl #{pnlClass(lot.pnl)}">
+                                <span class="o_crypto_lot_date"><span class="o_crypto_tag o_buy">B</span> <t t-esc="lotDate(lot.date)"/></span>
+                                <span t-if="lot.closed" class="o_crypto_closed">Sold out</span>
+                                <span t-else="" t-attf-class="o_crypto_pnl #{pnlClass(lot.pnl)}">
                                     <t t-esc="sign(lot.pnl)"/>$<t t-esc="usd(Math.abs(lot.pnl))"/>
                                     (<t t-esc="sign(lot.pnl)"/><t t-esc="Math.abs(lot.pnl_pct).toFixed(1)"/>%)
                                 </span>
                             </div>
                             <div class="o_crypto_lot_line">
                                 <t t-esc="qty(lot.net_quantity)"/> <t t-esc="coin.symbol"/> @ $<t t-esc="price(lot.price)"/>
+                                <t t-if="lot.sold and !lot.closed"> · <t t-esc="qty(lot.remaining)"/> left</t>
                             </div>
                             <div class="o_crypto_lot_line o_fin_muted">
-                                Paid $<t t-esc="usd(lot.cost)"/> <t t-esc="lot.quote"/> → now $<t t-esc="usd(lot.value)"/>
+                                Paid $<t t-esc="usd(lot.cost)"/> <t t-esc="lot.quote"/>
+                                <t t-if="!lot.closed"> → now $<t t-esc="usd(lot.value)"/></t>
                                 <t t-if="lot.fee"> · fee <t t-esc="qty(lot.fee)"/> <t t-esc="lot.fee_in === 'coin' ? coin.symbol : 'USD'"/></t>
                             </div>
+                            <div t-foreach="lot.sales" t-as="sale" t-key="sale.id" class="o_crypto_sale">
+                                <div class="o_crypto_lot_top">
+                                    <span><span class="o_crypto_tag o_sell">S</span> Sold <t t-esc="lotDate(sale.date)"/></span>
+                                    <span t-attf-class="o_crypto_pnl #{pnlClass(sale.realized)}">
+                                        <t t-esc="sign(sale.realized)"/>$<t t-esc="usd(Math.abs(sale.realized))"/>
+                                        (<t t-esc="sign(sale.realized)"/><t t-esc="Math.abs(sale.realized_pct).toFixed(1)"/>%)
+                                    </span>
+                                </div>
+                                <div class="o_crypto_lot_line o_fin_muted">
+                                    <t t-esc="qty(sale.quantity)"/> <t t-esc="coin.symbol"/> @ $<t t-esc="price(sale.price)"/>
+                                    → received $<t t-esc="usd(sale.proceeds)"/>
+                                </div>
+                                <div t-if="d.can_edit" class="o_crypto_lot_actions">
+                                    <button type="button" aria-label="Edit sale" t-on-click="() => this.editSale(coin, lot, sale)"><i class="fa fa-pencil"/></button>
+                                    <button type="button" aria-label="Delete sale" t-on-click="() => this.deleteSale(coin, sale)"><i class="fa fa-trash-o"/></button>
+                                </div>
+                            </div>
                             <div t-if="d.can_edit" class="o_crypto_lot_actions">
+                                <button t-if="!lot.closed" type="button" class="o_crypto_sell_btn" t-on-click="() => this.sellLot(coin, lot)">
+                                    <i class="fa fa-arrow-up"/> Sell
+                                </button>
                                 <button type="button" aria-label="Edit" t-on-click="() => this.editLot(coin, lot)"><i class="fa fa-pencil"/></button>
                                 <button type="button" aria-label="Delete" t-on-click="() => this.deleteLot(coin, lot)"><i class="fa fa-trash-o"/></button>
                             </div>
@@ -206,6 +209,134 @@
 
                 <button type="button" class="btn o_crypto_save" t-att-disabled="state.busy" t-on-click="save">
                     <t t-if="props.lot">Save</t><t t-else="">Add purchase</t>
+                </button>
+            </div>
+        </Dialog>
+    </t>
+    <t t-name="family_finance.CryptoChart">
+        <t t-set="v" t-value="view"/>
+        <div class="o_fin_panel o_crypto_chart2">
+            <div class="o_crypto_periods">
+                <button t-foreach="periods" t-as="p" t-key="p.key" type="button"
+                        t-att-class="{ o_active: state.period === p.key }"
+                        t-on-click="() => this.setPeriod(p)" t-esc="p.label"/>
+                <span class="o_crypto_chart_hint">drag · pinch · tap</span>
+            </div>
+            <div class="o_crypto_plot" t-ref="root"
+                 t-on-pointerdown="onPointerDown" t-on-pointermove="onPointerMove"
+                 t-on-pointerup="onPointerUp" t-on-pointercancel="onPointerUp" t-on-pointerleave="onPointerLeave"
+                 t-on-wheel="onWheel">
+                <svg t-att-width="v.width" t-att-height="v.height" class="o_crypto_svg2">
+                    <t t-foreach="v.grid" t-as="g" t-key="g.key">
+                        <line x1="0" t-att-x2="v.width" t-att-y1="g.y" t-att-y2="g.y" class="o_crypto_grid"/>
+                        <text x="4" t-att-y="g.y - 4" class="o_crypto_axis_text">$<t t-esc="g.label"/></text>
+                    </t>
+                    <polyline t-foreach="v.lines" t-as="line" t-key="line.symbol" t-att-points="line.points"
+                              fill="none" t-att-stroke="line.color" stroke-width="2.2" stroke-linejoin="round"/>
+                    <line t-if="v.tip" t-att-x1="v.tip.x" t-att-x2="v.tip.x" y1="0" t-att-y2="v.height" class="o_crypto_cross"/>
+                    <t t-foreach="v.lines" t-as="line" t-key="line.symbol + '_m'">
+                        <g t-foreach="line.markers" t-as="m" t-key="m.key">
+                            <line t-att-x1="m.x" t-att-x2="m.x" t-att-y1="m.y + 9" t-att-y2="m.lineY" t-att-stroke="m.color" stroke-width="1.5"/>
+                            <circle t-att-cx="m.x" t-att-cy="m.y" r="9" t-att-fill="m.color"/>
+                            <text t-att-x="m.x" t-att-y="m.y + 4" class="o_crypto_marker_text" t-esc="m.kind"/>
+                        </g>
+                    </t>
+                </svg>
+                <div t-if="v.tip" class="o_crypto_tip" t-att-class="{ o_left: v.tip.left }"
+                     t-attf-style="#{v.tip.left ? 'right: ' + (v.width - v.tip.x + 10) : 'left: ' + (v.tip.x + 10)}px">
+                    <div class="o_crypto_tip_date" t-esc="v.tip.date"/>
+                    <div t-foreach="v.tip.rows" t-as="row" t-key="row.symbol" class="o_crypto_tip_row">
+                        <span><i class="o_crypto_dot" t-attf-style="background: #{row.color}"/><t t-esc="row.symbol"/></span>
+                        <b>$<t t-esc="row.value"/></b>
+                        <div t-foreach="row.trades" t-as="trade" t-key="trade_index" class="o_crypto_tip_trade" t-esc="trade"/>
+                    </div>
+                    <div class="o_crypto_tip_row o_total"><span>Total</span><b>$<t t-esc="v.total"/></b></div>
+                </div>
+            </div>
+            <div class="o_crypto_xaxis">
+                <span t-foreach="v.xLabels" t-as="l" t-key="l.key" t-attf-style="left: #{l.x}px" t-esc="l.text"/>
+            </div>
+            <div class="o_crypto_legend">
+                <span t-foreach="props.chart.series" t-as="s" t-key="s.symbol">
+                    <i class="o_crypto_dot" t-attf-style="background: #{s.color}"/><t t-esc="s.symbol"/>
+                </span>
+                <span><i class="o_crypto_dot" style="background:#0ecb81"/>B buy</span>
+                <span><i class="o_crypto_dot" style="background:#f6465d"/>S sell</span>
+            </div>
+        </div>
+    </t>
+
+    <t t-name="family_finance.CryptoSaleDialog">
+        <Dialog title="(props.sale ? 'Edit sale' : 'Sell') + ' ' + props.coin.symbol" size="'md'" footer="false" contentClass="'o_crypto_dialog'">
+            <div class="o_crypto_form">
+                <div class="o_crypto_sell_lot">
+                    <img t-att-src="'/family_finance/static/src/img/coins/' + props.coin.symbol.toLowerCase() + '.svg'" alt=""/>
+                    <div>
+                        <b>From the purchase of <t t-esc="qty(props.lot.quantity)"/> <t t-esc="props.coin.symbol"/></b>
+                        <div class="o_fin_muted">bought @ $<t t-esc="usd(props.lot.price)"/> for $<t t-esc="usd(props.lot.cost)"/>
+                            <t t-if="props.lot.sold"> · <t t-esc="qty(props.lot.remaining)"/> left</t></div>
+                    </div>
+                </div>
+
+                <button type="button" class="btn o_crypto_shot_btn" t-on-click="pickScreenshot" t-att-disabled="state.reading">
+                    <t t-if="state.reading"><i class="fa fa-spinner fa-spin"/> Reading the screenshot…</t>
+                    <t t-else=""><i class="fa fa-camera"/> Fill in from a screenshot</t>
+                </button>
+                <input type="file" accept="image/*" class="d-none" t-ref="file" t-on-change="onScreenshot"/>
+                <div t-if="state.info" class="alert alert-info py-2 mb-0" t-esc="state.info"/>
+                <div t-if="state.error" class="alert alert-danger py-2 mb-0" t-esc="state.error"/>
+
+                <label>Sold on</label>
+                <input type="datetime-local" class="form-control" t-model="state.date"/>
+
+                <div class="o_crypto_row">
+                    <div>
+                        <label>Amount (<t t-esc="props.coin.symbol"/>)</label>
+                        <input type="text" inputmode="decimal" class="form-control"
+                               t-att-value="state.quantity" t-on-input="(ev) => this.onNumber(ev, 'quantity')"/>
+                    </div>
+                    <div>
+                        <label>Price (USD)</label>
+                        <input type="text" inputmode="decimal" class="form-control"
+                               t-att-value="state.price" t-on-input="(ev) => this.onNumber(ev, 'price')"/>
+                    </div>
+                </div>
+                <div class="o_crypto_row">
+                    <div>
+                        <label>Fee</label>
+                        <input type="text" inputmode="decimal" class="form-control"
+                               t-att-value="state.fee" t-on-input="(ev) => this.onNumber(ev, 'fee')"/>
+                    </div>
+                    <div>
+                        <label>Fee paid in</label>
+                        <div class="o_crypto_toggle">
+                            <button type="button" t-att-class="{ o_active: state.feeIn === 'usd' }" t-on-click="() => this.state.feeIn = 'usd'">USD</button>
+                            <button type="button" t-att-class="{ o_active: state.feeIn === 'coin' }" t-on-click="() => this.state.feeIn = 'coin'" t-esc="props.coin.symbol"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="o_crypto_row">
+                    <div>
+                        <label>Total</label>
+                        <input type="text" inputmode="decimal" class="form-control"
+                               t-att-value="state.total" t-on-input="(ev) => this.onNumber(ev, 'total')"/>
+                    </div>
+                    <div>
+                        <label>Order No.</label>
+                        <input type="text" inputmode="numeric" class="form-control" t-model="state.orderNo"/>
+                    </div>
+                </div>
+
+                <div t-if="preview" class="o_crypto_sell_result">
+                    <span>Received $<t t-esc="usd(preview.proceeds)"/> for what cost $<t t-esc="usd(preview.cost)"/></span>
+                    <b t-attf-class="#{preview.profit &lt; 0 ? 'o_down' : 'o_up'}">
+                        <t t-esc="preview.profit &lt; 0 ? '−' : '+'"/>$<t t-esc="usd(Math.abs(preview.profit))"/>
+                        (<t t-esc="preview.pct.toFixed(1)"/>%)
+                    </b>
+                </div>
+
+                <button type="button" class="btn o_crypto_save" t-att-disabled="state.busy or state.reading" t-on-click="save">
+                    <t t-if="props.sale">Save</t><t t-else="">Record the sale</t>
                 </button>
             </div>
         </Dialog>

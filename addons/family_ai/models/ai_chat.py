@@ -400,16 +400,22 @@ class FamilyAiChat(models.Model):
         data = self.env['finance.crypto.lot'].with_user(self.user_id).get_portfolio()
         if not any(coin['lots'] for coin in data['coins']):
             return 'No crypto purchases recorded.'
-        out = ['Crypto portfolio (USD): value %.2f, invested %.2f, profit/loss %+.2f (%+.1f%%).' % (
-            data['value'], data['cost'], data['pnl'], data['pnl_pct'])]
+        out = ['Crypto portfolio (USD), what is still held: value %.2f, invested %.2f, profit/loss %+.2f (%+.1f%%). '
+               'Realized profit from sales: %+.2f (%+.1f%%).' % (
+            data['value'], data['cost'], data['pnl'], data['pnl_pct'], data['realized'], data['realized_pct'])]
         for coin in data['coins']:
             if not coin['lots']:
                 continue
             out.append('%s: holding %s, price now %s, value %.2f, invested %.2f, P/L %+.2f (%+.1f%%), avg buy price %.4f' % (
                 coin['symbol'], coin['held'], coin['price'], coin['value'], coin['cost'], coin['pnl'], coin['pnl_pct'], coin['avg_price']))
             for lot in coin['lots']:
-                out.append('  - bought %s (UTC): %s @ %s, paid %.2f %s, now %.2f, P/L %+.2f (%+.1f%%)' % (
-                    lot['date'], lot['net_quantity'], lot['price'], lot['cost'], lot['quote'], lot['value'], lot['pnl'], lot['pnl_pct']))
+                out.append('  - bought %s (UTC): %s @ %s, paid %.2f %s%s' % (
+                    lot['date'], lot['net_quantity'], lot['price'], lot['cost'], lot['quote'],
+                    ', sold out' if lot['closed'] else ', %s left worth %.2f now, P/L %+.2f (%+.1f%%)' % (
+                        lot['remaining'], lot['value'], lot['pnl'], lot['pnl_pct'])))
+                for sale in lot['sales']:
+                    out.append('      sold %s (UTC): %s @ %s, received %.2f, realized %+.2f (%+.1f%%)' % (
+                        sale['date'], sale['quantity'], sale['price'], sale['proceeds'], sale['realized'], sale['realized_pct']))
         return '\n'.join(out)
 
     def _tool_expenses(self, date_from, date_to, category=None):
