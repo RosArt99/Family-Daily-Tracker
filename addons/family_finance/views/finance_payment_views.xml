@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="action_finance_payments" model="ir.actions.client">
+        <field name="name">Payments to confirm</field>
+        <field name="tag">family_finance.payments</field>
+    </record>
+
+    <!-- A push notification opens /web#model=finance.payment&id=..., i.e. this form; its js_class
+         shows the confirm screen instead (finance_payments.js). -->
+    <record id="view_finance_payment_form" model="ir.ui.view">
+        <field name="name">finance.payment.form</field>
+        <field name="model">finance.payment</field>
+        <field name="arch" type="xml">
+            <form js_class="finance_payments" create="0">
+                <field name="merchant"/>
+            </form>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,130 @@
+// Apple Pay payments to confirm (finance_payments.js): the banner and the confirm cards.
+
+.o_fin_pay_banner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 14px;
+    padding: 12px 14px;
+    border: 0;
+    border-radius: 14px;
+    background: #fff;
+    color: inherit;
+    font-weight: 700;
+    text-align: left;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+
+    .o_fin_pay_count {
+        min-width: 28px;
+        padding: 0 8px;
+        border-radius: 999px;
+        background: #e2762b;
+        color: #fff;
+        line-height: 28px;
+        text-align: center;
+    }
+
+    .o_fin_pay_banner_text {
+        flex: 1;
+    }
+}
+
+.o_fin_pay {
+    .o_fin_pay_head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 18px;
+    }
+
+    .o_fin_pay_name {
+        min-width: 0;
+        font-weight: 700;
+        overflow-wrap: anywhere;
+    }
+
+    .o_fin_pay_amount,
+    .o_fin_pay_ask {
+        flex: none;
+    }
+
+    .o_fin_pay_ask {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .o_fin_pay_ask input {
+        width: 100px;
+        padding: 4px 8px;
+        border: 1px solid #ced4da;
+        border-radius: 8px;
+        font-size: 18px; // under 16px iOS zooms the page in
+        text-align: right;
+    }
+
+    .o_fin_pay_note {
+        margin-top: 6px;
+        color: #a8500f;
+        font-size: 13px;
+    }
+
+    .o_fin_pay_cats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 12px 0;
+    }
+
+    .o_fin_pay_cat {
+        min-height: 36px;
+        padding: 6px 12px;
+        border: 0;
+        border-radius: 999px;
+        background: #eef0f2;
+        color: #343a40;
+        font-size: 14px;
+
+        &.o_active {
+            background: var(--fam-color, #4194c8);
+            color: #fff;
+            font-weight: 700;
+        }
+    }
+
+    .o_fin_pay_add {
+        width: 100%;
+        min-height: 44px;
+        border: 0;
+        border-radius: 12px;
+        background: #2e9e5b;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 700;
+
+        &:disabled {
+            opacity: 0.45;
+        }
+    }
+
+    .o_fin_pay_more {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 6px;
+
+        button {
+            min-height: 40px;
+            padding: 0 6px;
+            border: 0;
+            background: none;
+            color: #6c757d;
+            font-size: 14px;
+
+            &:disabled {
+                opacity: 0.45;
+            }
+        }
+    }
+}

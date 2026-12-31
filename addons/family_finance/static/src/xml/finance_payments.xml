@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="family_finance.PaymentsBanner">
+        <button t-if="props.count" type="button" class="o_fin_pay_banner" t-on-click="open">
+            <span class="o_fin_pay_count" t-esc="props.count"/>
+            <span class="o_fin_pay_banner_text">Payments to confirm</span>
+            <i class="fa fa-chevron-right" role="img" title="Open"/>
+        </button>
+    </t>
+
+    <t t-name="family_finance.Payments">
+        <div class="o_fin_overview o_fin_payments">
+            <div class="o_fin_section_head">
+                <span class="o_fin_section_title">Payments to confirm</span>
+            </div>
+
+            <div t-if="!state.payments.length" class="o_fin_panel o_fin_empty">
+                <p>All done, nothing to confirm.</p>
+                <button type="button" class="o_fin_add" t-on-click="openOverview">Finance overview</button>
+            </div>
+
+            <div t-foreach="state.payments" t-as="payment" t-key="payment.id" class="o_fin_panel o_fin_pay">
+                <div class="o_fin_pay_head">
+                    <span class="o_fin_pay_name" t-esc="payment.merchant"/>
+                    <b t-if="!payment.askAmount" class="o_fin_pay_amount" t-esc="money(payment)"/>
+                    <span t-else="" class="o_fin_pay_ask">
+                        <input type="text" inputmode="decimal" placeholder="0.00" aria-label="Amount"
+                               t-att-value="payment.typedAmount" t-on-input="(ev) => this.onAmountInput(payment, ev)"/>
+                        <t t-esc="payment.currency.symbol"/>
+                    </span>
+                </div>
+                <div class="o_fin_muted">
+                    <t t-esc="when(payment)"/><t t-if="payment.card"> · <t t-esc="payment.card"/></t>
+                </div>
+                <div t-if="!payment.amount" class="o_fin_pay_note">The phone did not send the amount. Enter it.</div>
+                <div t-elif="payment.check_amount" class="o_fin_pay_note">
+                    Check the amount. The phone sent: <b t-esc="payment.amount_text"/>
+                </div>
+                <div t-if="payment.already_entered" class="o_fin_pay_note">
+                    An expense with this amount is already there for that day.
+                </div>
+
+                <div class="o_fin_pay_cats">
+                    <button t-foreach="state.categories" t-as="category" t-key="category.key" type="button"
+                            t-attf-class="o_fin_pay_cat #{category.key === payment.category ? 'o_active' : ''}"
+                            t-att-aria-pressed="category.key === payment.category ? 'true' : 'false'"
+                            t-on-click="() => { payment.category = category.key; }">
+                        <i t-attf-class="fa #{category.icon}" role="img"/> <t t-esc="category.label"/>
+                    </button>
+                </div>
+
+                <button type="button" class="o_fin_pay_add" t-att-disabled="!canAdd(payment)"
+                        t-on-click="() => this.add(payment)">Add</button>
+                <div class="o_fin_pay_more">
+                    <button type="button" t-att-disabled="!canAdd(payment)" t-on-click="() => this.add(payment, true)">Add and edit</button>
+                    <button type="button" t-on-click="() => this.ignore(payment)">Not an expense</button>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>
