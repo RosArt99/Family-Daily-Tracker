@@ -137,10 +137,12 @@ into the `.po` files and fill in the new lines.
   share of income left after spending: 30% / 15% / 0%), main categories and what changed versus a
   fully tracked previous month, your own numbers, the plans being saved for, and one tip.
 - **Chat** (the speech-bubble icon in the top bar, or "Спросить помощника" on Home): ask in plain
-  Russian - "что у нас есть сладкого?", "есть безалкогольное пиво?", "сколько белка мне осталось?",
-  "сколько потратили на рестораны в октябре?". Claude looks things up with read-only tools (stock,
-  shopping list, food diary, weight, month finances, individual payments) and can add plain words
-  ("milk", "eggs") to the shopping list - only after you say yes. One conversation per person, kept for 6 hours of quiet.
+  words, it answers in the language of the question - "что у нас есть сладкого?", "есть безалкогольное пиво?", "сколько белка мне осталось?",
+  "сколько потратили на рестораны в октябре?". Claude can read everything the app keeps, both people's (`READABLE` in `models/ai_chat_data.py`
+  is the list; accounts, passwords, API keys and chats are not on it), and the database does the adding up. It can also
+  write things down when you ask: a meal ("запиши 235 г творога на завтрак", also for the other person), a pack
+  that is used up (In Stock -> Consumed), a gym visit with exercises, your weight, an expense, words for the shopping list. It asks when something is missing or looks
+  wrong, and cannot delete or change records. One conversation per person, kept for 6 hours of quiet.
   It only talks about the family's own subjects (food, meals, weight, workouts, money, the app). Three layers in
   `models/ai_filter.py` and `ai_chat.py`: a short Haiku call sorts each question first and declines code, homework,
   trivia and so on; the assistant's instructions say the same; an answer that contains program code is withheld.

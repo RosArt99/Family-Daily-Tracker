@@ -6,7 +6,7 @@
         </button>
         <t t-if="state.open">
             <div class="o_fam_ai_backdrop" t-on-click="close"/>
-            <FamilyChatPanel close.bind="close"/>
+            <FamilyChatPanel close.bind="close" onChanged.bind="onChanged"/>
         </t>
     </t>
 
@@ -37,7 +37,7 @@
                     No ANTHROPIC_API_KEY on the server: the assistant does not answer yet.
                 </div>
                 <t t-if="state.loaded and !state.messages.length">
-                    <p class="o_fam_ai_note">Ask about the food at home, the shopping list, meals, weight or money.</p>
+                    <p class="o_fam_ai_note">Ask about food, meals, the gym, weight or money, or tell me what to write down, like: 200 g of cottage cheese for breakfast.</p>
                     <div class="o_fam_ai_examples">
                         <button t-foreach="examples" t-as="example" t-key="example" type="button"
                                 class="o_fam_ai_example" t-on-click="() => this.send(example)">

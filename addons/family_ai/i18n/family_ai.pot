@@ -58,7 +58,8 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/family_ai/static/src/xml/chat.xml:0
 #, python-format
-msgid "Ask about the food at home, the shopping list, meals, weight or money."
+msgid ""
+"Ask about food, meals, the gym, weight or money, or tell me what to write down, like: 200 g of cottage cheese for breakfast."
 msgstr ""
 
 #. module: family_ai
@@ -683,4 +684,25 @@ msgstr ""
 msgid ""
 "That is not my thing: I only help with our family tracker. "
 "Ask me about groceries, recipes, meals, weight, workouts or money."
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "How many times was I at the gym this month?"
+msgstr ""
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "Saved"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_chat.py:0
+#, python-format
+msgid "What you asked to write down is already saved."
 msgstr ""

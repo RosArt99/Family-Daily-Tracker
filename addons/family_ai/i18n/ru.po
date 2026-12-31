@@ -56,8 +56,10 @@ msgstr "Сообщения API"
 #. odoo-javascript
 #: code:addons/family_ai/static/src/xml/chat.xml:0
 #, python-format
-msgid "Ask about the food at home, the shopping list, meals, weight or money."
-msgstr "Спроси про продукты дома, список покупок, питание, вес или деньги."
+msgid ""
+"Ask about food, meals, the gym, weight or money, or tell me what to write down, like: 200 g of cottage cheese for breakfast."
+msgstr ""
+"Спроси про еду, питание, зал, вес или деньги. Или скажи, что записать, например: 200 г творога на завтрак."
 
 #. module: family_ai
 #. odoo-javascript
@@ -694,3 +696,24 @@ msgid ""
 msgstr ""
 "Это не ко мне: я помогаю только с нашим семейным трекером. "
 "Спроси меня про продукты, рецепты, питание, вес, тренировки или деньги."
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "How many times was I at the gym this month?"
+msgstr "Сколько было походов в зал в этом месяце?"
+
+#. module: family_ai
+#. odoo-javascript
+#: code:addons/family_ai/static/src/js/chat.js:0
+#, python-format
+msgid "Saved"
+msgstr "Сохранено"
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_chat.py:0
+#, python-format
+msgid "What you asked to write down is already saved."
+msgstr "То, что нужно было записать, уже сохранено."

@@ -14,6 +14,7 @@ export const OPEN_CHAT_EVENT = "FAMILY_AI:OPEN_CHAT";
 const EXAMPLES = [
     _t("What sweets do we have?"),
     _t("How much protein is left for me today?"),
+    _t("How many times was I at the gym this month?"),
     _t("How much did we spend on restaurants this month?"),
     _t("What high-protein dinner can I make?"),
 ];
@@ -22,7 +23,7 @@ const EXAMPLES = [
 export class FamilyChatPanel extends Component {
     static template = "family_ai.ChatPanel";
     static components = { FamilyPushCard };
-    static props = { close: Function };
+    static props = { close: Function, onChanged: Function };
 
     setup() {
         this.orm = useService("orm");
@@ -113,8 +114,14 @@ export class FamilyChatPanel extends Component {
         try {
             const result = await this.orm.call(MODEL, "send", [question]);
             this.state.messages = result.messages;
-            if (result.changed) {
+            if (result.changed.includes("shopping")) {
                 this.notification.add(_t("Shopping List updated"), { type: "success" });
+            }
+            if (result.changed.includes("data")) {
+                this.notification.add(_t("Saved"), { type: "success" });
+            }
+            if (result.changed.length) {
+                this.props.onChanged();
             }
         } catch (error) {
             this.state.messages = [
@@ -144,7 +151,9 @@ export class FamilyChatFab extends Component {
     static props = {};
 
     setup() {
+        this.action = useService("action");
         this.state = useState({ open: false });
+        this.changed = false;
         useBus(this.env.bus, OPEN_CHAT_EVENT, () => this.open());
     }
 
@@ -152,8 +161,17 @@ export class FamilyChatFab extends Component {
         this.state.open = true;
     }
 
+    onChanged() {
+        this.changed = true;
+    }
+
     close() {
         this.state.open = false;
+        if (this.changed) {
+            // The screen behind may show what the assistant has just written down.
+            this.changed = false;
+            this.action.doAction("soft_reload");
+        }
     }
 }
 

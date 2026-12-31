@@ -3,6 +3,7 @@ from . import ai_message
 from . import ai_jobs
 from . import ai_filter
 from . import ai_chat
+from . import ai_chat_data
 from . import shopping_sections
 from . import crypto_screenshots
 from . import payment_drafts
