@@ -1759,3 +1759,33 @@ msgstr ""
 #, python-format
 msgid "» to"
 msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__bought_on
+msgid "Bought At"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__bought_by_id
+msgid "Bought By"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__consumed_on
+msgid "Consumed At"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__consumed_by_id
+msgid "Consumed By"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__state_on
+msgid "In This Status Since"
+msgstr ""
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__state_by_id
+msgid "Moved Here By"
+msgstr ""

@@ -39,6 +39,25 @@ class GroceriesStockEntry(models.Model):
     expiration_date = fields.Date(string='Expiration Date')
     consumed_date = fields.Date(string='Consumed / Discarded Date')
 
+    # Who moved the pack and at what second, stamped by _stamp_move whichever way it was moved.
+    bought_on = fields.Datetime(string='Bought At', readonly=True, copy=False)
+    bought_by_id = fields.Many2one('res.users', string='Bought By', readonly=True, copy=False)
+    consumed_on = fields.Datetime(string='Consumed At', readonly=True, copy=False)
+    consumed_by_id = fields.Many2one('res.users', string='Consumed By', readonly=True, copy=False)
+    # The same two for the status the pack has now: what the lists sort by and whose avatar they show.
+    state_on = fields.Datetime(string='In This Status Since', compute='_compute_state_move', store=True, index=True)
+    state_by_id = fields.Many2one('res.users', string='Moved Here By', compute='_compute_state_move', store=True)
+
+    @api.depends('state', 'user_id', 'bought_on', 'bought_by_id', 'consumed_on', 'consumed_by_id')
+    def _compute_state_move(self):
+        for entry in self:
+            if entry.state == 'consumed':
+                entry.state_on, entry.state_by_id = entry.consumed_on, entry.consumed_by_id
+            elif entry.state == 'in_stock':
+                entry.state_on, entry.state_by_id = entry.bought_on, entry.bought_by_id
+            else:
+                entry.state_on, entry.state_by_id = entry.create_date or fields.Datetime.now(), entry.user_id
+
     @api.model
     def _read_group_state(self, states, domain, order):
         # Kanban columns otherwise come out alphabetically by value (consumed, in_stock,
@@ -60,7 +79,29 @@ class GroceriesStockEntry(models.Model):
                     return value[0]
         return None
 
+    @api.model_create_multi
+    def create(self, vals_list):
+        entries = super().create(vals_list)
+        entries._stamp_move()
+        return entries
+
+    def _stamp_move(self):
+        """Record who has just put these packs into their current status, and when. Moving a pack
+        back forgets the step that is undone; the purchase stays when a Consumed one returns to stock."""
+        now, uid = fields.Datetime.now(), self.env.uid
+        for state, entries in self.grouped('state').items():
+            if state == 'consumed':
+                entries.write({'consumed_on': now, 'consumed_by_id': uid})
+            elif state == 'in_stock':
+                entries.write({'consumed_on': False, 'consumed_by_id': False, 'consumed_date': False})
+                entries.filtered(lambda e: not e.bought_on).write(
+                    {'bought_on': now, 'bought_by_id': uid})
+            else:
+                entries.write({'consumed_on': False, 'consumed_by_id': False, 'consumed_date': False,
+                               'bought_on': False, 'bought_by_id': False, 'purchase_date': False})
+
     def write(self, vals):
+        moved = self.filtered(lambda e: e.state != vals['state']) if vals.get('state') else self.browse()
         was_listed = self.browse()
         if vals.get('state') == 'in_stock':
             was_listed = self.filtered(lambda e: e.state == 'to_buy')
@@ -69,6 +110,8 @@ class GroceriesStockEntry(models.Model):
         res = super().write(vals)
         if was_listed:
             super(GroceriesStockEntry, was_listed).write({'bought_from_list': True})
+        if moved:
+            moved._stamp_move()
         # Dragging a kanban card only writes `state`; keep the dates the buttons/scanner set.
         today = fields.Date.context_today(self)
         if vals.get('state') == 'in_stock':

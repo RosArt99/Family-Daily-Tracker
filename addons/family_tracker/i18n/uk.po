@@ -1815,3 +1815,33 @@ msgstr "відсканований продукт"
 #, python-format
 msgid "» to"
 msgstr "» на"
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__bought_on
+msgid "Bought At"
+msgstr "Куплено"
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__bought_by_id
+msgid "Bought By"
+msgstr "Купив(ла)"
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__consumed_on
+msgid "Consumed At"
+msgstr "Використано"
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__consumed_by_id
+msgid "Consumed By"
+msgstr "Використав(ла)"
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__state_on
+msgid "In This Status Since"
+msgstr "У цьому статусі з"
+
+#. module: family_tracker
+#: model:ir.model.fields,field_description:family_tracker.field_groceries_stock_entry__state_by_id
+msgid "Moved Here By"
+msgstr "Хто переніс"

@@ -262,6 +262,26 @@ $gs-gradient-danger: linear-gradient(135deg, #a3212f, #dc3545);
         white-space: nowrap;
     }
 
+    .o_gs_when {
+        color: #868e96;
+        font-size: 12px;
+    }
+
+    // List card: who moved the packs into this status, and when the last one was
+    .o_gs_moved {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 6px;
+    }
+
+    .o_gs_avatar {
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
     .o_gs_action {
         border: 0;
         border-radius: 999px;
@@ -297,11 +317,13 @@ $gs-gradient-danger: linear-gradient(135deg, #a3212f, #dc3545);
 
     .o_gs_meta_row {
         justify-content: flex-start;
-        gap: 12px;
+        flex-wrap: wrap;
+        gap: 0 12px;
     }
 
     .o_gs_bottom_row {
         display: flex;
+        flex-wrap: wrap;
         align-items: center;
         gap: 8px;
         margin-top: 8px;

@@ -19,6 +19,8 @@
                 <field name="is_essential" column_invisible="1"/>
                 <field name="nutriscore_grade" column_invisible="1"/>
                 <field name="auto_restock" column_invisible="1"/>
+                <field name="state_on"/>
+                <field name="state_by_id"/>
             </tree>
         </field>
     </record>
@@ -52,8 +54,12 @@
                         </group>
                         <group>
                             <field name="purchase_date"/>
+                            <field name="bought_on" invisible="not bought_on"/>
+                            <field name="bought_by_id" widget="many2one_avatar_user" invisible="not bought_by_id"/>
                             <field name="expiration_date"/>
                             <field name="consumed_date" invisible="state != 'consumed'"/>
+                            <field name="consumed_on" invisible="state != 'consumed'"/>
+                            <field name="consumed_by_id" widget="many2one_avatar_user" invisible="state != 'consumed'"/>
                         </group>
                     </group>
                 </sheet>
@@ -69,13 +75,12 @@
         <field name="name">groceries.stock_entry.kanban</field>
         <field name="model">groceries.stock_entry</field>
         <field name="arch" type="xml">
-            <kanban default_group_by="state" quick_create="false" class="o_gs_kanban"
+            <kanban default_group_by="state" default_order="state_on desc, id desc" quick_create="false" class="o_gs_kanban"
                     js_class="groceries_stock_kanban">
                 <field name="product_id"/>
                 <field name="quantity"/>
                 <field name="uom_id"/>
                 <field name="expiration_date"/>
-                <field name="user_id"/>
                 <field name="state"/>
                 <field name="is_essential"/>
                 <field name="nutriscore_grade"/>
@@ -120,12 +125,14 @@
                                     <span class="o_gs_qty">
                                         <b><field name="quantity"/></b> <field name="uom_id"/>
                                     </span>
+                                    <span class="o_gs_when"><field name="state_on"/></span>
                                     <span t-if="record.expiration_date.raw_value" class="o_gs_exp">
                                         Exp <field name="expiration_date"/>
                                     </span>
                                 </div>
                                 <div class="o_gs_bottom_row">
-                                    <field name="user_id" widget="many2one_avatar_user"/>
+                                    <!-- whoever put the pack into its current status -->
+                                    <field name="state_by_id" widget="many2one_avatar_user"/>
                                     <a t-if="record.state.raw_value == 'to_buy'" role="button"
                                        type="object" name="action_mark_purchased" class="o_gs_action">
                                         Mark Purchased

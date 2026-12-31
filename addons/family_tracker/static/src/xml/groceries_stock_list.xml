@@ -44,6 +44,12 @@
                                 <button t-if="section.state === 'consumed'" type="button" class="o_gs_action o_gs_action_restock"
                                         t-on-click="(ev) => this.onBuyAgain(ev, group)">Buy Again</button>
                             </div>
+                            <div class="o_gs_moved">
+                                <img t-foreach="group.people" t-as="person" t-key="person.id" class="o_gs_avatar"
+                                     t-attf-src="/web/image/res.users/{{ person.id }}/avatar_128"
+                                     t-att-alt="person.name" t-att-title="person.name"/>
+                                <span class="o_gs_when" t-esc="when(group)"/>
+                            </div>
                         </div>
                     </div>
                 </div>

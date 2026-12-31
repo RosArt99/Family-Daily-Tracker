@@ -2,6 +2,7 @@
 
 import { registry } from "@web/core/registry";
 import { _t } from "@web/core/l10n/translation";
+import { formatDateTime } from "@web/core/l10n/dates";
 import { ConfirmationDialog } from "@web/core/confirmation_dialog/confirmation_dialog";
 import { useService } from "@web/core/utils/hooks";
 import { listView } from "@web/views/list/list_view";
@@ -59,12 +60,20 @@ export class GroceriesStockListRenderer extends Component {
                     nutriscore: d.nutriscore_grade,
                     autoRestock: d.auto_restock,
                     entryIds: [],
+                    movedOn: null, // the latest of the packs
+                    people: [], // whoever moved them here
                 };
                 byKey.set(key, group);
             }
             group.quantity += d.quantity || 0;
             group.count += 1;
             group.entryIds.push(record.resId);
+            if (d.state_on && (!group.movedOn || d.state_on > group.movedOn)) {
+                group.movedOn = d.state_on;
+            }
+            if (d.state_by_id && !group.people.some((person) => person.id === d.state_by_id[0])) {
+                group.people.push({ id: d.state_by_id[0], name: d.state_by_id[1] });
+            }
         }
         const groups = [...byKey.values()];
         // Records arrive from the server already ordered (the Sort button changes the model's
@@ -99,6 +108,10 @@ export class GroceriesStockListRenderer extends Component {
         // Whole numbers show as "9", loose weights keep one decimal ("2.5").
         const rounded = Math.round(group.quantity * 10) / 10;
         return Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1);
+    }
+
+    when(group) {
+        return group.movedOn ? formatDateTime(group.movedOn) : "";
     }
 
     imageUrl(group) {
