@@ -137,6 +137,7 @@ class FinanceOverview(models.AbstractModel):
 
         return {
             'crypto': self.env['finance.crypto.lot'].get_summary(),
+            'payments_waiting': self.env['finance.payment']._waiting_count(),
             'year': first.year,
             'month': first.month,
             'label': first.strftime('%B %Y'),

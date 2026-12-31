@@ -140,6 +140,11 @@ msgstr ""
 "down\" role=\"img\" title=\"Income\"/></span>"
 
 #. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_payment__category
+msgid "A guess until confirmed."
+msgstr "Припущення, доки не підтверджено."
+
+#. module: family_finance
 #: model:ir.model.constraint,message:family_finance.constraint_finance_budget_limits_not_negative
 msgid "A limit cannot be negative."
 msgstr "Ліміт не може бути від'ємним."
@@ -155,6 +160,7 @@ msgstr "Активний"
 #: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
 #: code:addons/family_finance/static/src/xml/finance_overview.xml:0
 #: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
 #: code:addons/family_finance/static/src/xml/finance_plans.xml:0
 #, python-format
 msgid "Add"
@@ -173,6 +179,13 @@ msgstr "Додати "
 #, python-format
 msgid "Add a photo"
 msgstr "Додати фото"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "Add and edit"
+msgstr "Додати і змінити"
 
 #. module: family_finance
 #. odoo-javascript
@@ -235,6 +248,18 @@ msgid "Add your first rent or utilities payment"
 msgstr "Додай першу оплату оренди або комунальних"
 
 #. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__state__done
+msgid "Added"
+msgstr "Додано"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_payments.js:0
+#, python-format
+msgid "Added to expenses"
+msgstr "Додано до витрат"
+
+#. module: family_finance
 #. odoo-javascript
 #: code:addons/family_finance/static/src/js/crypto_chart.js:0
 #, python-format
@@ -247,6 +272,13 @@ msgstr "Усі"
 #, python-format
 msgid "All categories"
 msgstr "Усі категорії"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "All done, nothing to confirm."
+msgstr "Усе готово, підтверджувати нічого."
 
 #. module: family_finance
 #. odoo-javascript
@@ -275,9 +307,11 @@ msgstr "Усі перекази"
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
 #: model:ir.model.fields,field_description:family_finance.field_finance_expense__amount
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__amount
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__amount
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__amount
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__amount
 #: model:ir.model.fields,field_description:family_finance.field_finance_saving__amount
 #, python-format
@@ -291,6 +325,11 @@ msgstr "Сума"
 #, python-format
 msgid "Amount ("
 msgstr "Сума ("
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__amount_text
+msgid "Amount Text"
+msgstr "Текст суми"
 
 #. module: family_finance
 #: model:ir.model.fields,field_description:family_finance.field_finance_crypto_lot__quantity
@@ -319,6 +358,13 @@ msgstr "Продано на суму"
 #: model:ir.model.fields,help:family_finance.field_finance_crypto_sale__total_usd
 msgid "Amount x price, as the exchange shows it."
 msgstr "Кількість × ціна, як показано на біržі."
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "An expense with this amount is already there for that day."
+msgstr "Витрата з такою сумою за цей день уже є."
 
 #. module: family_finance
 #. odoo-javascript
@@ -391,6 +437,7 @@ msgid "Big purchases"
 msgstr "Великі покупки"
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__bill_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__bill_id
 msgid "Bill"
 msgstr "Чек"
@@ -491,6 +538,7 @@ msgstr "Скасовано"
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_car
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__car
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__car
 #, python-format
 msgid "Car"
 msgstr "Авто"
@@ -511,6 +559,11 @@ msgid "Car per month"
 msgstr "Авто на місяць"
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__card
+msgid "Card"
+msgstr "Картка"
+
+#. module: family_finance
 #. odoo-javascript
 #: code:addons/family_finance/static/src/js/finance_crypto.js:0
 #, python-format
@@ -519,6 +572,7 @@ msgstr "Обережно: цей скриншот схожий на ордер �
 
 #. module: family_finance
 #: model:ir.model.fields,field_description:family_finance.field_finance_expense__category
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__category
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
 msgid "Category"
 msgstr "Категорія"
@@ -531,11 +585,30 @@ msgid "Change photo"
 msgstr "Змінити фото"
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__check_amount
+msgid "Check Amount"
+msgstr "Перевірити суму"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "Check the amount. The phone sent:"
+msgstr "Перевір суму. Телефон надіслав:"
+
+#. module: family_finance
 #. odoo-javascript
 #: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
 #, python-format
 msgid "Choose a category below to see its expenses"
 msgstr "Обери категорію нижче, щоб побачити її витрати"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_payment.py:0
+#, python-format
+msgid "Choose a category."
+msgstr "Вибери категорію."
 
 #. module: family_finance
 #. odoo-javascript
@@ -571,6 +644,7 @@ msgstr "Закрити"
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_clothes
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__clothes
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__clothes
 #, python-format
 msgid "Clothes"
 msgstr "Одяг"
@@ -663,6 +737,7 @@ msgstr "Не вдалося використати: %s"
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__create_uid
@@ -682,6 +757,7 @@ msgstr "Створив"
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__create_date
@@ -730,6 +806,7 @@ msgstr "Продаж крипто"
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_saving__currency_id
@@ -865,6 +942,7 @@ msgstr "Напрямок"
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__display_name
@@ -963,6 +1041,8 @@ msgstr ""
 
 #. module: family_finance
 #. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_payment.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
@@ -1022,6 +1102,7 @@ msgstr "Курс обміну"
 #. odoo-javascript
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.model,name:family_finance.model_finance_expense
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__expense_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__expense_id
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_form
 #, python-format
@@ -1106,6 +1187,13 @@ msgstr "Фінанси"
 #: model:ir.model,name:family_finance.model_finance_overview
 msgid "Finance Overview (dashboard data)"
 msgstr "Огляд фінансів (дані панелі)"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "Finance overview"
+msgstr "Огляд фінансів"
 
 #. module: family_finance
 #: model:ir.actions.server,name:family_finance.ir_cron_crypto_refresh_ir_actions_server
@@ -1255,6 +1343,7 @@ msgstr "Дай плану назву."
 #: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_bill
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__groceries
 #, python-format
 msgid "Groceries"
 msgstr "Продукти"
@@ -1402,6 +1491,7 @@ msgstr "Гігієна та догляд за тілом"
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__id
@@ -1560,6 +1650,7 @@ msgstr "Останні 6 місяців"
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__write_uid
@@ -1579,6 +1670,7 @@ msgstr "Востаннє оновив"
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__write_date
@@ -1675,6 +1767,16 @@ msgstr "Познач план виконаним і залиш гроші там
 #, python-format
 msgid "Market"
 msgstr "Ринок"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__merchant
+msgid "Merchant"
+msgstr "Магазин"
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__merchant_key
+msgid "Merchant Key"
+msgstr "Ключ магазину"
 
 #. module: family_finance
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
@@ -1924,6 +2026,14 @@ msgstr "Платежів за підписками поки немає"
 
 #. module: family_finance
 #. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__state__ignored
+#, python-format
+msgid "Not an expense"
+msgstr "Не витрата"
+
+#. module: family_finance
+#. odoo-javascript
 #: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
 #: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
 #: code:addons/family_finance/static/src/xml/finance_plans.xml:0
@@ -2034,6 +2144,7 @@ msgstr "Там доступно лише %s."
 #: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
 #: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
 #: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
 #: code:addons/family_finance/static/src/xml/finance_savings.xml:0
 #, python-format
 msgid "Open"
@@ -2079,6 +2190,7 @@ msgstr "Тип ордера"
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__other
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_housing__kind__other
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_income__source__other
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__other
 #, python-format
 msgid "Other"
 msgstr "Інше"
@@ -2123,11 +2235,17 @@ msgid "Paid $"
 msgstr "Сплачено $"
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__paid_at
+msgid "Paid At"
+msgstr "Час оплати"
+
+#. module: family_finance
 #. odoo-javascript
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.model.fields,field_description:family_finance.field_finance_bill__user_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_expense__user_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__user_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__user_id
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
@@ -2175,6 +2293,20 @@ msgid "Paid with"
 msgstr "Оплачено"
 
 #. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_payment
+msgid "Payment to confirm"
+msgstr "Оплата на підтвердження"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#: model:ir.actions.client,name:family_finance.action_finance_payments
+#, python-format
+msgid "Payments to confirm"
+msgstr "Оплати на підтвердження"
+
+#. module: family_finance
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__period_label
 msgid "Period Label"
 msgstr "Мітка періоду"
@@ -2194,6 +2326,7 @@ msgstr "Особа"
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_personal_care
 #: model:ir.model.fields,field_description:family_finance.field_finance_bill__personal_amount
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__personal_care
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__personal_care
 #, python-format
 msgid "Personal care"
 msgstr "Догляд"
@@ -2446,6 +2579,13 @@ msgstr "Видалити фото"
 
 #. module: family_finance
 #. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_payments.js:0
+#, python-format
+msgid "Removed: %s"
+msgstr "Прибрано: %s"
+
+#. module: family_finance
+#. odoo-javascript
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_housing__kind__rent
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
@@ -2492,6 +2632,7 @@ msgstr "Ресторан"
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_restaurants
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__restaurants
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__restaurants
 #, python-format
 msgid "Restaurants"
 msgstr "Ресторани"
@@ -2718,6 +2859,11 @@ msgid "Source"
 msgstr "Джерело"
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__sources
+msgid "Sources"
+msgstr "Джерела"
+
+#. module: family_finance
 #: model:ir.actions.server,name:family_finance.action_finance_budget
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_budget_form
 msgid "Spending limits"
@@ -2751,6 +2897,7 @@ msgid "Start saving"
 msgstr "Почни заощаджувати"
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__state
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__state
 msgid "State"
 msgstr "Стан"
@@ -2811,6 +2958,7 @@ msgstr "Підписка"
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_subscriptions
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__subscriptions
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__subscriptions
 #, python-format
 msgid "Subscriptions"
 msgstr "Підписки"
@@ -2861,6 +3009,11 @@ msgstr "Цей файл не вдалося прочитати як фото."
 #, python-format
 msgid "That is a %(found)s order, not %(coin)s."
 msgstr "Це замовлення %(found)s, а не %(coin)s."
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_payment__amount_text
+msgid "The amount exactly as the phone sent it."
+msgstr "Сума в тому вигляді, як її надіслав телефон."
 
 #. module: family_finance
 #: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_lot_quantity_positive
@@ -2922,6 +3075,13 @@ msgid "The personal care part cannot be negative."
 msgstr "Частина догляду за собою не може бути від'ємною."
 
 #. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "The phone did not send the amount. Enter it."
+msgstr "Телефон не надіслав суму. Впиши її."
+
+#. module: family_finance
 #: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_lot_price_positive
 #: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_sale_price_positive
 msgid "The price must be above zero."
@@ -2969,6 +3129,13 @@ msgstr ""
 " за цей місяць залишаються без змін."
 
 #. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_payment.py:0
+#, python-format
+msgid "This payment has already been handled."
+msgstr "Цю оплату вже оброблено."
+
+#. module: family_finance
 #: model:ir.model.constraint,message:family_finance.constraint_finance_store_name_uniq
 msgid "This store already exists."
 msgstr "Такий магазин уже існує."
@@ -2979,6 +3146,11 @@ msgstr "Такий магазин уже існує."
 #, python-format
 msgid "To a plan"
 msgstr "До плану"
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__state__new
+msgid "To confirm"
+msgstr "Підтвердити"
 
 #. module: family_finance
 #. odoo-javascript
@@ -3109,6 +3281,20 @@ msgstr "USDC"
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__quote__usdt
 msgid "USDT"
 msgstr "USDT"
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_payments.js:0
+#, python-format
+msgid "Undo"
+msgstr "Повернути"
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_payment.py:0
+#, python-format
+msgid "Unknown place"
+msgstr "Невідоме місце"
 
 #. module: family_finance
 #. odoo-python

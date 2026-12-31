@@ -6,7 +6,9 @@ import pytz
 from odoo import fields, http
 from odoo.http import request
 
-from .weight_sync import parse_aware, user_from_api_key
+from odoo.addons.family_tracker.controllers.phone_key import user_from_api_key
+
+from .weight_sync import parse_aware
 
 _logger = logging.getLogger(__name__)
 

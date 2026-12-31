@@ -4,6 +4,8 @@
         <div class="o_fin_overview">
             <t t-set="d" t-value="state.data"/>
 
+            <PaymentsBanner count="d.payments_waiting"/>
+
             <div class="o_fin_hero">
                 <div class="o_fin_hero_top">
                     <div class="o_fin_hero_label">Spent in <t t-esc="d.label"/></div>

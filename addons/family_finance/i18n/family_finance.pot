@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0-20260908\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 20:32+0000\n"
-"PO-Revision-Date: 2026-12-14 20:32+0000\n"
+"POT-Creation-Date: 2026-12-31 09:29+0000\n"
+"PO-Revision-Date: 2026-12-31 09:29+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -134,6 +134,11 @@ msgid ""
 msgstr ""
 
 #. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_payment__category
+msgid "A guess until confirmed."
+msgstr ""
+
+#. module: family_finance
 #: model:ir.model.constraint,message:family_finance.constraint_finance_budget_limits_not_negative
 msgid "A limit cannot be negative."
 msgstr ""
@@ -149,6 +154,7 @@ msgstr ""
 #: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
 #: code:addons/family_finance/static/src/xml/finance_overview.xml:0
 #: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
 #: code:addons/family_finance/static/src/xml/finance_plans.xml:0
 #, python-format
 msgid "Add"
@@ -166,6 +172,13 @@ msgstr ""
 #: code:addons/family_finance/static/src/xml/finance_plans.xml:0
 #, python-format
 msgid "Add a photo"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "Add and edit"
 msgstr ""
 
 #. module: family_finance
@@ -229,6 +242,18 @@ msgid "Add your first rent or utilities payment"
 msgstr ""
 
 #. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__state__done
+msgid "Added"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_payments.js:0
+#, python-format
+msgid "Added to expenses"
+msgstr ""
+
+#. module: family_finance
 #. odoo-javascript
 #: code:addons/family_finance/static/src/js/crypto_chart.js:0
 #, python-format
@@ -240,6 +265,13 @@ msgstr ""
 #: code:addons/family_finance/static/src/xml/finance_overview.xml:0
 #, python-format
 msgid "All categories"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "All done, nothing to confirm."
 msgstr ""
 
 #. module: family_finance
@@ -269,9 +301,11 @@ msgstr ""
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
 #: model:ir.model.fields,field_description:family_finance.field_finance_expense__amount
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__amount
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__amount
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__amount
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__amount
 #: model:ir.model.fields,field_description:family_finance.field_finance_saving__amount
 #, python-format
@@ -284,6 +318,11 @@ msgstr ""
 #: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
 #, python-format
 msgid "Amount ("
+msgstr ""
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__amount_text
+msgid "Amount Text"
 msgstr ""
 
 #. module: family_finance
@@ -312,6 +351,13 @@ msgstr ""
 #. module: family_finance
 #: model:ir.model.fields,help:family_finance.field_finance_crypto_sale__total_usd
 msgid "Amount x price, as the exchange shows it."
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "An expense with this amount is already there for that day."
 msgstr ""
 
 #. module: family_finance
@@ -385,6 +431,7 @@ msgid "Big purchases"
 msgstr ""
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__bill_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__bill_id
 msgid "Bill"
 msgstr ""
@@ -485,6 +532,7 @@ msgstr ""
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_car
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__car
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__car
 #, python-format
 msgid "Car"
 msgstr ""
@@ -505,6 +553,11 @@ msgid "Car per month"
 msgstr ""
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__card
+msgid "Card"
+msgstr ""
+
+#. module: family_finance
 #. odoo-javascript
 #: code:addons/family_finance/static/src/js/finance_crypto.js:0
 #, python-format
@@ -513,6 +566,7 @@ msgstr ""
 
 #. module: family_finance
 #: model:ir.model.fields,field_description:family_finance.field_finance_expense__category
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__category
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
 msgid "Category"
 msgstr ""
@@ -525,10 +579,29 @@ msgid "Change photo"
 msgstr ""
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__check_amount
+msgid "Check Amount"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "Check the amount. The phone sent:"
+msgstr ""
+
+#. module: family_finance
 #. odoo-javascript
 #: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
 #, python-format
 msgid "Choose a category below to see its expenses"
+msgstr ""
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_payment.py:0
+#, python-format
+msgid "Choose a category."
 msgstr ""
 
 #. module: family_finance
@@ -565,6 +638,7 @@ msgstr ""
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_clothes
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__clothes
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__clothes
 #, python-format
 msgid "Clothes"
 msgstr ""
@@ -657,6 +731,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__create_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__create_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__create_uid
@@ -676,6 +751,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__create_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__create_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__create_date
@@ -724,6 +800,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__currency_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__currency_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_saving__currency_id
@@ -857,6 +934,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__display_name
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__display_name
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__display_name
@@ -953,6 +1031,8 @@ msgstr ""
 
 #. module: family_finance
 #. odoo-javascript
+#. odoo-python
+#: code:addons/family_finance/models/finance_payment.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
@@ -1012,6 +1092,7 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.model,name:family_finance.model_finance_expense
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__expense_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__expense_id
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_form
 #, python-format
@@ -1095,6 +1176,13 @@ msgstr ""
 #. module: family_finance
 #: model:ir.model,name:family_finance.model_finance_overview
 msgid "Finance Overview (dashboard data)"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "Finance overview"
 msgstr ""
 
 #. module: family_finance
@@ -1245,6 +1333,7 @@ msgstr ""
 #: code:addons/family_finance/models/finance_overview.py:0
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_bill
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__groceries
 #, python-format
 msgid "Groceries"
 msgstr ""
@@ -1389,6 +1478,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__id
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__id
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__id
@@ -1547,6 +1637,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__write_uid
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__write_uid
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__write_uid
@@ -1566,6 +1657,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:family_finance.field_finance_fx_rate__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_income__write_date
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_photo__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__write_date
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan_line__write_date
@@ -1659,6 +1751,16 @@ msgstr ""
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__order_type__market
 #, python-format
 msgid "Market"
+msgstr ""
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__merchant
+msgid "Merchant"
+msgstr ""
+
+#. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__merchant_key
+msgid "Merchant Key"
 msgstr ""
 
 #. module: family_finance
@@ -1909,6 +2011,14 @@ msgstr ""
 
 #. module: family_finance
 #. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__state__ignored
+#, python-format
+msgid "Not an expense"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
 #: code:addons/family_finance/static/src/xml/finance_crypto.xml:0
 #: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
 #: code:addons/family_finance/static/src/xml/finance_plans.xml:0
@@ -2015,6 +2125,7 @@ msgstr ""
 #: code:addons/family_finance/static/src/xml/finance_dialogs.xml:0
 #: code:addons/family_finance/static/src/xml/finance_expenses.xml:0
 #: code:addons/family_finance/static/src/xml/finance_overview.xml:0
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
 #: code:addons/family_finance/static/src/xml/finance_savings.xml:0
 #, python-format
 msgid "Open"
@@ -2060,6 +2171,7 @@ msgstr ""
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__other
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_housing__kind__other
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_income__source__other
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__other
 #, python-format
 msgid "Other"
 msgstr ""
@@ -2104,11 +2216,17 @@ msgid "Paid $"
 msgstr ""
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__paid_at
+msgid "Paid At"
+msgstr ""
+
+#. module: family_finance
 #. odoo-javascript
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.model.fields,field_description:family_finance.field_finance_bill__user_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_expense__user_id
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__user_id
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__user_id
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_bill_search
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_expense_search
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
@@ -2156,6 +2274,20 @@ msgid "Paid with"
 msgstr ""
 
 #. module: family_finance
+#: model:ir.model,name:family_finance.model_finance_payment
+msgid "Payment to confirm"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#: model:ir.actions.client,name:family_finance.action_finance_payments
+#, python-format
+msgid "Payments to confirm"
+msgstr ""
+
+#. module: family_finance
 #: model:ir.model.fields,field_description:family_finance.field_finance_housing__period_label
 msgid "Period Label"
 msgstr ""
@@ -2175,6 +2307,7 @@ msgstr ""
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_personal_care
 #: model:ir.model.fields,field_description:family_finance.field_finance_bill__personal_amount
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__personal_care
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__personal_care
 #, python-format
 msgid "Personal care"
 msgstr ""
@@ -2427,6 +2560,13 @@ msgstr ""
 
 #. module: family_finance
 #. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_payments.js:0
+#, python-format
+msgid "Removed: %s"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_housing__kind__rent
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_housing_search
@@ -2471,6 +2611,7 @@ msgstr ""
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_restaurants
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__restaurants
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__restaurants
 #, python-format
 msgid "Restaurants"
 msgstr ""
@@ -2693,6 +2834,11 @@ msgid "Source"
 msgstr ""
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__sources
+msgid "Sources"
+msgstr ""
+
+#. module: family_finance
 #: model:ir.actions.server,name:family_finance.action_finance_budget
 #: model_terms:ir.ui.view,arch_db:family_finance.view_finance_budget_form
 msgid "Spending limits"
@@ -2726,6 +2872,7 @@ msgid "Start saving"
 msgstr ""
 
 #. module: family_finance
+#: model:ir.model.fields,field_description:family_finance.field_finance_payment__state
 #: model:ir.model.fields,field_description:family_finance.field_finance_plan__state
 msgid "State"
 msgstr ""
@@ -2786,6 +2933,7 @@ msgstr ""
 #: code:addons/family_finance/static/src/js/finance_dialogs.js:0
 #: model:ir.actions.act_window,name:family_finance.action_finance_expense_subscriptions
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_expense__category__subscriptions
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__category__subscriptions
 #, python-format
 msgid "Subscriptions"
 msgstr ""
@@ -2835,6 +2983,11 @@ msgstr ""
 #: code:addons/family_finance/static/src/js/finance_crypto.js:0
 #, python-format
 msgid "That is a %(found)s order, not %(coin)s."
+msgstr ""
+
+#. module: family_finance
+#: model:ir.model.fields,help:family_finance.field_finance_payment__amount_text
+msgid "The amount exactly as the phone sent it."
 msgstr ""
 
 #. module: family_finance
@@ -2890,6 +3043,13 @@ msgid "The personal care part cannot be negative."
 msgstr ""
 
 #. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/xml/finance_payments.xml:0
+#, python-format
+msgid "The phone did not send the amount. Enter it."
+msgstr ""
+
+#. module: family_finance
 #: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_lot_price_positive
 #: model:ir.model.constraint,message:family_finance.constraint_finance_crypto_sale_price_positive
 msgid "The price must be above zero."
@@ -2933,6 +3093,13 @@ msgid ""
 msgstr ""
 
 #. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_payment.py:0
+#, python-format
+msgid "This payment has already been handled."
+msgstr ""
+
+#. module: family_finance
 #: model:ir.model.constraint,message:family_finance.constraint_finance_store_name_uniq
 msgid "This store already exists."
 msgstr ""
@@ -2942,6 +3109,11 @@ msgstr ""
 #: code:addons/family_finance/static/src/xml/finance_savings.xml:0
 #, python-format
 msgid "To a plan"
+msgstr ""
+
+#. module: family_finance
+#: model:ir.model.fields.selection,name:family_finance.selection__finance_payment__state__new
+msgid "To confirm"
 msgstr ""
 
 #. module: family_finance
@@ -3072,6 +3244,20 @@ msgstr ""
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_lot__quote__usdt
 #: model:ir.model.fields.selection,name:family_finance.selection__finance_crypto_sale__quote__usdt
 msgid "USDT"
+msgstr ""
+
+#. module: family_finance
+#. odoo-javascript
+#: code:addons/family_finance/static/src/js/finance_payments.js:0
+#, python-format
+msgid "Undo"
+msgstr ""
+
+#. module: family_finance
+#. odoo-python
+#: code:addons/family_finance/models/finance_payment.py:0
+#, python-format
+msgid "Unknown place"
 msgstr ""
 
 #. module: family_finance

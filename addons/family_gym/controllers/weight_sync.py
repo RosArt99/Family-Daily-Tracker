@@ -8,9 +8,10 @@ from dateutil import parser as dateparser
 from odoo import fields, http
 from odoo.http import request
 
+from odoo.addons.family_tracker.controllers.phone_key import user_from_api_key
+
 _logger = logging.getLogger(__name__)
 
-API_KEY_SCOPE = 'family_scale'
 LB_TO_KG = 0.45359237
 MIN_KG, MAX_KG = 20.0, 300.0
 
@@ -33,15 +34,6 @@ def parse_aware(value):
         return dateparser.isoparse(text)
     except (ValueError, OverflowError):
         raise ValueError('could not read %r as an ISO 8601 date' % text[:60])
-
-
-def user_from_api_key():
-    """The user whose personal API key (`Authorization: Bearer <key>` or `X-Api-Key`) is on the
-    request, or None. Shared by the weigh-in and gym-visit endpoints."""
-    headers = request.httprequest.headers
-    auth = headers.get('Authorization', '')
-    key = auth[7:].strip() if auth.lower().startswith('bearer ') else headers.get('X-Api-Key', '').strip()
-    return (key and request.env['res.users.apikeys']._check_credentials(scope=API_KEY_SCOPE, key=key)) or None
 
 
 class GymWeightSyncController(http.Controller):

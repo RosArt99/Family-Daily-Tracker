@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0-20260908\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 20:32+0000\n"
-"PO-Revision-Date: 2026-12-14 20:32+0000\n"
+"POT-Creation-Date: 2026-12-31 09:29+0000\n"
+"PO-Revision-Date: 2026-12-31 09:29+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -32,9 +32,21 @@ msgstr ""
 
 #. module: family_ai
 #. odoo-python
+#: code:addons/family_ai/models/payment_drafts.py:0
+#, python-format
+msgid "%s? Tap to confirm."
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
 #: code:addons/family_ai/models/crypto_screenshots.py:0
 #, python-format
 msgid "Added from a screenshot"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_finance_payment__announced
+msgid "Announced"
 msgstr ""
 
 #. module: family_ai
@@ -84,6 +96,11 @@ msgstr ""
 #. module: family_ai
 #: model:ir.model,name:family_ai.model_family_ai_jobs
 msgid "Assistant scheduled messages"
+msgstr ""
+
+#. module: family_ai
+#: model:ir.actions.server,name:family_ai.ir_cron_payment_drafts_ir_actions_server
+msgid "Assistant: payments to confirm"
 msgstr ""
 
 #. module: family_ai
@@ -345,6 +362,11 @@ msgid "Other"
 msgstr ""
 
 #. module: family_ai
+#: model:ir.model,name:family_ai.model_finance_payment
+msgid "Payment to confirm"
+msgstr ""
+
+#. module: family_ai
 #: model:ir.model.fields,field_description:family_ai.field_family_ai_message__period_key
 msgid "Period Key"
 msgstr ""
@@ -462,6 +484,11 @@ msgid ""
 msgstr ""
 
 #. module: family_ai
+#: model:ir.model.fields,help:family_ai.field_finance_payment__announced
+msgid "The push asking to confirm it has been sent."
+msgstr ""
+
+#. module: family_ai
 #. odoo-javascript
 #: code:addons/family_ai/static/src/xml/push_card.xml:0
 #, python-format
@@ -504,6 +531,13 @@ msgid "Type a question."
 msgstr ""
 
 #. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/payment_drafts.py:0
+#, python-format
+msgid "Unknown place"
+msgstr ""
+
+#. module: family_ai
 #: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__user_id
 msgid "User"
 msgstr ""
@@ -532,6 +566,13 @@ msgstr ""
 #: code:addons/family_ai/models/crypto_screenshots.py:0
 #, python-format
 msgid "already in the list (order %s)"
+msgstr ""
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/payment_drafts.py:0
+#, python-format
+msgid "amount unknown"
 msgstr ""
 
 #. module: family_ai

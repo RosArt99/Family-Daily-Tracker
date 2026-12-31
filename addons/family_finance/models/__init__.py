@@ -11,3 +11,4 @@ from . import finance_plan
 from . import finance_budget
 from . import finance_overview
 from . import finance_crypto
+from . import finance_payment

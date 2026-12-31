@@ -148,6 +148,22 @@ into the `.po` files and fill in the new lines.
 - The API key is read from `ANTHROPIC_API_KEY` (put it in `.env` next to `docker-compose.yml`).
   Without it the app keeps working and the assistant just stays quiet.
 
+### Apple Pay payments (iPhone → Finance)
+Paying with the phone leaves a draft in Finance; you confirm the category and only then it becomes an expense.
+1. An iPhone Shortcuts automation "When any card is tapped" sends
+   `POST /finance/payment {"merchant": ..., "amount": "24,50 zł", "card": ...}` with the same personal
+   API key as the weight sync. Online payments do not fire it; a second automation "When I get a
+   notification" on the Wallet app sends the notification for those:
+   `{"from": "wallet", "title": ..., "subtitle": ..., "body": "PLN 5.00"}` (`"from": "bank"` for a bank's app). Reports of one payment (same amount within 5 minutes) are merged.
+2. The category is what this shop was last time, else what you usually file that name under (stores,
+   expense titles), else Claude Haiku's guess from the shop name. A push asks you to confirm.
+3. **Payments to confirm** (from the push, or the banner on Overview / Expenses): pick the category
+   and tap Add. Groceries become a bill, the rest an expense. Each of you sees only your own drafts.
+
+The phone must reach the server (Tailscale on) when it pays.
+See [`payment_sync.py`](addons/family_finance/controllers/payment_sync.py) and
+[`finance_payment.py`](addons/family_finance/models/finance_payment.py).
+
 ### Automatic weight sync (Zepp Life → Odoo)
 1. Zepp Life syncs your weigh-ins to **Apple Health**.
 2. An **iPhone Shortcut** reads the latest Health weight sample and POSTs it to

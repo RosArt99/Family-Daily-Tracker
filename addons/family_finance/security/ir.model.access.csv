@@ -18,3 +18,4 @@ access_finance_crypto_lot_read,finance.crypto.lot read,model_finance_crypto_lot,
 access_finance_crypto_lot_admin,finance.crypto.lot admin,model_finance_crypto_lot,base.group_system,1,1,1,1
 access_finance_crypto_sale_read,finance.crypto.sale read,model_finance_crypto_sale,base.group_user,1,0,0,0
 access_finance_crypto_sale_admin,finance.crypto.sale admin,model_finance_crypto_sale,base.group_system,1,1,1,1
+access_finance_payment,finance.payment,model_finance_payment,base.group_user,1,1,1,1

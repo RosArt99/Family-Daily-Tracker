@@ -14,6 +14,8 @@
                 </button>
             </div>
 
+            <PaymentsBanner count="d.payments_waiting"/>
+
             <div class="o_fin_hero">
                 <div class="o_fin_hero_top">
                     <div class="o_fin_hero_label">Left this month</div>

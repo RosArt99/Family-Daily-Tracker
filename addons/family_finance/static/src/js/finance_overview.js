@@ -4,6 +4,7 @@ import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
 import { Component, onWillStart, useState } from "@odoo/owl";
 import { FinanceCategoryPicker, FinanceEntryDialog, FinanceLimitsDialog } from "./finance_dialogs";
+import { PaymentsBanner } from "./finance_payments";
 import { PlanDialog } from "./finance_plans";
 
 // The Finance landing screen: one month at a glance - what came in, what went on groceries
@@ -110,5 +111,6 @@ class FinanceOverview extends Component {
 
 FinanceOverview.template = "family_finance.FinanceOverview";
 FinanceOverview.props = ["*"];
+FinanceOverview.components = { PaymentsBanner };
 
 registry.category("actions").add("family_finance.overview", FinanceOverview);

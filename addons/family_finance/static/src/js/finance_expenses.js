@@ -4,6 +4,7 @@ import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
 import { Component, onWillStart, useState } from "@odoo/owl";
 import { CATEGORIES, FinanceCategoryPicker, FinanceEntryDialog } from "./finance_dialogs";
+import { PaymentsBanner } from "./finance_payments";
 
 // The Expenses tab: this month's spending at the top, then one big button per category (the same
 // idea as the Shopping List & Stock landing) that opens that category's list.
@@ -49,5 +50,6 @@ class FinanceExpenses extends Component {
 
 FinanceExpenses.template = "family_finance.FinanceExpenses";
 FinanceExpenses.props = ["*"];
+FinanceExpenses.components = { PaymentsBanner };
 
 registry.category("actions").add("family_finance.expenses", FinanceExpenses);

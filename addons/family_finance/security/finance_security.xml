@@ -14,5 +14,12 @@
         <field name="perm_create" eval="True"/>
         <field name="perm_unlink" eval="True"/>
     </record>
+    <!-- What the phone reported is private until its owner confirms it as an expense. -->
+    <record id="rule_finance_payment_own" model="ir.rule">
+        <field name="name">Payments to confirm: only your own</field>
+        <field name="model_id" ref="model_finance_payment"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+    </record>
 
 </odoo>

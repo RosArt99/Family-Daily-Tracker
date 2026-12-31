@@ -30,10 +30,22 @@ msgstr "%s нет среди твоих монет"
 
 #. module: family_ai
 #. odoo-python
+#: code:addons/family_ai/models/payment_drafts.py:0
+#, python-format
+msgid "%s? Tap to confirm."
+msgstr "%s? Нажми, чтобы подтвердить."
+
+#. module: family_ai
+#. odoo-python
 #: code:addons/family_ai/models/crypto_screenshots.py:0
 #, python-format
 msgid "Added from a screenshot"
 msgstr "Добавлено из скриншота"
+
+#. module: family_ai
+#: model:ir.model.fields,field_description:family_ai.field_finance_payment__announced
+msgid "Announced"
+msgstr "Уведомление отправлено"
 
 #. module: family_ai
 #: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__api_messages
@@ -83,6 +95,11 @@ msgstr "Сообщения помощника"
 #: model:ir.model,name:family_ai.model_family_ai_jobs
 msgid "Assistant scheduled messages"
 msgstr "Запланированные сообщения помощника"
+
+#. module: family_ai
+#: model:ir.actions.server,name:family_ai.ir_cron_payment_drafts_ir_actions_server
+msgid "Assistant: payments to confirm"
+msgstr "Помощник: оплаты на подтверждение"
 
 #. module: family_ai
 #: model:ir.actions.server,name:family_ai.ir_cron_family_ai_hourly_ir_actions_server
@@ -345,6 +362,11 @@ msgid "Other"
 msgstr "Другое"
 
 #. module: family_ai
+#: model:ir.model,name:family_ai.model_finance_payment
+msgid "Payment to confirm"
+msgstr "Оплата на подтверждение"
+
+#. module: family_ai
 #: model:ir.model.fields,field_description:family_ai.field_family_ai_message__period_key
 msgid "Period Key"
 msgstr "Ключ периода"
@@ -466,6 +488,11 @@ msgstr ""
 "сервере."
 
 #. module: family_ai
+#: model:ir.model.fields,help:family_ai.field_finance_payment__announced
+msgid "The push asking to confirm it has been sent."
+msgstr "Уведомление с просьбой подтвердить отправлено."
+
+#. module: family_ai
 #. odoo-javascript
 #: code:addons/family_ai/static/src/xml/push_card.xml:0
 #, python-format
@@ -510,6 +537,13 @@ msgid "Type a question."
 msgstr "Напиши вопрос."
 
 #. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/payment_drafts.py:0
+#, python-format
+msgid "Unknown place"
+msgstr "Неизвестное место"
+
+#. module: family_ai
 #: model:ir.model.fields,field_description:family_ai.field_family_ai_chat__user_id
 msgid "User"
 msgstr "Пользователь"
@@ -539,6 +573,13 @@ msgstr "Когда"
 #, python-format
 msgid "already in the list (order %s)"
 msgstr "уже в списке (заказ %s)"
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/payment_drafts.py:0
+#, python-format
+msgid "amount unknown"
+msgstr "сумма неизвестна"
 
 #. module: family_ai
 #. odoo-python

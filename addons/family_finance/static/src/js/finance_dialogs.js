@@ -157,6 +157,11 @@ function loadCurrencies(orm) {
     return currenciesPromise;
 }
 
+// A payment abroad may have just switched a new currency on.
+export function forgetCurrencies() {
+    currenciesPromise = null;
+}
+
 export class FinanceEntryDialog extends Component {
     static template = "family_finance.EntryDialog";
     static components = { Dialog };

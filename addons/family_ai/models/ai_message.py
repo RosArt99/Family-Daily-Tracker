@@ -45,31 +45,33 @@ class FamilyAiMessage(models.Model):
         return message
 
     def _push(self):
-        WebPush = self.env['mail.notification.web.push'].sudo()
-        Device = self.env['mail.partner.device'].sudo()
-        queued = False
         for message in self.sudo():
-            devices = Device.search([('partner_id', '=', message.user_id.partner_id.id)])
-            if not devices:
-                continue
-            payload = json.dumps({
-                'title': message.title,
-                'options': {
-                    # Push payloads are capped at ~4 KB; tapping opens the full text anyway.
-                    'body': message.body if len(message.body) <= PUSH_BODY_MAX
-                    else message.body[:PUSH_BODY_MAX - 1].rstrip() + '…',
-                    'icon': PUSH_ICON,
-                    'tag': 'family_ai_%s' % message.id,
-                    # mail's service worker opens /web#model=...&id=... on tap.
-                    'data': {'model': self._name, 'res_id': message.id},
-                },
-            })
-            WebPush.create([{'user_device': device.id, 'payload': payload} for device in devices])
-            message.pushed = True
-            queued = True
-        if queued:
-            # mail's own cron does the encrypted sending; run it now instead of on its schedule.
-            self.env.ref('mail.ir_cron_web_push_notification').sudo()._trigger()
+            if self._push_to(message.user_id, message.title, message.body, self._name, message.id):
+                message.pushed = True
+
+    @api.model
+    def _push_to(self, user, title, body, model, res_id):
+        """Send a notification to every phone `user` enabled them on; tapping it opens that
+        record. Returns False when there is no such phone."""
+        devices = self.env['mail.partner.device'].sudo().search([('partner_id', '=', user.partner_id.id)])
+        if not devices:
+            return False
+        payload = json.dumps({
+            'title': title,
+            'options': {
+                # Push payloads are capped at ~4 KB; tapping opens the full text anyway.
+                'body': body if len(body) <= PUSH_BODY_MAX else body[:PUSH_BODY_MAX - 1].rstrip() + '…',
+                'icon': PUSH_ICON,
+                'tag': '%s_%s' % (model.replace('.', '_'), res_id),
+                # mail's service worker opens /web#model=...&id=... on tap.
+                'data': {'model': model, 'res_id': res_id},
+            },
+        })
+        self.env['mail.notification.web.push'].sudo().create(
+            [{'user_device': device.id, 'payload': payload} for device in devices])
+        # mail's own cron does the encrypted sending; run it now instead of on its schedule.
+        self.env.ref('mail.ir_cron_web_push_notification').sudo()._trigger()
+        return True
 
     def action_mark_read(self):
         self.write({'is_read': True})
