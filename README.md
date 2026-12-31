@@ -141,6 +141,10 @@ into the `.po` files and fill in the new lines.
   "сколько потратили на рестораны в октябре?". Claude looks things up with read-only tools (stock,
   shopping list, food diary, weight, month finances, individual payments) and can add plain words
   ("milk", "eggs") to the shopping list - only after you say yes. One conversation per person, kept for 6 hours of quiet.
+  It only talks about the family's own subjects (food, meals, weight, workouts, money, the app). Three layers in
+  `models/ai_filter.py` and `ai_chat.py`: a short Haiku call sorts each question first and declines code, homework,
+  trivia and so on; the assistant's instructions say the same; an answer that contains program code is withheld.
+  If the first check cannot be made (API hiccup), the message goes through to the other two.
 - One hourly cron runs it all; every message is sent once (`period_key`). To try one by hand:
   `env['family.ai.jobs'].run_now('protein' | 'forecast' | 'month', user_id)` in `odoo shell`.
 - Messages are written in Russian by **Claude Haiku** (`claude-haiku-5-5`) from numbers the app

@@ -63,8 +63,8 @@ msgstr "Спроси про продукты дома, список покупо
 #. odoo-javascript
 #: code:addons/family_ai/static/src/xml/chat.xml:0
 #, python-format
-msgid "Ask anything…"
-msgstr "Спроси что угодно…"
+msgid "Ask about food, money, gym…"
+msgstr "Спроси про еду, деньги, зал…"
 
 #. module: family_ai
 #. odoo-javascript
@@ -683,3 +683,14 @@ msgstr "эта продажа уже записана (заказ %s)"
 #, python-format
 msgid "tight"
 msgstr "впритык"
+
+#. module: family_ai
+#. odoo-python
+#: code:addons/family_ai/models/ai_filter.py:0
+#, python-format
+msgid ""
+"That is not my thing: I only help with our family tracker. "
+"Ask me about groceries, recipes, meals, weight, workouts or money."
+msgstr ""
+"Это не ко мне: я помогаю только с нашим семейным трекером. "
+"Спроси меня про продукты, рецепты, питание, вес, тренировки или деньги."

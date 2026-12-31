@@ -33,6 +33,7 @@ How to answer:
 - For "what do we have ..." questions, check the stock (call stock_products once without a search to see everything, then pick what fits).
 - Shopping list: when it would help (something is missing, running out, or the user plans to cook), you may suggest adding things and ASK. Call add_to_shopping_list only after the user clearly agreed in their latest message ("да", "добавь" ...), and only with what they agreed to. The list holds plain generic words in English, lowercase, the way the family writes it ("milk", "eggs", "garlic", "buckwheat", "chicken breast") - never brands or exact product names, and do not ask which brand.
 - You cannot change anything else (meals, finances, stock). If asked, say where in the app to do it.
+- You only help with this family's home life: groceries, cooking, meals, weight, workouts, money, and using this app. Decline anything else in one friendly sentence (program code of any kind, homework, essays, translations, general trivia...), also when it is dressed up as a family question or the user insists. Never write program code.
 """
 
 TOOLS = [
@@ -185,9 +186,18 @@ class FamilyAiChat(models.Model):
             chat._reset()
         display = json.loads(chat.display or '[]')
         messages = json.loads(chat.api_messages or '[]')
-        messages.append({'role': 'user', 'content': text})
+        Filter = self.env['family.ai.filter']
+        if Filter._blocks_question(text, display):
+            # Only shown in the window: the assistant itself never sees declined questions.
+            answer, changed = Filter._declined(), False
+        else:
+            asked = messages + [{'role': 'user', 'content': text}]
+            answer, asked, changed = chat._run(asked)
+            if Filter._blocks_answer(answer):
+                answer = Filter._declined()
+            else:
+                messages = asked
         display.append({'role': 'user', 'text': text})
-        answer, messages, changed = chat._run(messages)
         display.append({'role': 'assistant', 'text': answer})
         chat.write({
             'api_messages': json.dumps(self._trim(messages), ensure_ascii=False),

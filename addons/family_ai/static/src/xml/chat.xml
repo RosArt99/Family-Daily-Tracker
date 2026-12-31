@@ -55,7 +55,7 @@
             </div>
 
             <div class="o_fam_ai_input">
-                <textarea t-ref="input" rows="1" placeholder="Ask anything…" enterkeyhint="send"
+                <textarea t-ref="input" rows="1" placeholder="Ask about food, money, gym…" enterkeyhint="send"
                           t-on-input="onInput" t-on-keydown="onKeydown"/>
                 <button type="button" class="o_fam_ai_send" aria-label="Send"
                         t-att-disabled="state.sending or !state.text.trim()" t-on-click="() => this.send()">
